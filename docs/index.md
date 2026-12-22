@@ -1,41 +1,35 @@
 ---
 layout: home
-
 hero:
   name: System Design
-  text: Architecture & patterns
-  tagline: Free sample lessons. Deeper guides are marked ★ — members only.
+  text: One reminder, two deliveries
+  tagline: Run a Python and SQLite lab to see how one crash leads to a second delivery. Then follow the design decisions behind the result.
   actions:
     - theme: brand
-      text: Free samples
-      link: /fundamentals/big-o
+      text: Run the free lab
+      link: /labs/notification
     - theme: alt
       text: GitHub
       link: https://github.com/ardavanshamroshan/system-design
-
 features:
-  - title: '<span class="home-badge home-badge--free">Free</span> Big O & analysis'
-    details: Time complexity with an interactive chart, plus Big O notation.
-    link: /fundamentals/algorithm-analysis
-  - title: '<span class="home-badge home-badge--free">Free</span> Design overview'
-    details: Design principles, architecture styles, design-patterns overview, SRP, and Factory Method sample.
-    link: /design/principles
-  - title: '<span class="home-badge home-badge--free">Free</span> ACID intro'
-    details: Transactions and ACID as a public database hook.
+  - title: Notification lab
+    details: Run nine tests for retries, cancellation and recovery after a crash.
+    link: /labs/notification
+  - title: Transactions
+    details: Decide which writes must commit together.
     link: /database/transactions-acid
-  - title: '<span class="home-badge home-badge--free">Free</span> Handbook & interview index'
-    details: Public indexes of topics. Full procedures and answered banks are ★.
+  - title: Architecture
+    details: Choose service boundaries for an application.
+    link: /design/architecture-styles
+  - title: Algorithms
+    details: Compare the work needed as inputs grow.
+    link: /fundamentals/algorithm-analysis
+  - title: Design patterns
+    details: Check when a pattern reduces complexity.
+    link: /design/design-patterns
+  - title: Service handbook
+    details: Trace a durable workflow across a service boundary.
     link: /handbook/
-  - title: '<span class="home-badge home-badge--vip" title="Members only">★</span> Service handbook'
-    details: JWT/JWKS, mTLS, durable jobs, gateway, observability, Docker/Octane — members only.
-  - title: '<span class="home-badge home-badge--vip" title="Members only">★</span> GoF + SOLID catalog'
-    details: Full Laravel + FastAPI samples beyond the free SRP and Factory Method pages.
-  - title: '<span class="home-badge home-badge--vip" title="Members only">★</span> Messaging & architecture'
-    details: Outbox, Saga, brokers, CAP, PACELC, replication, resilience — members only.
-  - title: '<span class="home-badge home-badge--vip" title="Members only">★</span> Interview bank & case studies'
-    details: Full answers, traps, and worked scenarios — members only.
 ---
 
-**★** = paid VIP (not open here). Free samples only on this site.
-
-Request access: [ardavanshamroshan@yahoo.com](mailto:ardavanshamroshan@yahoo.com)
+The complete learning path includes further cases, practice and interview answers. [Ask about access](mailto:ardavanshamroshan@yahoo.com?subject=System%20Design).

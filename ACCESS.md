@@ -1,23 +1,5 @@
-# Access model
+# Public learning path
 
-## Free (public)
+Start with the [notification exercise](https://ardavanshamroshan.github.io/system-design/labs/notification) in English or [Persian](https://ardavanshamroshan.github.io/system-design/fa/labs/notification). The runnable lab and public lessons require no account.
 
-| | |
-|--|--|
-| Repo | [`system-design`](https://github.com/ardavanshamroshan/system-design) (public) |
-| URL | https://ardavanshamroshan.github.io/system-design/ |
-| Who | Anyone |
-| Content | Whitelist samples; other pages show ★ VIP stub (no ask/join page) |
-
-## Full library
-
-Private repo [`system-design-full`](https://github.com/ardavanshamroshan/system-design-full).
-
-Local (works without GitHub Pro):
-
-```bash
-npm ci
-DOCS_BASE=/system-design-full/ npm run dev
-```
-
-Private GitHub Pages for a public URL needs **GitHub Pro** (current account plan does not include it).
+The full Software Engineering course is maintained separately. [Ask about course access](mailto:ardavanshamroshan@yahoo.com?subject=System%20Design).

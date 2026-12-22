@@ -8,6 +8,16 @@ Learn software architecture through worked examples in English and Persian. Star
 
 [Browse the site](https://ardavanshamroshan.github.io/system-design/) · [فارسی](docs/fa/index.md)
 
+## What happens after a worker crashes?
+
+[Run the notification lab](docs/labs/notification.md) · [راهنمای فارسی](docs/fa/labs/notification.md) · [Read the code](examples/notification-core/)
+
+Publish a reminder, stop before recording success and watch the same event ID appear twice. Nine Python and SQLite tests cover retries, failure recovery, tenant boundaries and concurrency. Use Python 3.10 or later from the repository root.
+
+```bash
+python3 -m unittest discover -s examples/notification-core -v
+```
+
 ## Try an algorithm experiment
 
 How many pairs must a system check if every service talks directly to every other service? Save this as `pairs.py` and run `python3 pairs.py`.
@@ -43,7 +53,7 @@ For a worked example, read [Factory Method](docs/design/gof/creational/factory-m
 
 ## Members’ material
 
-The [service engineering handbook](docs/handbook/index.md) and [interview index](docs/interview/index.md) outline the full collection. The detailed service chapters, labs and complete interview answers require membership. [فهرست راهنما](docs/fa/handbook/index.md) · [فهرست مصاحبه](docs/fa/interview/index.md)
+The [service engineering handbook](docs/handbook/index.md) and [interview index](docs/interview/index.md) outline the full collection. The notification lab is free. Extra service chapters and the full collection of interview answers are available to members. [فهرست راهنما](docs/fa/handbook/index.md) · [فهرست مصاحبه](docs/fa/interview/index.md)
 
 ## Run the public site
 

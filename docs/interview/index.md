@@ -6,7 +6,19 @@ outline: 2
 
 # Interview Q&A — all questions by topic
 
-Every topic on this site has documentation **and** a questions-and-answers section. This page lists every question, grouped by topic and tagged with one of three importance levels, so you can decide what to study first.
+## Try a failure scenario
+
+A worker publishes a message and crashes before recording success. Can the next worker deliver it again?
+
+<details><summary>Check your answer</summary>
+
+Yes. The same outbox row is still pending. Both attempts can carry the same event ID. A consumer can record the event ID and its local effect together to avoid applying the update twice.
+
+[Run the nine tests](/labs/notification) · [Study ACID](/database/transactions-acid)
+
+</details>
+
+The index below includes the full curriculum. Linked questions open free lessons. Stars mark material in the complete edition.
 
 > Question bank last revised: 22 November 2026 · Reference versions: Go 1.27, PHP 8.6, PostgreSQL 19, Kafka 4.2, RabbitMQ 4.x, OWASP Top 10:2025
 
