@@ -1,8 +1,34 @@
+<div align="center">
+  <img src=".github/readme/banner.png" alt="System Design" width="100%">
+</div>
+
 # System Design
 
-An English and Persian guide to software architecture and system design.
+Learn software architecture through worked examples in English and Persian. Start with a small piece of code, predict what changes as it grows, then follow a design decision into a real application.
 
-[Browse the site](https://ardavanshamroshan.github.io/system-design/) · [فارسی](docs/fa/index.md) · [Access details](ACCESS.md)
+[Browse the site](https://ardavanshamroshan.github.io/system-design/) · [فارسی](docs/fa/index.md)
+
+## Try an algorithm experiment
+
+How many pairs must a system check if every service talks directly to every other service? Save this as `pairs.py` and run `python3 pairs.py`.
+
+```python
+from itertools import combinations
+
+for services in (5, 10, 20):
+    pairs = sum(1 for _ in combinations(range(services), 2))
+    print(services, pairs)
+```
+
+| Services | Unique pairs |
+| ---: | ---: |
+| 5 | 10 |
+| 10 | 45 |
+| 20 | 190 |
+
+Each pair is counted once, regardless of direction. Listing every pair takes quadratic time. If you only need the count, use `n * (n - 1) // 2`. A change in the required output changes the work the system has to do.
+
+Read [Big O](https://ardavanshamroshan.github.io/system-design/fundamentals/big-o) or [نسخهٔ فارسی](https://ardavanshamroshan.github.io/system-design/fa/fundamentals/big-o). Then compare a real application’s [checkout retry tests](https://github.com/ardavanshamroshan/isib-store/blob/main/tests/Feature/Checkout/IdempotencyTest.php) with the transaction lesson below.
 
 ## Public lessons
 
@@ -24,9 +50,10 @@ The [service engineering handbook](docs/handbook/index.md) and [interview index]
 ```bash
 npm ci
 npm run dev
+# Stop the server before building.
 npm run build
 ```
 
 ## Deploy
 
-Push to `main` deploys automatically through `.github/workflows/deploy.yml` to GitHub Pages at `/system-design/`. A local build is not evidence of a successful live deployment.
+Push to `main` deploys automatically through `.github/workflows/deploy.yml` to GitHub Pages at `/system-design/`.
