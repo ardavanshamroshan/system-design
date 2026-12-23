@@ -1,3 +1,4 @@
+import { persianMarkdown } from './theme/bidi.mjs'
 import { defineConfig, type DefaultTheme } from 'vitepress'
 import free from '../access/free-paths.json'
 
@@ -78,7 +79,7 @@ export default defineConfig({
   lastUpdated: true,
 
   head: [
-    ['link', { rel: 'stylesheet', href: `${base}library/site.min.css?v=fast1` }],
+    ['link', { rel: 'stylesheet', href: `${base}library/site.min.css?v=fa2` }],
     ['link', { rel: 'icon', href: `${base}library/marks/systems-32.png`, sizes:'32x32', type:'image/png' }],
     ['link', { rel: 'icon', href: `${base}library/marks/systems.svg`, sizes:'any', type:'image/svg+xml' }],
     ['link', { rel: 'apple-touch-icon', href: `${base}library/marks/systems-180.png` }],
@@ -86,6 +87,7 @@ export default defineConfig({
   ],
 
   markdown: {
+    config: persianMarkdown,
     theme: {
       light: 'github-light-high-contrast',
       dark: 'github-dark',

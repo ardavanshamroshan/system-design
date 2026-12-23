@@ -2,7 +2,7 @@
 
 A customer schedules a reminder for 10:00. The worker publishes the event at 10:00, receives confirmation and stops before it records success. A replacement worker starts. How many messages will the broker see?
 
-[Open the lab files](https://github.com/ardavanshamroshan/system-design/tree/main/examples/notification-core) · [فارسی](/fa/labs/notification)
+[Open the lab files](https://github.com/ardavanshamroshan/system-design/tree/main/examples/notification-core) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/labs/notification)
 
 ## Run the experiment
 
