@@ -76,6 +76,7 @@ export default defineConfig({
   lastUpdated: true,
 
   head: [
+    ['link', { rel: 'stylesheet', href: `${base}library/reader-theme.css` }],
     ['link', { rel: 'stylesheet', href: `${base}library/library.css` }],
     ['link', { rel: 'icon', href: `${base}favicon-32x32.png`, type: 'image/png', sizes: '32x32' }],
     ['link', { rel: 'icon', href: `${base}favicon-16x16.png`, type: 'image/png', sizes: '16x16' }],

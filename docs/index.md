@@ -4,7 +4,7 @@ markdownStyles: false
 intro:
   name: System Design
   text: One reminder, two deliveries
-  tagline: Run a Python and SQLite lab to see how one crash leads to a second delivery. Then follow the design decisions behind the result.
+  tagline: Reproduce a duplicate delivery with Python and SQLite. Then explore the design decisions behind the result.
   actions:
     - theme: brand
       text: Run the free lab
