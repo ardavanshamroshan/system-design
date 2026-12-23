@@ -4,7 +4,7 @@
 
 | تمرین | پرسش |
 | --- | --- |
-| [اصل مسئولیت واحد](/fa/design/gof/solid/srp) | چرا تغییر متن ایمیل نباید محاسبهٔ قیمت سفارش را تغییر دهد؟ |
-| [روش کارخانه](/fa/design/gof/creational/factory-method) | چگونه قالب جدیدی برای فاکتور اضافه کنیم؟ |
+| <span id="solid"></span>[اصل مسئولیت واحد](/fa/design/gof/solid/srp) | چرا تغییر متن ایمیل نباید محاسبهٔ قیمت سفارش را تغییر دهد؟ |
+| <span id="creational"></span>[روش کارخانه](/fa/design/gof/creational/factory-method) | چگونه قالب جدیدی برای فاکتور اضافه کنیم؟ |
 
 برای مقایسهٔ پیاده‌سازی‌ها به [نمونه‌های انگلیسی با Laravel و FastAPI](/design/gof/) بروید یا [مرور الگوهای طراحی](/fa/design/design-patterns) را بخوانید.
