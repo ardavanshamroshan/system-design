@@ -77,11 +77,11 @@ export default defineConfig({
 
   head: [
     ['link', { rel: 'stylesheet', href: `${base}library/reader-theme.css` }],
-    ['link', { rel: 'stylesheet', href: `${base}library/library.css` }],
-    ['link', { rel: 'icon', href: `${base}favicon-32x32.png`, type: 'image/png', sizes: '32x32' }],
-    ['link', { rel: 'icon', href: `${base}favicon-16x16.png`, type: 'image/png', sizes: '16x16' }],
-    ['link', { rel: 'icon', href: `${base}favicon.ico`, sizes: 'any' }],
-    ['link', { rel: 'apple-touch-icon', href: `${base}apple-touch-icon.png`, sizes: '180x180' }],
+    ['link', { rel: 'stylesheet', href: `${base}library/library.css?v=compact` }],
+    ['link', { rel: 'stylesheet', href: `${base}library/compact.css` }],
+    ['link', { rel: 'icon', href: `${base}library/marks/systems-32.png`, sizes:'32x32', type:'image/png' }],
+    ['link', { rel: 'icon', href: `${base}library/marks/systems.svg`, sizes:'any', type:'image/svg+xml' }],
+    ['link', { rel: 'apple-touch-icon', href: `${base}library/marks/systems-180.png` }],
     ['meta', { name: 'theme-color', content: '#ba3021' }],
   ],
 
@@ -100,7 +100,7 @@ export default defineConfig({
       title: 'System Design',
       description: 'System design and software architecture documentation',
       themeConfig: {
-        logo: { light: '/logo.svg', dark: '/logo.svg' },
+        logo: '/library/marks/systems.svg',
         siteTitle: 'System Design',
         outline: {
           label: 'On this page',
@@ -130,7 +130,7 @@ export default defineConfig({
       title: 'طراحی سیستم',
       description: 'مستندات طراحی سیستم و معماری نرم‌افزار',
       themeConfig: {
-        logo: { light: '/logo.svg', dark: '/logo.svg' },
+        logo: '/library/marks/systems.svg',
         siteTitle: 'طراحی سیستم',
         outline: {
           label: 'در این صفحه',
