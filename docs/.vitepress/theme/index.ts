@@ -1,4 +1,4 @@
-import DefaultTheme from 'vitepress/theme'
+import DefaultTheme from 'vitepress/theme-without-fonts'
 import Layout from './Layout.vue'
 import NavNewBadge from './components/NavNewBadge.vue'
 import QaControls from './components/QaControls.vue'

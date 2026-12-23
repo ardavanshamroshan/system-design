@@ -64,6 +64,8 @@ const faNav: DefaultTheme.NavItem[] = [
 ]
 
 export default defineConfig({
+  // Only load the lesson the reader opens, even when the sidebar is long.
+  router: { prefetchLinks: false },
   ignoreDeadLinks: false,
   title: 'System Design',
   description: 'System design and software architecture documentation',
@@ -76,9 +78,7 @@ export default defineConfig({
   lastUpdated: true,
 
   head: [
-    ['link', { rel: 'stylesheet', href: `${base}library/reader-theme.css?v=answers` }],
-    ['link', { rel: 'stylesheet', href: `${base}library/library.css?v=compact` }],
-    ['link', { rel: 'stylesheet', href: `${base}library/compact.css?v=directory` }],
+    ['link', { rel: 'stylesheet', href: `${base}library/site.min.css?v=fast1` }],
     ['link', { rel: 'icon', href: `${base}library/marks/systems-32.png`, sizes:'32x32', type:'image/png' }],
     ['link', { rel: 'icon', href: `${base}library/marks/systems.svg`, sizes:'any', type:'image/svg+xml' }],
     ['link', { rel: 'apple-touch-icon', href: `${base}library/marks/systems-180.png` }],
