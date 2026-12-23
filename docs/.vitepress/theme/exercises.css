@@ -4,7 +4,7 @@
   padding: 12px 14px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 10px;
-  background: var(--vp-c-bg-soft);
+  background: var(--wash);
   font-size: 13px;
 }
 
@@ -248,54 +248,34 @@
   transform: none;
 }
 
-/* ---- Inline VPBadges (Must-know / Check / Extra) ---- */
+/* Keep importance visible without bright filled labels in the reading column. */
 .vp-doc .VPBadge {
-  border-radius: 999px;
-  font-weight: 650;
-  letter-spacing: 0.02em;
-  border: 1px solid transparent;
-  padding: 0 0.5em;
-  line-height: 1.55;
-}
-
-.vp-doc .VPBadge.tip {
-  color: #fff7f5;
-  background: color-mix(in oklab, var(--color-brand) 82%, #000);
-  border-color: color-mix(in oklab, var(--color-brand-bright) 35%, transparent);
-}
-
-.vp-doc .VPBadge.info {
-  color: #e0f2fe;
-  background: #0369a1;
-  border-color: color-mix(in oklab, #38bdf8 35%, transparent);
-}
-
-.vp-doc .VPBadge.warning {
-  color: #fffbeb;
-  background: #b45309;
-  border-color: color-mix(in oklab, #fbbf24 35%, transparent);
-}
-
-.vp-doc .VPBadge.danger {
-  color: #fff1f2;
-  background: #be123c;
-  border-color: color-mix(in oklab, #fb7185 35%, transparent);
-}
-
-.vp-doc h1 .VPBadge,
-.vp-doc h2 .VPBadge,
-.vp-doc h3 .VPBadge,
-.vp-doc li .VPBadge,
-.vp-doc td .VPBadge {
+  --level: var(--link-color);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   vertical-align: middle;
-  transform: translateY(-0.05em);
   white-space: nowrap;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 500;
+  letter-spacing: normal;
+  padding: 0 6px;
+  border: 1px solid var(--hairline);
+  border-radius: 0;
+  background: transparent;
+  color: var(--text-sub);
 }
-
-.vp-doc h1 .VPBadge {
-  margin-inline-start: 0.45rem;
-  font-size: 0.72em;
+.vp-doc .VPBadge::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  background: var(--level);
 }
+.vp-doc .VPBadge.warning { --level: light-dark(#995700, #f8b754); }
+.vp-doc .VPBadge.danger { --level: light-dark(#b32942, #ff8088); }
+.vp-doc .VPBadge.tip { --level: light-dark(#14734b, #59ce96); }
+.vp-doc :is(h1,h2,h3) .VPBadge { margin-inline-start: 4px; }
 
 /* Chapter meta strip under title */
 .ch-meta {

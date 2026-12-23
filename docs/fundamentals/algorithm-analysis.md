@@ -832,7 +832,7 @@ function power(int $x, int $n): int {
 ### Q1 — What is time complexity, and why do we count operations instead of seconds? <Badge type="danger" text="Must-know" /> {#q-1}
 
 ::: details Answer {open}
-**Answer:** Time complexity is a function describing how the number of basic operations of an algorithm grows as the input `n` grows. Seconds depend on the machine, the language, system load and the test data; the shape of growth depends on none of them. Big-O summarises that function up to a constant factor so that you can ask: "what happens when the data grows 100×?"
+Time complexity is a function describing how the number of basic operations of an algorithm grows as the input `n` grows. Seconds depend on the machine, the language, system load and the test data; the shape of growth depends on none of them. Big-O summarises that function up to a constant factor so that you can ask: "what happens when the data grows 100×?"
 
 **Real-world example:** a report endpoint written with `in_array` inside a `foreach` takes under 1 ms with 1,000 orders and tens of seconds with a million orders and 50 thousand blocked users. No benchmark on day-one data showed that; the `O(n·m)` analysis did.
 
@@ -844,7 +844,7 @@ function power(int $x, int $n): int {
 ### Q2 — Where does `O(log n)` come from, and why do we not write the base of the logarithm? <Badge type="danger" text="Must-know" /> {#q-2}
 
 ::: details Answer {open}
-**Answer:** Whenever each step removes a constant fraction of the problem, the number of steps is the logarithm of `n`: `n → n/2 → n/4 → … → 1` is `log₂ n` steps. The base does not matter because changing it is only a constant factor: `log₂ n = log₁₀ n × 3.32`, and Big-O drops constant factors.
+Whenever each step removes a constant fraction of the problem, the number of steps is the logarithm of `n`: `n → n/2 → n/4 → … → 1` is `log₂ n` steps. The base does not matter because changing it is only a constant factor: `log₂ n = log₁₀ n × 3.32`, and Big-O drops constant factors.
 
 **Real-world example:** a B-tree index with a fan-out of about 500 over 100 million rows: `log₅₀₀(10⁸) ≈ 3`. You reach the row in 3–4 page reads, versus 27 comparisons in a binary search. Both are `O(log n)`, but when each step is a disk I/O that "constant factor" decides everything.
 
@@ -856,7 +856,7 @@ function power(int $x, int $n): int {
 ### Q3 — Is "Big-O means worst case" correct? How do O, Θ and Ω relate to best/average/worst case? <Badge type="danger" text="Must-know" /> {#q-3}
 
 ::: details Answer {open}
-**Answer:** No; these are two independent axes. Best/average/worst case picks **which input** you analyse and gives one function for each. `O`, `Ω` and `Θ` are the kind of **bound** on that function: upper, lower and tight. You can say "the best case of insertion sort is `Θ(n)`" or "the worst case of quicksort is `Ω(n²)`".
+No; these are two independent axes. Best/average/worst case picks **which input** you analyse and gives one function for each. `O`, `Ω` and `Θ` are the kind of **bound** on that function: upper, lower and tight. You can say "the best case of insertion sort is `Θ(n)`" or "the worst case of quicksort is `Ω(n²)`".
 
 **Real-world example:** quicksort with the first element as pivot: `Θ(n log n)` on average, `Θ(n²)` in the worst case on already sorted input. Saying just "quicksort is `O(n log n)`" without "on average" is a false statement.
 
@@ -873,7 +873,7 @@ function power(int $x, int $n): int {
 ### Q4 — Why can a comparison sort not beat `O(n log n)`? Then how is counting sort `O(n)`? <Badge type="warning" text="Important" /> {#q-4}
 
 ::: details Answer {open}
-**Answer:** `n` elements have `n!` possible orderings and each comparison yields one bit of information (yes/no). Telling one of `n!` cases apart needs at least `log₂(n!)` comparisons, and `log₂(n!) ≈ n log₂ n`. That is an `Ω(n log n)` lower bound on the worst case of **any** comparison-based algorithm.
+`n` elements have `n!` possible orderings and each comparison yields one bit of information (yes/no). Telling one of `n!` cases apart needs at least `log₂(n!)` comparisons, and `log₂(n!) ≈ n log₂ n`. That is an `Ω(n log n)` lower bound on the worst case of **any** comparison-based algorithm.
 
 Counting sort and radix sort do not compare; they use the key's value as an index. Counting sort is `O(n + k)` where `k` is the range of values; it only pays off when `k` is small.
 
@@ -885,7 +885,7 @@ Counting sort and radix sort do not compare; they use the key's value as an inde
 ### Q5 — How does amortized differ from average case? Why do we call `append` `O(1)` when it sometimes copies the whole array? <Badge type="danger" text="Must-know" /> {#q-5}
 
 ::: details Answer {open}
-**Answer:** Amortized is the average cost over **a sequence of operations** in the worst case, with no probabilistic assumption. Average case is the average over **a distribution of inputs** and depends on the input being random. With capacity doubling, `n` appends cause fewer than `2n` copies in total (`1 + 2 + 4 + … + n`), so each operation's share is `O(1)`: guaranteed, not probable.
+Amortized is the average cost over **a sequence of operations** in the worst case, with no probabilistic assumption. Average case is the average over **a distribution of inputs** and depends on the input being random. With capacity doubling, `n` appends cause fewer than `2n` copies in total (`1 + 2 + 4 + … + n`), so each operation's share is `O(1)`: guaranteed, not probable.
 
 **Real-world example:** building a one-million-element slice with `append` in Go reallocates only a few dozen times. But the single `append` that resizes takes a few milliseconds and shows up in your p99.
 
@@ -897,7 +897,7 @@ Counting sort and radix sort do not compare; they use the key's value as an inde
 ### Q6 — Is a hash map lookup really `O(1)`? <Badge type="danger" text="Must-know" /> {#q-6}
 
 ::: details Answer {open}
-**Answer:** On average yes, given a good hash function and a controlled load factor. In the worst case, when every key lands in one bucket, it is `O(n)` (or `O(log n)` in implementations that turn a crowded bucket into a tree, such as Java's `HashMap`). There are two hidden costs as well: hashing a string key is `O(k)` (the key length), and the occasional resize is `O(n)`.
+On average yes, given a good hash function and a controlled load factor. In the worst case, when every key lands in one bucket, it is `O(n)` (or `O(log n)` in implementations that turn a crowded bucket into a tree, such as Java's `HashMap`). There are two hidden costs as well: hashing a string key is `O(k)` (the key length), and the occasional resize is `O(n)`.
 
 **Real-world example:** the HashDoS attack (2011): by sending thousands of POST parameters that all hashed to the same bucket, an attacker turned parsing one request from `O(n)` into `O(n²)` and kept a CPU core busy for minutes with a request of a few hundred kilobytes. The fixes: randomly seeded hashing (Go's map does this) and a cap on the number of parameters (`max_input_vars` in PHP).
 
@@ -909,7 +909,7 @@ Counting sort and radix sort do not compare; they use the key's value as an inde
 ### Q7 — Solve `T(n) = 2T(n/2) + n`. What does the Master theorem say? <Badge type="warning" text="Important" /> {#q-7}
 
 ::: details Answer {open}
-**Answer:** The solution is `Θ(n log n)`. By the recursion tree: every level does `n` work in total (2 subproblems of `n/2`, 4 of `n/4`, …) and there are `log₂ n` levels. By the Master theorem: `a = 2`, `b = 2`, so `n^(log_b a) = n`; `f(n) = n` is of the same order (case 2), so you multiply by `log n`.
+The solution is `Θ(n log n)`. By the recursion tree: every level does `n` work in total (2 subproblems of `n/2`, 4 of `n/4`, …) and there are `log₂ n` levels. By the Master theorem: `a = 2`, `b = 2`, so `n^(log_b a) = n`; `f(n) = n` is of the same order (case 2), so you multiply by `log n`.
 
 The Master theorem in one sentence: compare the work at the leaves (`n^(log_b a)`) with the work at the root (`f(n)`); whichever dominates is the answer, and if they tie, multiply by `log n`.
 
@@ -927,7 +927,7 @@ The Master theorem in one sentence: compare the work at the leaves (`n^(log_b a)
 ### Q8 — What is the complexity of naive recursive Fibonacci, and how do you fix it? <Badge type="warning" text="Important" /> {#q-8}
 
 ::: details Answer {open}
-**Answer:** Exponential time: the recurrence is `T(n) = T(n-1) + T(n-2) + 1`, whose exact solution is `Θ(φⁿ)` with `φ ≈ 1.618`; `O(2ⁿ)` is a correct but loose upper bound. The space is `O(n)` (stack depth), not exponential. The cause: overlapping subproblems; `fib(n-2)` is computed twice, `fib(n-3)` three times, and so on.
+Exponential time: the recurrence is `T(n) = T(n-1) + T(n-2) + 1`, whose exact solution is `Θ(φⁿ)` with `φ ≈ 1.618`; `O(2ⁿ)` is a correct but loose upper bound. The space is `O(n)` (stack depth), not exponential. The cause: overlapping subproblems; `fib(n-2)` is computed twice, `fib(n-3)` three times, and so on.
 
 ```go
 func fibIter(n int) int {
@@ -953,7 +953,7 @@ func fibIter(n int) int {
 ### Q9 — Are two nested loops always `O(n²)`? <Badge type="warning" text="Important" /> {#q-9}
 
 ::: details Answer {open}
-**Answer:** No. You have to sum the inner loop's iterations over the whole run. Three common cases that are not `n²`: an inner loop with a constant count (`O(n)`), a logarithmic inner loop (`O(n log n)`), and an inner loop whose variable is never reset (two pointers and sliding window: `O(n)`).
+No. You have to sum the inner loop's iterations over the whole run. Three common cases that are not `n²`: an inner loop with a constant count (`O(n)`), a logarithmic inner loop (`O(n log n)`), and an inner loop whose variable is never reset (two pointers and sliding window: `O(n)`).
 
 **Real-world example:** a sliding-window rate limiter over a sorted list of timestamps: for each new request the left pointer only moves forward to drop expired events. Every timestamp enters once and leaves once: `O(1)` amortized per request.
 
@@ -965,7 +965,7 @@ func fibIter(n int) int {
 ### Q10 — How do you compute the space complexity of a recursive function? <Badge type="warning" text="Important" /> {#q-10}
 
 ::: details Answer {open}
-**Answer:** Stack space is the **maximum depth** of simultaneously open calls times the size of a frame, not the total number of calls. Add whatever memory each level allocates (for example merge sort's temporary array).
+Stack space is the **maximum depth** of simultaneously open calls times the size of a frame, not the total number of calls. Add whatever memory each level allocates (for example merge sort's temporary array).
 
 | Algorithm | Stack depth | Total auxiliary space |
 | --- | --- | --- |
@@ -981,7 +981,7 @@ func fibIter(n int) int {
 ### Q11 — Can an `O(n²)` algorithm be faster than an `O(n log n)` one? <Badge type="warning" text="Important" /> {#q-11}
 
 ::: details Answer {open}
-**Answer:** Yes, for small `n`. Big-O hides constants: if one does `2n²` operations and the other `50·n·log₂ n`, the first is faster up to about `n ≈ 190`. On top of that, simple algorithms tend to be cache-friendly and easier on the branch predictor.
+Yes, for small `n`. Big-O hides constants: if one does `2n²` operations and the other `50·n·log₂ n`, the first is faster up to about `n ≈ 190`. On top of that, simple algorithms tend to be cache-friendly and easier on the branch predictor.
 
 **Real-world example:** the sort implementations in standard libraries (pdqsort in Go, PHP's hybrid sort, Timsort in Python and Java) switch to insertion sort for small sub-arrays. Or: for 5–10 elements a linear scan of a slice beats a map lookup, because no hash is computed and everything sits in one cache line.
 
@@ -993,7 +993,7 @@ func fibIter(n int) int {
 ### Q12 — Explain the N+1 query problem in complexity terms. <Badge type="danger" text="Must-know" /> {#q-12}
 
 ::: details Answer {open}
-**Answer:** To display `n` rows you run one query for the list and `n` queries for each row's related data: `O(n)` **round-trips**. In CPU operations it may be no different from a join, but the unit of cost has changed: each round-trip is about 0.5–2 ms, hundreds of thousands of times an in-memory comparison.
+To display `n` rows you run one query for the list and `n` queries for each row's related data: `O(n)` **round-trips**. In CPU operations it may be no different from a join, but the unit of cost has changed: each round-trip is about 0.5–2 ms, hundreds of thousands of times an in-memory comparison.
 
 ```php
 // N+1: 1 query for orders + n queries for users
@@ -1016,7 +1016,7 @@ $orders = Order::with('user')->get();
 ### Q13 — The problem says `n ≤ 10⁵`. What do you conclude from that one number? <Badge type="warning" text="Important" /> {#q-13}
 
 ::: details Answer {open}
-**Answer:** With a budget of about 10⁸ operations per second, `n²` is 10¹⁰ operations: rejected. The expected solution is therefore `O(n log n)` or `O(n)`: a sort, a hash map, two pointers, a heap, binary search or a one-dimensional DP. The input constraint is effectively a hint about the algorithm.
+With a budget of about 10⁸ operations per second, `n²` is 10¹⁰ operations: rejected. The expected solution is therefore `O(n log n)` or `O(n)`: a sort, a hash map, two pointers, a heap, binary search or a one-dimensional DP. The input constraint is effectively a hint about the algorithm.
 
 | Constraint | Target complexity |
 | --- | --- |
@@ -1033,7 +1033,7 @@ $orders = Order::with('user')->get();
 ### Q14 — Name some hidden `O(n²)` patterns in everyday Go and PHP code. <Badge type="warning" text="Important" /> {#q-14}
 
 ::: details Answer {open}
-**Answer:** Anywhere an `O(n)` operation sits inside an `O(n)` loop:
+Anywhere an `O(n)` operation sits inside an `O(n)` loop:
 
 | Code | Why `O(n²)` | Replacement |
 | --- | --- | --- |
@@ -1053,7 +1053,7 @@ $orders = Order::with('user')->get();
 ### Q15 — What is ReDoS, and what does it have to do with complexity? <Badge type="info" text="Good to know" /> {#q-15}
 
 ::: details Answer {open}
-**Answer:** Backtracking regex engines, given patterns with nested repetition or overlapping alternation (`(a+)+`, `(a|a)*`, `(.*a){10}`) and an input that fails to match at the last moment, try an exponential (or high-degree polynomial) number of paths. An attacker locks a CPU core with a string of a few dozen characters.
+Backtracking regex engines, given patterns with nested repetition or overlapping alternation (`(a+)+`, `(a|a)*`, `(.*a){10}`) and an input that fails to match at the last moment, try an exponential (or high-degree polynomial) number of paths. An attacker locks a CPU core with a string of a few dozen characters.
 
 **Real-world example:** the Cloudflare outage of July 2019 (one regex in a WAF rule) and the Stack Overflow outage of July 2016 (a trailing-whitespace regex applied to a post with about 20 thousand consecutive spaces; `O(n²)` behaviour).
 
@@ -1065,7 +1065,7 @@ $orders = Order::with('user')->get();
 ### Q16 — When a problem is NP-hard, what do you do in practice? <Badge type="info" text="Good to know" /> {#q-16}
 
 ::: details Answer {open}
-**Answer:** NP-hard means we know no exact polynomial algorithm for it; it does not mean the problem cannot be solved. The practical options:
+NP-hard means we know no exact polynomial algorithm for it; it does not mean the problem cannot be solved. The practical options:
 
 | Approach | When |
 | --- | --- |
@@ -1083,7 +1083,7 @@ $orders = Order::with('user')->get();
 ### Q17 — Where does the Master theorem fail? <Badge type="info" text="Good to know" /> {#q-17}
 
 ::: details Answer {open}
-**Answer:** Three groups:
+Three groups:
 
 1. **The recurrence is not of the form `a·T(n/b) + f(n)`:** `T(n) = T(n-1) + n`, or `T(n) = T(n/3) + T(2n/3) + n` (an uneven split). For the latter the recursion tree says each level does at most `n` work and the depth is `log₁.₅ n`: `O(n log n)`.
 2. **`f(n)` differs from `n^(log_b a)` only by a logarithmic factor:** `T(n) = 2T(n/2) + n log n`. It is neither case 2 nor case 3 (the gap is not polynomial). The extended version gives `Θ(n log² n)`.
@@ -1097,7 +1097,7 @@ $orders = Order::with('user')->get();
 ### Q18 — A B-tree and a balanced binary tree are both `O(log n)`. Why do databases use the B-tree? <Badge type="info" text="Good to know" /> {#q-18}
 
 ::: details Answer {open}
-**Answer:** Because the unit of cost in a database is "one page read from disk", not "one comparison". A binary tree over 100 million keys is about 27 levels deep and every level can be a separate page (a random I/O). A B-tree keeps hundreds of keys per node, so its depth is 3–4. Both are `O(log n)`, but the base of the logarithm (2 versus several hundred) is exactly the constant that Big-O hides.
+Because the unit of cost in a database is "one page read from disk", not "one comparison". A binary tree over 100 million keys is about 27 levels deep and every level can be a separate page (a random I/O). A B-tree keeps hundreds of keys per node, so its depth is 3–4. Both are `O(log n)`, but the base of the logarithm (2 versus several hundred) is exactly the constant that Big-O hides.
 
 ```text
 binary tree, 10^8 keys:  depth ≈ log2(10^8)   ≈ 27  -> up to 27 page reads

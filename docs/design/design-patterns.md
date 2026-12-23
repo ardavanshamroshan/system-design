@@ -205,7 +205,7 @@ func GetConfig() *Config {
 ### 8.4 — The Repository pattern? <Badge type="danger" text="Must-know" /> {#q-8-4}
 
 ::: details Answer {open}
-**Answer:** A collection-like abstraction over persistence for each aggregate; the domain stays unaware of SQL and the ORM, and testing with a fake becomes easy.
+A collection-like abstraction over persistence for each aggregate; the domain stays unaware of SQL and the ORM, and testing with a fake becomes easy.
 
 ```go
 type OrderRepository interface {
@@ -220,7 +220,7 @@ type OrderRepository interface {
 ### 8.5 — The Query Object pattern (Directory / Finder)? <Badge type="warning" text="Important" /> {#q-8-5}
 
 ::: details Answer {open}
-**Answer:** A read-only class that keeps the criteria of one read in one place, so that the same `where` clauses are not copied into the controller, the CLI and the job. It has two shapes: named methods for stable domain lookups, and a filter builder for lists with many optional filters.
+A read-only class that keeps the criteria of one read in one place, so that the same `where` clauses are not copied into the controller, the CLI and the job. It has two shapes: named methods for stable domain lookups, and a filter builder for lists with many optional filters.
 
 ```php
 final class InvoiceFinder
@@ -264,7 +264,7 @@ final class InvoiceFinder
 ### 8.8 — What is wrong with Singleton and what is the alternative? <Badge type="warning" text="Important" /> {#q-8-8}
 
 ::: details Answer {open}
-**Answer:** The classic Singleton mixes two things: "have only one instance" (sometimes necessary) and "be reachable from everywhere" (global state). The problems come from the second:
+The classic Singleton mixes two things: "have only one instance" (sometimes necessary) and "be reachable from everywhere" (global state). The problems come from the second:
 
 - hidden dependencies: the function signature does not show what it depends on;
 - testing: state survives between tests and replacing it with a fake is hard;
@@ -295,7 +295,7 @@ func main() {
 ### 8.9 — The Functional Options pattern in Go? <Badge type="warning" text="Important" /> {#q-8-9}
 
 ::: details Answer {open}
-**Answer:** Go has no default arguments, named arguments or overloading. Functional Options is the idiomatic way to write a constructor with optional settings: each option is a function that modifies the object, and the constructor applies them in order after setting safe defaults.
+Go has no default arguments, named arguments or overloading. Functional Options is the idiomatic way to write a constructor with optional settings: each option is a function that modifies the object, and the constructor applies them in order after setting safe defaults.
 
 ```go
 type Server struct {
@@ -334,7 +334,7 @@ func NewServer(addr string, opts ...Option) *Server {
 ### 8.10 — Which pattern is middleware, and how does it work in Go and Laravel? <Badge type="danger" text="Must-know" /> {#q-8-10}
 
 ::: details Answer {open}
-**Answer:** A combination of two patterns: structurally it is a **Decorator** (each middleware wraps a handler and returns the same interface) and behaviourally a **Chain of Responsibility** (each link can reject the request, modify it or pass it to the next). Code before the call to `next` runs on the way in and code after it runs on the way out; like the layers of an onion.
+A combination of two patterns: structurally it is a **Decorator** (each middleware wraps a handler and returns the same interface) and behaviourally a **Chain of Responsibility** (each link can reject the request, modify it or pass it to the next). Code before the call to `next` runs on the way in and code after it runs on the way out; like the layers of an onion.
 
 ```go
 type Middleware func(http.Handler) http.Handler
@@ -394,7 +394,7 @@ final class RequireJsonBody
 ### 8.11 — How do Observer, Pub/Sub and Mediator differ? <Badge type="info" text="Good to know" /> {#q-8-11}
 
 ::: details Answer {open}
-**Answer:** All three separate the sender from the receiver, but to different degrees.
+All three separate the sender from the receiver, but to different degrees.
 
 | | Observer | Pub/Sub | Mediator |
 | --- | --- | --- | --- |
@@ -414,7 +414,7 @@ final class RequireJsonBody
 ### 8.12 — Active Record or Data Mapper? (Eloquent vs Doctrine) <Badge type="warning" text="Important" /> {#q-8-12}
 
 ::: details Answer {open}
-**Answer:** In Active Record each object is a table row and knows how to persist itself. In Data Mapper the domain object knows nothing about the database and a separate mapper reads and writes it; usually together with a Unit of Work and an Identity Map.
+In Active Record each object is a table row and knows how to persist itself. In Data Mapper the domain object knows nothing about the database and a separate mapper reads and writes it; usually together with a Unit of Work and an Identity Map.
 
 ```php
 // Active Record (Eloquent): the object knows how to save itself
@@ -445,7 +445,6 @@ $em->flush();
 ### 8.13 — How do DTO, Value Object and Entity differ? <Badge type="warning" text="Important" /> {#q-8-13}
 
 ::: details Answer {open}
-**Answer:**
 
 | | Entity | Value Object | DTO |
 | --- | --- | --- | --- |
@@ -481,7 +480,7 @@ func (e Email) String() string { return e.value }
 ### 8.14 — Template Method or Strategy? <Badge type="info" text="Good to know" /> {#q-8-14}
 
 ::: details Answer {open}
-**Answer:** Both separate the "fixed part" of an algorithm from the "variable part". Template Method does it with inheritance: the parent class holds the skeleton and the child fills in the steps (chosen at compile time, one dimension of change). Strategy does it with composition: the variable part is a separate object or function that is injected (chosen at runtime, composable and testable on its own).
+Both separate the "fixed part" of an algorithm from the "variable part". Template Method does it with inheritance: the parent class holds the skeleton and the child fills in the steps (chosen at compile time, one dimension of change). Strategy does it with composition: the variable part is a separate object or function that is injected (chosen at runtime, composable and testable on its own).
 
 | | Template Method | Strategy |
 | --- | --- | --- |
@@ -502,7 +501,7 @@ func (e Email) String() string { return e.value }
 ### 8.15 — Tell Factory Method, Abstract Factory and Builder apart with examples. <Badge type="info" text="Good to know" /> {#q-8-15}
 
 ::: details Answer {open}
-**Answer:** They answer different questions:
+They answer different questions:
 
 | Pattern | The question it answers | Output | Example |
 | --- | --- | --- | --- |

@@ -140,7 +140,7 @@ All of the guarantees above hold inside one database. As soon as an operation in
 ### 2.1 — What is ACID? <Badge type="danger" text="Must-know" /> {#q-2-1}
 
 ::: details Answer {open}
-**Answer:** Atomicity (all or nothing), Consistency (constraints hold before and after), Isolation (concurrent transactions behave as if they ran one after another) and Durability (it is permanent after commit).
+Atomicity (all or nothing), Consistency (constraints hold before and after), Isolation (concurrent transactions behave as if they ran one after another) and Durability (it is permanent after commit).
 
 **Real-world example:** A money transfer; debiting A and crediting B in one transaction. **Use case:** Every financial, inventory and booking operation.
 
@@ -150,7 +150,7 @@ All of the guarantees above hold inside one database. As soon as an operation in
 ### 2.2 — How is Atomicity implemented? <Badge type="warning" text="Important" /> {#q-2-2}
 
 ::: details Answer {open}
-**Answer:** With a log. In the undo model (InnoDB) the previous value is kept and restored on rollback. In Postgres a new row version is written and the transaction's status (commit or abort) decides whether it is visible; so rollback is nearly free.
+With a log. In the undo model (InnoDB) the previous value is kept and restored on rollback. In Postgres a new row version is written and the transaction's status (commit or abort) decides whether it is visible; so rollback is nearly free.
 
 **Real-world example:** An error in the middle of inserting 1000 rows; none of them are visible. **Use case:** A savepoint for a partial rollback inside one transaction.
 
@@ -160,7 +160,7 @@ All of the guarantees above hold inside one database. As soon as an operation in
 ### 2.3 — What exactly does Durability guarantee? <Badge type="warning" text="Important" /> {#q-2-3}
 
 ::: details Answer {open}
-**Answer:** The commit record is fsynced to disk before the response goes to the client. Group commit writes several transactions with one fsync. In Postgres the `synchronous_commit` parameter sets the level: `off` (fast; risk of losing the last few transactions), `on` and `remote_apply` (waits until it is applied on the standby).
+The commit record is fsynced to disk before the response goes to the client. Group commit writes several transactions with one fsync. In Postgres the `synchronous_commit` parameter sets the level: `off` (fast; risk of losing the last few transactions), `on` and `remote_apply` (waits until it is applied on the standby).
 
 **Real-world example:** A low-value event log with `off`; payments with a synchronous standby. **Use case:** Deciding your RPO.
 
@@ -170,7 +170,7 @@ All of the guarantees above hold inside one database. As soon as an operation in
 ### 2.4 — How does Consistency in ACID differ from Consistency in CAP? <Badge type="warning" text="Important" /> {#q-2-4}
 
 ::: details Answer {open}
-**Answer:** In ACID it means the data's constraints and invariants keep holding. In CAP it means all nodes see one identical, fresh value (linearizability).
+In ACID it means the data's constraints and invariants keep holding. In CAP it means all nodes see one identical, fresh value (linearizability).
 
 **Real-world example:** The constraint "balance must not go negative" is the first kind; "the replica still shows the old value" is the second kind.
 :::
@@ -178,7 +178,7 @@ All of the guarantees above hold inside one database. As soon as an operation in
 ### 2.5 — Isolation levels and read phenomena? <Badge type="danger" text="Must-know" /> {#q-2-5}
 
 ::: details Answer {open}
-**Answer:** A dirty read is reading uncommitted data; a non-repeatable read is two different values for one row; a phantom is new rows appearing when a range query is repeated. Read Committed prevents the first, Repeatable Read prevents the second, and Serializable prevents all of them.
+A dirty read is reading uncommitted data; a non-repeatable read is two different values for one row; a phantom is new rows appearing when a range query is repeated. Read Committed prevents the first, Repeatable Read prevents the second, and Serializable prevents all of them.
 
 **Postgres note:** The Read Uncommitted level is effectively Read Committed; its Repeatable Read is snapshot isolation; Serializable is implemented with SSI and the `40001` error must be retried.
 
@@ -188,7 +188,7 @@ All of the guarantees above hold inside one database. As soon as an operation in
 ### 2.6 — What is a lost update and how do you prevent it? <Badge type="danger" text="Must-know" /> {#q-2-6}
 
 ::: details Answer {open}
-**Answer:** Two transactions read a value, both write based on the old value and one of the changes is lost. Four ways:
+Two transactions read a value, both write based on the old value and one of the changes is lost. Four ways:
 
 1. Atomic update: `UPDATE t SET n = n - 1 WHERE id = ?`
 2. Pessimistic lock: `SELECT ... FOR UPDATE`
@@ -201,7 +201,7 @@ All of the guarantees above hold inside one database. As soon as an operation in
 ### 2.7 — What is write skew and why is snapshot isolation not enough? <Badge type="warning" text="Important" /> {#q-2-7}
 
 ::: details Answer {open}
-**Answer:** Two transactions read shared data, each changes a different row and together they break a rule. Because the rows differ, no write conflict is seen.
+Two transactions read shared data, each changes a different row and together they break a rule. Because the rows differ, no write conflict is seen.
 
 **Real-world example:** Two on-call doctors check at the same time that "someone else is on" and both go off. **Use case:** The fix: Serializable, or a lock on the shared row (`FOR UPDATE`), or a constraint in the database (an exclusion constraint for range bookings).
 :::
@@ -209,7 +209,7 @@ All of the guarantees above hold inside one database. As soon as an operation in
 ### 2.8 — Savepoints and nested transactions? <Badge type="warning" text="Important" /> {#q-2-8}
 
 ::: details Answer {open}
-**Answer:** Relational databases do not have true nested transactions; a savepoint is a point you can roll back to without rolling back further.
+Relational databases do not have true nested transactions; a savepoint is a point you can roll back to without rolling back further.
 
 **Real-world example:** Nested `DB::transaction()` in Laravel is implemented with savepoints. **Use case:** Continuing a batch when one item fails.
 
@@ -219,7 +219,7 @@ All of the guarantees above hold inside one database. As soon as an operation in
 ### 2.9 — Why is a long transaction dangerous? <Badge type="danger" text="Must-know" /> {#q-2-9}
 
 ::: details Answer {open}
-**Answer:** It holds locks, blocks VACUUM, creates lag and occupies a pool connection.
+It holds locks, blocks VACUUM, creates lag and occupies a pool connection.
 
 **Real-world example:** An HTTP call to the payment gateway inside a transaction. **Use case:** Do external work before or after the transaction and coordinate with an Outbox.
 :::
@@ -227,7 +227,7 @@ All of the guarantees above hold inside one database. As soon as an operation in
 ### 2.10 — How do you write a transaction with retry? <Badge type="warning" text="Important" /> {#q-2-10}
 
 ::: details Answer {open}
-**Answer:** Serialization (`40001`) and deadlock (`40P01`) errors are transient and the whole transaction must be run again from the start; so the body must have no external side effects.
+Serialization (`40001`) and deadlock (`40P01`) errors are transient and the whole transaction must be run again from the start; so the body must have no external side effects.
 
 ```go
 func withTx(ctx context.Context, db *sql.DB, fn func(*sql.Tx) error) error {
@@ -257,7 +257,7 @@ func withTx(ctx context.Context, db *sql.DB, fn func(*sql.Tx) error) error {
 ### 2.11 — ACID or BASE? Transactions across several services? <Badge type="warning" text="Important" /> {#q-2-11}
 
 ::: details Answer {open}
-**Answer:** ACID inside one service; between services, eventual consistency with Saga, Outbox and idempotent consumers. 2PC is possible but blocking and fragile.
+ACID inside one service; between services, eventual consistency with Saga, Outbox and idempotent consumers. 2PC is possible but blocking and fragile.
 
 **Real-world example:** Order and payment in two separate services.
 :::
@@ -265,7 +265,7 @@ func withTx(ctx context.Context, db *sql.DB, fn func(*sql.Tx) error) error {
 ### 2.12 — How exactly do Read Committed and Repeatable Read differ in behaviour in Postgres? <Badge type="danger" text="Must-know" /> {#q-2-12}
 
 ::: details Answer {open}
-**Answer:** Two differences. First, the timing of the snapshot: in Read Committed every statement takes a fresh snapshot, in Repeatable Read the whole transaction works with the snapshot of its first statement (not the moment of `BEGIN`). Second, the behaviour when writing to a row that another transaction changed concurrently: in Read Committed the statement waits, and after the other side commits it re-evaluates the `WHERE` condition against the new version and carries on; in Repeatable Read it is aborted with error `40001` (`could not serialize access due to concurrent update`) and you have to retry the whole transaction.
+Two differences. First, the timing of the snapshot: in Read Committed every statement takes a fresh snapshot, in Repeatable Read the whole transaction works with the snapshot of its first statement (not the moment of `BEGIN`). Second, the behaviour when writing to a row that another transaction changed concurrently: in Read Committed the statement waits, and after the other side commits it re-evaluates the `WHERE` condition against the new version and carries on; in Repeatable Read it is aborted with error `40001` (`could not serialize access due to concurrent update`) and you have to retry the whole transaction.
 
 ```sql
 -- session A                                   -- session B
@@ -284,7 +284,7 @@ COMMIT;
 ### 2.13 — What is autocommit and what traps does it have in Go and PHP? <Badge type="danger" text="Must-know" /> {#q-2-13}
 
 ::: details Answer {open}
-**Answer:** Without an explicit `BEGIN`, every statement is its own independent transaction and is committed immediately. So two consecutive statements are not atomic: if the process dies between them, the first one stays and the second never ran. The common trap in Go is running a query inside a transaction with `db` instead of `tx`; that query runs on another connection from the pool and outside the transaction.
+Without an explicit `BEGIN`, every statement is its own independent transaction and is committed immediately. So two consecutive statements are not atomic: if the process dies between them, the first one stays and the second never ran. The common trap in Go is running a query inside a transaction with `db` instead of `tx`; that query runs on another connection from the pool and outside the transaction.
 
 ```go
 tx, _ := db.BeginTx(ctx, nil)
@@ -304,7 +304,7 @@ That line has three problems: it is not undone by the rollback, it does not see 
 ### 2.14 — Why should you not send an email, a queue job or an event inside a transaction? <Badge type="danger" text="Must-know" /> {#q-2-14}
 
 ::: details Answer {open}
-**Answer:** An external side effect is not undone by a rollback and its ordering relative to the commit is not guaranteed. Two common failures: (1) the job goes onto the queue before the commit, a worker picks it up immediately and does not find the row (`ModelNotFoundException`) or sees old data; (2) the email or event is sent but the transaction is rolled back afterwards and the customer has received a receipt for an order that does not exist.
+An external side effect is not undone by a rollback and its ordering relative to the commit is not guaranteed. Two common failures: (1) the job goes onto the queue before the commit, a worker picks it up immediately and does not find the row (`ModelNotFoundException`) or sees old data; (2) the email or event is sent but the transaction is rolled back afterwards and the customer has received a receipt for an order that does not exist.
 
 ```php
 DB::transaction(function () use ($user) {
@@ -323,7 +323,7 @@ DB::transaction(function () use ($user) {
 ### 2.15 — What do you do if the connection drops right at `COMMIT`? How do you build a safe retry? <Badge type="warning" text="Important" /> {#q-2-15}
 
 ::: details Answer {open}
-**Answer:** The outcome is unknown: the commit may have happened and only the response failed to arrive. Errors `40001` and `40P01` mean "it definitely did not happen" and a blind retry is safe; a network error or timeout during commit is not like that, and a blind retry means debiting the account twice. The solution is for the transaction itself to be idempotent: a unique key per request, with a UNIQUE constraint, recorded in the same transaction.
+The outcome is unknown: the commit may have happened and only the response failed to arrive. Errors `40001` and `40P01` mean "it definitely did not happen" and a blind retry is safe; a network error or timeout during commit is not like that, and a blind retry means debiting the account twice. The solution is for the transaction itself to be idempotent: a unique key per request, with a UNIQUE constraint, recorded in the same transaction.
 
 ```sql
 BEGIN;
@@ -342,7 +342,7 @@ COMMIT;
 ### 2.16 — How do 2PC and XA work and why are they rarely used? <Badge type="info" text="Good to know" /> {#q-2-16}
 
 ::: details Answer {open}
-**Answer:** In phase one (prepare) the coordinator asks every participant to take the transaction to the brink of commit and promise that it can commit; in phase two, if everyone promised it issues the commit, otherwise a rollback. XA is the standard interface for this protocol. In Postgres it is implemented with `PREPARE TRANSACTION` and is off by default (`max_prepared_transactions = 0`).
+In phase one (prepare) the coordinator asks every participant to take the transaction to the brink of commit and promise that it can commit; in phase two, if everyone promised it issues the commit, otherwise a rollback. XA is the standard interface for this protocol. In Postgres it is implemented with `PREPARE TRANSACTION` and is off by default (`max_prepared_transactions = 0`).
 
 ```sql
 -- on each participant
@@ -365,7 +365,7 @@ SELECT gid, prepared FROM pg_prepared_xacts;
 ### 2.17 — What is a deferred constraint and where is it needed? <Badge type="info" text="Good to know" /> {#q-2-17}
 
 ::: details Answer {open}
-**Answer:** By default constraints are checked immediately after every statement (and an ordinary UNIQUE in Postgres even row by row). A constraint declared `DEFERRABLE` can be postponed until commit; that is, a temporarily invalid state is allowed in the middle of the transaction, provided it is valid at the end. Only UNIQUE, PRIMARY KEY, FOREIGN KEY and EXCLUDE have this capability; `NOT NULL` and `CHECK` are always immediate.
+By default constraints are checked immediately after every statement (and an ordinary UNIQUE in Postgres even row by row). A constraint declared `DEFERRABLE` can be postponed until commit; that is, a temporarily invalid state is allowed in the middle of the transaction, provided it is valid at the end. Only UNIQUE, PRIMARY KEY, FOREIGN KEY and EXCLUDE have this capability; `NOT NULL` and `CHECK` are always immediate.
 
 ```sql
 ALTER TABLE slides
@@ -387,7 +387,7 @@ COMMIT; -- checked here
 ### 2.18 — What is a read-only transaction good for? How do you run a long report safely? <Badge type="info" text="Good to know" /> {#q-2-18}
 
 ::: details Answer {open}
-**Answer:** A transaction is meaningful for reads too: several `SELECT`s in one Repeatable Read transaction all read from one snapshot and their numbers agree with each other. `READ ONLY` prevents accidental writes and documents the intent. `pg_dump` takes a consistent backup in exactly this way.
+A transaction is meaningful for reads too: several `SELECT`s in one Repeatable Read transaction all read from one snapshot and their numbers agree with each other. `READ ONLY` prevents accidental writes and documents the intent. `pg_dump` takes a consistent backup in exactly this way.
 
 ```sql
 BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY;

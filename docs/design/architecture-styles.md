@@ -233,7 +233,7 @@ The three that are violated most: 3 (config in the image), 6 (uploaded files on 
 ### 9.1 — Layered versus Hexagonal, Onion and Clean? <Badge type="danger" text="Must-know" /> {#q-9-1}
 
 ::: details Answer {open}
-**Answer:** Layered has three layers and dependencies point downward; so the business depends on the database. In Hexagonal (Ports &amp; Adapters) the domain is at the centre and defines ports; adapters are outside and dependencies point inward. Onion and Clean are the same idea with concentric rings.
+Layered has three layers and dependencies point downward; so the business depends on the database. In Hexagonal (Ports &amp; Adapters) the domain is at the centre and defines ports; adapters are outside and dependencies point inward. Onion and Clean are the same idea with concentric rings.
 
 ```text
 internal/order/
@@ -250,7 +250,7 @@ internal/order/
 ### 9.2 — DDD concepts? <Badge type="danger" text="Must-know" /> {#q-9-2}
 
 ::: details Answer {open}
-**Answer:** Strategic: Ubiquitous Language, Bounded Context, Anti-Corruption Layer. Tactical: Entity, Value Object, Aggregate, Domain Event.
+Strategic: Ubiquitous Language, Bounded Context, Anti-Corruption Layer. Tactical: Entity, Value Object, Aggregate, Domain Event.
 
 **Real-world example:** "Product" in the catalogue is not the same as "Product" in the warehouse.
 :::
@@ -258,7 +258,7 @@ internal/order/
 ### 9.3 — CQRS and its relationship to Event Sourcing? <Badge type="danger" text="Must-know" /> {#q-9-3}
 
 ::: details Answer {open}
-**Answer:** Separating the write model from the read model. "CQRS light" means the same database and only separate classes for commands and queries. The full form has a separate read model that is updated by events. Event Sourcing almost always needs CQRS, but CQRS without it is common.
+Separating the write model from the read model. "CQRS light" means the same database and only separate classes for commands and queries. The full form has a separate read model that is updated by events. Event Sourcing almost always needs CQRS, but CQRS without it is common.
 
 **Real-world example:** placing an order in Postgres and searching from Elasticsearch. <strong class="qa-trap">Interview trap:</strong> the user does not see their own change immediately.
 :::
@@ -266,7 +266,7 @@ internal/order/
 ### 9.4 — Event Sourcing? <Badge type="warning" text="Important" /> {#q-9-4}
 
 ::: details Answer {open}
-**Answer:** Instead of the current state, a sequence of immutable events is stored and the state is obtained by replay.
+Instead of the current state, a sequence of immutable events is stored and the state is obtained by replay.
 
 **Real-world example:** a wallet ledger. **Use case:** financial and compliance domains.
 :::
@@ -286,7 +286,7 @@ internal/order/
 ### 9.6 — When Microservices and when a Monolith? <Badge type="danger" text="Must-know" /> {#q-9-6}
 
 ::: details Answer {open}
-**Answer:** Microservices when several independent teams slow each other down and the domain boundaries are clear. A monolith when the team is small and the domain is unknown.
+Microservices when several independent teams slow each other down and the domain boundaries are clear. A monolith when the team is small and the domain is unknown.
 
 **Real-world example:** in 2023 the Prime Video team moved a monitoring service back from distributed serverless to a monolith. <strong class="qa-trap">Interview trap:</strong> one service and one database can implement every boundary; you do not need a microservice for each concept.
 :::
@@ -294,7 +294,7 @@ internal/order/
 ### 9.7 — Twelve-Factor and stateless? <Badge type="warning" text="Important" /> {#q-9-7}
 
 ::: details Answer {open}
-**Answer:** Configuration in env, stateless processes, logs to stdout.
+Configuration in env, stateless processes, logs to stdout.
 
 **Real-world example:** sessions in Redis instead of process memory.
 :::
@@ -302,7 +302,7 @@ internal/order/
 ### 9.8 — How do you decide an Aggregate's boundary? <Badge type="danger" text="Must-know" /> {#q-9-8}
 
 ::: details Answer {open}
-**Answer:** An Aggregate is the boundary of immediate consistency: everything that must be correct together *in the same transaction* is inside one aggregate, and the rest is outside. Four practical rules:
+An Aggregate is the boundary of immediate consistency: everything that must be correct together *in the same transaction* is inside one aggregate, and the rest is outside. Four practical rules:
 
 - find the real invariant ("the total of the lines must not exceed the credit limit"); only what that rule needs belongs inside the boundary;
 - keep it small; a large aggregate means a large lock, heavy loading and concurrency conflicts;
@@ -326,7 +326,7 @@ internal/order/
 ### 9.9 — Anemic Domain Model versus Rich; is rich always better? <Badge type="warning" text="Important" /> {#q-9-9}
 
 ::: details Answer {open}
-**Answer:** In an anemic model the objects are only data (getters and setters) and all the rules are written in service classes (Transaction Script). In a rich model the rule sits next to the data and the object does not allow itself to enter an invalid state.
+In an anemic model the objects are only data (getters and setters) and all the rules are written in service classes (Transaction Script). In a rich model the rule sits next to the data and the object does not allow itself to enter an invalid state.
 
 | | Anemic / Transaction Script | Rich Domain Model |
 | --- | --- | --- |
@@ -363,7 +363,7 @@ final class Order
 ### 9.10 — In which layer does validation happen? <Badge type="warning" text="Important" /> {#q-9-10}
 
 ::: details Answer {open}
-**Answer:** "Validation" is four different things and each has its own place:
+"Validation" is four different things and each has its own place:
 
 | Kind | Question | Where | Result of failure |
 | --- | --- | --- | --- |
@@ -384,7 +384,7 @@ The guiding principle: the edge for user experience (a good, early error message
 ### 9.11 — How do you define and enforce module boundaries in a Modular Monolith? <Badge type="warning" text="Important" /> {#q-9-11}
 
 ::: details Answer {open}
-**Answer:** A boundary that is only a "team agreement" erodes within six months. Each module needs three things: a small public API (interfaces, DTOs and events), unreachable internals, and exclusive ownership of its tables.
+A boundary that is only a "team agreement" erodes within six months. Each module needs three things: a small public API (interfaces, DTOs and events), unreachable internals, and exclusive ownership of its tables.
 
 **Steps:**
 
@@ -412,7 +412,7 @@ arch('billing does not reach into order internals')
 ### 9.12 — What is an ADR and why does it matter? <Badge type="info" text="Good to know" /> {#q-9-12}
 
 ::: details Answer {open}
-**Answer:** An Architecture Decision Record is a short document (one page) that records one architectural decision together with its context and consequences. The code says "what"; the ADR says "why this and not that". It is kept in the repo next to the code, is numbered and is immutable: a new decision "supersedes" the earlier ADR, it does not edit it.
+An Architecture Decision Record is a short document (one page) that records one architectural decision together with its context and consequences. The code says "what"; the ADR says "why this and not that". It is kept in the repo next to the code, is numbered and is immutable: a new decision "supersedes" the earlier ADR, it does not edit it.
 
 ```text
 # ADR-0012: Use the outbox pattern for publishing order events
@@ -445,7 +445,7 @@ Consequences
 ### 9.13 — What is Vertical Slice Architecture and how does it differ from layering? <Badge type="info" text="Good to know" /> {#q-9-13}
 
 ::: details Answer {open}
-**Answer:** Instead of a horizontal cut (controller, service, repository), the code is cut by *use case*: each feature has one folder that contains everything it needs (request, handler, validation, query, response). Coupling between slices is low and cohesion inside each slice is high.
+Instead of a horizontal cut (controller, service, repository), the code is cut by *use case*: each feature has one folder that contains everything it needs (request, handler, validation, query, response). Coupling between slices is low and cohesion inside each slice is high.
 
 ```text
 internal/order/
@@ -472,7 +472,7 @@ internal/order/
 ### 9.14 — Conway's law and fitness functions in architecture? <Badge type="info" text="Good to know" /> {#q-9-14}
 
 ::: details Answer {open}
-**Answer:** **Conway's law:** the structure of a system mirrors the communication structure of the organisation that builds it. Three teams building a compiler deliver a three-pass compiler. The practical consequence (the Inverse Conway Maneuver): if you want a particular architecture, arrange the teams in that shape first; each team fully owns one bounded context.
+**Conway's law:** the structure of a system mirrors the communication structure of the organisation that builds it. Three teams building a compiler deliver a three-pass compiler. The practical consequence (the Inverse Conway Maneuver): if you want a particular architecture, arrange the teams in that shape first; each team fully owns one bounded context.
 
 **Fitness function:** an automated check that continuously measures one architectural characteristic, so that the architecture is something executable that can fail in CI rather than a document.
 
@@ -493,7 +493,7 @@ internal/order/
 ### 9.15 — Where is Serverless a good fit and what is a cold start? <Badge type="info" text="Good to know" /> {#q-9-15}
 
 ::: details Answer {open}
-**Answer:** In FaaS, code runs as a function in response to an event, the platform manages scaling from zero up to a concurrency limit and you pay only for execution time. A **cold start** is the delay of the first invocation when no warm instance exists: creating the execution environment, loading the code and initialising. Depending on the runtime and the package size it takes from tens of milliseconds to a few seconds.
+In FaaS, code runs as a function in response to an event, the platform manages scaling from zero up to a concurrency limit and you pay only for execution time. A **cold start** is the delay of the first invocation when no warm instance exists: creating the execution environment, loading the code and initialising. Depending on the runtime and the package size it takes from tens of milliseconds to a few seconds.
 
 | Good for | Bad for |
 | --- | --- |
@@ -512,7 +512,7 @@ internal/order/
 ### 9.16 — Multi-Tenant architecture: data isolation models? <Badge type="warning" text="Important" /> {#q-9-16}
 
 ::: details Answer {open}
-**Answer:** Three main models, on a spectrum from "cheap and shared" to "expensive and isolated":
+Three main models, on a spectrum from "cheap and shared" to "expensive and isolated":
 
 | | Shared tables (`tenant_id` column) | Schema per tenant | Database per tenant |
 | --- | --- | --- | --- |

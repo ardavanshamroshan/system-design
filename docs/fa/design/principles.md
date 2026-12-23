@@ -311,7 +311,7 @@ func NewCheckout(gw PaymentGateway) *Checkout { return &Checkout{gw: gw} }
 ### ۷.۲ — DRY، KISS، YAGNI، Law of Demeter و Composition over Inheritance؟ <Badge type="warning" text="مهم" /> {#q-7-2}
 
 ::: details پاسخ {open}
-**پاسخ:** تکرار دانش را حذف کن؛ ساده‌ترین راه‌حل؛ چیزی که لازم نیست نساز؛ فقط با همسایه‌ی مستقیم حرف بزن؛ رفتار را با Composition بساز.
+تکرار دانش را حذف کن؛ ساده‌ترین راه‌حل؛ چیزی که لازم نیست نساز؛ فقط با همسایه‌ی مستقیم حرف بزن؛ رفتار را با Composition بساز.
 
 **مثال واقعی:** در Go Inheritance نیست و embedding داریم؛ در PHP trait و Dependency Injection.
 :::
@@ -319,13 +319,13 @@ func NewCheckout(gw PaymentGateway) *Checkout { return &Checkout{gw: gw} }
 ### ۷.۳ — Cohesion و Coupling؟ <Badge type="warning" text="مهم" /> {#q-7-3}
 
 ::: details پاسخ {open}
-**پاسخ:** Cohesion بالا یعنی اجزای یک Module یک هدف دارند؛ coupling کم یعنی تغییر یکی دیگری را نمی‌شکند.
+Cohesion بالا یعنی اجزای یک Module یک هدف دارند؛ coupling کم یعنی تغییر یکی دیگری را نمی‌شکند.
 :::
 
 ### ۷.۴ — Dependency Injection و IoC؟ <Badge type="danger" text="حیاتی" /> {#q-7-4}
 
 ::: details پاسخ {open}
-**پاسخ:** Object Dependencyهایش را از بیرون می‌گیرد. در Go معمولاً دستی در `main`؛ در PHP Container Laravel و Symfony.
+Object Dependencyهایش را از بیرون می‌گیرد. در Go معمولاً دستی در `main`؛ در PHP Container Laravel و Symfony.
 
 **مثال واقعی:** تعویض `SmtpMailer` با `FakeMailer` در Test. <strong class="qa-trap">دام مصاحبه:</strong> Service Locator Anti-pattern است.
 :::
@@ -333,13 +333,13 @@ func NewCheckout(gw PaymentGateway) *Checkout { return &Checkout{gw: gw} }
 ### ۷.۵ — چرا state سراسری بد است؟ <Badge type="warning" text="مهم" /> {#q-7-5}
 
 ::: details پاسخ {open}
-**پاسخ:** Dependency پنهان و Test سخت. در Go منبع data race است؛ در PHP با runtime ماندگار بین requestها نشت می‌کند.
+Dependency پنهان و Test سخت. در Go منبع data race است؛ در PHP با runtime ماندگار بین requestها نشت می‌کند.
 :::
 
 ### ۷.۶ — «Accept interfaces, return structs» در Go یعنی چه؟ <Badge type="danger" text="حیاتی" /> {#q-7-6}
 
 ::: details پاسخ {open}
-**پاسخ:** تابع در ورودی کوچک‌ترین Interfaceای را بپذیرد که لازم دارد، و در خروجی نوع مشخص (concrete) برگرداند. Interface را Consumer تعریف می‌کند، نه Packageای که پیاده‌سازی را دارد؛ چون در Go پیاده‌سازی ضمنی است، لازم نیست Producer از قبل بداند چه کسی چه چیزی می‌خواهد.
+تابع در ورودی کوچک‌ترین Interfaceای را بپذیرد که لازم دارد، و در خروجی نوع مشخص (concrete) برگرداند. Interface را Consumer تعریف می‌کند، نه Packageای که پیاده‌سازی را دارد؛ چون در Go پیاده‌سازی ضمنی است، لازم نیست Producer از قبل بداند چه کسی چه چیزی می‌خواهد.
 
 ```go
 // package postgres: returns the concrete type, exports no interface
@@ -363,7 +363,7 @@ func NewCheckout(orders orderSaver) *Checkout { return &Checkout{orders: orders}
 ### ۷.۷ — نقض Liskov در کد واقعی چه شکلی است؟ <Badge type="warning" text="مهم" /> {#q-7-7}
 
 ::: details پاسخ {open}
-**پاسخ:** هر جا فراخواننده مجبور شود نوع واقعی را بداند، LSP شکسته است. شکل‌های رایج:
+هر جا فراخواننده مجبور شود نوع واقعی را بداند، LSP شکسته است. شکل‌های رایج:
 
 | نقض | مثال |
 | --- | --- |
@@ -384,7 +384,7 @@ func NewCheckout(orders orderSaver) *Checkout { return &Checkout{orders: orders}
 ### ۷.۸ — DRY کی ضرر می‌زند؟ <Badge type="danger" text="حیاتی" /> {#q-7-8}
 
 ::: details پاسخ {open}
-**پاسخ:** وقتی شباهت ظاهری را با دانش مشترک اشتباه بگیری. سه جای رایج:
+وقتی شباهت ظاهری را با دانش مشترک اشتباه بگیری. سه جای رایج:
 
 - **Abstraction اشتباه:** دو تکه کد شبیه یکی می‌شوند و بعد با flag و `if` از هم جدا نگه داشته می‌شوند. نشانه: پارامتر `bool`، نام‌های کلی مثل `process` یا `handle`، و فراخواننده‌هایی که هر کدام فقط نصف تابع را لازم دارند.
 - **اشتراک بین مرزها:** یک Package `common` یا `shared` که DTO و مدل را بین چند سرویس یا bounded context مشترک می‌کند. نتیجه: هیچ سرویسی جدا deploy نمی‌شود (distributed monolith). بین سرویس‌ها قرارداد مشترک است، نه کد.
@@ -400,7 +400,7 @@ func NewCheckout(orders orderSaver) *Checkout { return &Checkout{orders: orders}
 ### ۷.۹ — چرا می‌گویند سختی Test نشانه‌ی طراحی بد است؟ <Badge type="warning" text="مهم" /> {#q-7-9}
 
 ::: details پاسخ {open}
-**پاسخ:** Test اولین Consumer کد است. اگر برای ساختن یک Object در Test به Database، ساعت سیستم، متغیر محیطی و پنج mock نیاز داری، همان coupling در production هم هست و فقط دیده نمی‌شود.
+Test اولین Consumer کد است. اگر برای ساختن یک Object در Test به Database، ساعت سیستم، متغیر محیطی و پنج mock نیاز داری، همان coupling در production هم هست و فقط دیده نمی‌شود.
 
 | درد در Test | مشکل طراحی | درمان |
 | --- | --- | --- |
@@ -429,7 +429,7 @@ func (t TokenIssuer) ExpiresAt() time.Time { return t.now().Add(15 * time.Minute
 ### ۷.۱۰ — Immutability چه کمکی می‌کند و در Go و PHP چطور به دستش می‌آوری؟ <Badge type="info" text="تکمیلی" /> {#q-7-10}
 
 ::: details پاسخ {open}
-**پاسخ:** Object Immutable بعد از ساخت همیشه معتبر است: validation یک بار در constructor انجام می‌شود، اشتراکش بین goroutineها یا requestها بی‌خطر است و «چه کسی این را عوض کرد؟» دیگر سؤال نیست. هزینه‌اش تخصیص حافظه‌ی بیشتر است که جز در مسیرهای داغ اهمیتی ندارد.
+Object Immutable بعد از ساخت همیشه معتبر است: validation یک بار در constructor انجام می‌شود، اشتراکش بین goroutineها یا requestها بی‌خطر است و «چه کسی این را عوض کرد؟» دیگر سؤال نیست. هزینه‌اش تخصیص حافظه‌ی بیشتر است که جز در مسیرهای داغ اهمیتی ندارد.
 
 ```php
 final readonly class Money
@@ -462,7 +462,7 @@ final readonly class Money
 ### ۷.۱۱ — Encapsulation و «Tell, Don't Ask»؟ <Badge type="info" text="تکمیلی" /> {#q-7-11}
 
 ::: details پاسخ {open}
-**پاسخ:** Encapsulation یعنی قاعده کنار داده‌ای باشد که از آن محافظت می‌کند، تا حالت نامعتبر اصلاً قابل ساختن نباشد. getter و setter برای هر Field Encapsulation نیست؛ همان Field public است با تشریفات بیشتر.
+Encapsulation یعنی قاعده کنار داده‌ای باشد که از آن محافظت می‌کند، تا حالت نامعتبر اصلاً قابل ساختن نباشد. getter و setter برای هر Field Encapsulation نیست؛ همان Field public است با تشریفات بیشتر.
 
 ```go
 // ask: the rule is repeated (and eventually forgotten) in every caller
@@ -493,7 +493,7 @@ func (a *Account) Withdraw(amount int64) error {
 ### ۷.۱۲ — با بدهی فنی چه می‌کنی و refactor بزرگ را چطور پیش می‌بری؟ <Badge type="danger" text="حیاتی" /> {#q-7-12}
 
 ::: details پاسخ {open}
-**پاسخ:** بدهی فنی مثل وام است: گاهی آگاهانه می‌گیری تا زودتر برسی، ولی بهره‌اش (کندی هر تغییر بعدی) را می‌پردازی. همه‌اش را لازم نیست صاف کنی؛ فقط آن بخشی که بهره‌ی بالا دارد.
+بدهی فنی مثل وام است: گاهی آگاهانه می‌گیری تا زودتر برسی، ولی بهره‌اش (کندی هر تغییر بعدی) را می‌پردازی. همه‌اش را لازم نیست صاف کنی؛ فقط آن بخشی که بهره‌ی بالا دارد.
 
 **گام‌ها:**
 
@@ -512,7 +512,7 @@ func (a *Account) Withdraw(amount int64) error {
 ### ۷.۱۳ — در code review به چه چیزهایی و با چه ترتیبی نگاه می‌کنی؟ <Badge type="warning" text="مهم" /> {#q-7-13}
 
 ::: details پاسخ {open}
-**پاسخ:** از گران‌ترین اشتباه به ارزان‌ترین؛ چیزی که بعد از merge برگرداندنش سخت است اول.
+از گران‌ترین اشتباه به ارزان‌ترین؛ چیزی که بعد از merge برگرداندنش سخت است اول.
 
 | اولویت | چه چیزی | نمونه‌ی سؤال |
 | --- | --- | --- |
@@ -535,7 +535,7 @@ func (a *Account) Withdraw(amount int64) error {
 ### ۷.۱۴ — مدیریت خطا به‌عنوان بخشی از طراحی API؟ <Badge type="warning" text="مهم" /> {#q-7-14}
 
 ::: details پاسخ {open}
-**پاسخ:** خطاهایی که یک تابع برمی‌گرداند جزو قرارداد آن‌اند. سه تصمیم طراحی: فراخواننده کدام خطاها را باید از هم تشخیص دهد (نبودن، تعارض، گذرا، دائمی)، خطای Layer پایین کجا به خطای Domain ترجمه می‌شود، و چه کسی Log می‌کند (فقط یک جا، در مرز).
+خطاهایی که یک تابع برمی‌گرداند جزو قرارداد آن‌اند. سه تصمیم طراحی: فراخواننده کدام خطاها را باید از هم تشخیص دهد (نبودن، تعارض، گذرا، دائمی)، خطای Layer پایین کجا به خطای Domain ترجمه می‌شود، و چه کسی Log می‌کند (فقط یک جا، در مرز).
 
 ```go
 var ErrNotFound = errors.New("order: not found")
@@ -569,7 +569,7 @@ func (r *Repo) ByID(ctx context.Context, id int64) (Order, error) {
 ### ۷.۱۵ — «بهینه‌سازی زودهنگام» یعنی چه و مرزش کجاست؟ <Badge type="info" text="تکمیلی" /> {#q-7-15}
 
 ::: details پاسخ {open}
-**پاسخ:** یعنی پیچیده‌کردن کد برای سرعتی که هنوز اندازه نگرفته‌ای و معلوم نیست لازم باشد. ترتیب درست: درست کار کند → خوانا باشد → اندازه بگیر → فقط Bottleneck را بهینه کن. بیشتر زمان اجرا در بخش کوچکی از کد می‌گذرد و حدس انسان درباره‌ی اینکه کدام بخش، معمولاً غلط است.
+یعنی پیچیده‌کردن کد برای سرعتی که هنوز اندازه نگرفته‌ای و معلوم نیست لازم باشد. ترتیب درست: درست کار کند → خوانا باشد → اندازه بگیر → فقط Bottleneck را بهینه کن. بیشتر زمان اجرا در بخش کوچکی از کد می‌گذرد و حدس انسان درباره‌ی اینکه کدام بخش، معمولاً غلط است.
 
 چیزهایی که «زودهنگام» نیستند و باید از اول درست باشند، چون بعداً عوض‌کردنشان گران است:
 

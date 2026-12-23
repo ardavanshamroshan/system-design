@@ -75,7 +75,12 @@ function applyFilter(next: Filter) {
 
 onMounted(() => {
   const c = { must: 0, important: 0, extra: 0 }
-  for (const { level } of questions()) {
+  for (const { heading, level } of questions()) {
+    // Identify each repeated answer toggle by its associated question.
+    const answer = heading.nextElementSibling
+    if (answer instanceof HTMLDetailsElement) {
+      answer.querySelector('summary')?.setAttribute('aria-describedby', heading.id)
+    }
     if (level === 1) c.must++
     else if (level === 2) c.important++
     else c.extra++
@@ -92,11 +97,11 @@ onMounted(() => {
     </div>
     <div class="qa-controls__row">
       <span class="qa-controls__label">{{ t.show }}</span>
-      <button type="button" :class="{ active: filter === 'all' }" @click="applyFilter('all')">{{ t.all }}</button>
-      <button type="button" :class="{ active: filter === 'important' }" @click="applyFilter('important')">
+      <button type="button" :aria-pressed="filter === 'all'" :class="{ active: filter === 'all' }" @click="applyFilter('all')">{{ t.all }}</button>
+      <button type="button" :aria-pressed="filter === 'important'" :class="{ active: filter === 'important' }" @click="applyFilter('important')">
         {{ t.important }}
       </button>
-      <button type="button" :class="{ active: filter === 'must' }" @click="applyFilter('must')">{{ t.must }}</button>
+      <button type="button" :aria-pressed="filter === 'must'" :class="{ active: filter === 'must' }" @click="applyFilter('must')">{{ t.must }}</button>
     </div>
     <ul class="qa-controls__legend">
       <li><Badge type="danger" :text="t.l1" /> {{ t.l1d }} <span v-if="counts.must">({{ counts.must }})</span></li>

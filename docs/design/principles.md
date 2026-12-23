@@ -311,7 +311,7 @@ func NewCheckout(gw PaymentGateway) *Checkout { return &Checkout{gw: gw} }
 ### 7.2 — DRY, KISS, YAGNI, Law of Demeter and Composition over Inheritance? <Badge type="warning" text="Important" /> {#q-7-2}
 
 ::: details Answer {open}
-**Answer:** Remove duplicated knowledge; the simplest solution; do not build what is not needed; talk only to your direct neighbour; build behaviour by composition.
+Remove duplicated knowledge; the simplest solution; do not build what is not needed; talk only to your direct neighbour; build behaviour by composition.
 
 **Real-world example:** Go has no inheritance and we have embedding; in PHP, traits and dependency injection.
 :::
@@ -319,13 +319,13 @@ func NewCheckout(gw PaymentGateway) *Checkout { return &Checkout{gw: gw} }
 ### 7.3 — Cohesion and Coupling? <Badge type="warning" text="Important" /> {#q-7-3}
 
 ::: details Answer {open}
-**Answer:** High cohesion means the parts of a module share one purpose; low coupling means changing one does not break the other.
+High cohesion means the parts of a module share one purpose; low coupling means changing one does not break the other.
 :::
 
 ### 7.4 — Dependency Injection and IoC? <Badge type="danger" text="Must-know" /> {#q-7-4}
 
 ::: details Answer {open}
-**Answer:** An object receives its dependencies from the outside. In Go usually by hand in `main`; in PHP the Laravel and Symfony containers.
+An object receives its dependencies from the outside. In Go usually by hand in `main`; in PHP the Laravel and Symfony containers.
 
 **Real-world example:** swapping `SmtpMailer` for `FakeMailer` in a test. <strong class="qa-trap">Interview trap:</strong> Service Locator is an anti-pattern.
 :::
@@ -333,13 +333,13 @@ func NewCheckout(gw PaymentGateway) *Checkout { return &Checkout{gw: gw} }
 ### 7.5 — Why is global state bad? <Badge type="warning" text="Important" /> {#q-7-5}
 
 ::: details Answer {open}
-**Answer:** Hidden dependencies and hard testing. In Go it is a source of data races; in PHP with a long-lived runtime it leaks between requests.
+Hidden dependencies and hard testing. In Go it is a source of data races; in PHP with a long-lived runtime it leaks between requests.
 :::
 
 ### 7.6 — What does "Accept interfaces, return structs" mean in Go? <Badge type="danger" text="Must-know" /> {#q-7-6}
 
 ::: details Answer {open}
-**Answer:** A function should accept the smallest interface it needs as input and return a concrete type as output. The interface is defined by the consumer, not by the package that holds the implementation; because implementation is implicit in Go, the producer does not need to know in advance who wants what.
+A function should accept the smallest interface it needs as input and return a concrete type as output. The interface is defined by the consumer, not by the package that holds the implementation; because implementation is implicit in Go, the producer does not need to know in advance who wants what.
 
 ```go
 // package postgres: returns the concrete type, exports no interface
@@ -363,7 +363,7 @@ Why a concrete return type: the caller has access to every method, adding a new 
 ### 7.7 — What does a Liskov violation look like in real code? <Badge type="warning" text="Important" /> {#q-7-7}
 
 ::: details Answer {open}
-**Answer:** Wherever the caller is forced to know the real type, LSP is broken. Common shapes:
+Wherever the caller is forced to know the real type, LSP is broken. Common shapes:
 
 | Violation | Example |
 | --- | --- |
@@ -384,7 +384,7 @@ A practical test: the contract test suite written for the interface must be gree
 ### 7.8 — When does DRY hurt? <Badge type="danger" text="Must-know" /> {#q-7-8}
 
 ::: details Answer {open}
-**Answer:** When you mistake surface similarity for shared knowledge. Three common places:
+When you mistake surface similarity for shared knowledge. Three common places:
 
 - **The wrong abstraction:** two similar pieces of code are merged and then kept apart with flags and `if`s. Signs: a `bool` parameter, generic names like `process` or `handle`, and callers that each need only half of the function.
 - **Sharing across boundaries:** a `common` or `shared` package that shares DTOs and models between several services or bounded contexts. Result: no service can be deployed on its own (a distributed monolith). Between services the contract is shared, not the code.
@@ -400,7 +400,7 @@ A practical test: the contract test suite written for the interface must be gree
 ### 7.9 — Why do people say that code that is hard to test is badly designed? <Badge type="warning" text="Important" /> {#q-7-9}
 
 ::: details Answer {open}
-**Answer:** A test is the code's first consumer. If building an object in a test needs a database, the system clock, an environment variable and five mocks, the same coupling exists in production and is merely invisible.
+A test is the code's first consumer. If building an object in a test needs a database, the system clock, an environment variable and five mocks, the same coupling exists in production and is merely invisible.
 
 | Pain in the test | Design problem | Cure |
 | --- | --- | --- |
@@ -429,7 +429,7 @@ func (t TokenIssuer) ExpiresAt() time.Time { return t.now().Add(15 * time.Minute
 ### 7.10 — How does immutability help, and how do you get it in Go and PHP? <Badge type="info" text="Good to know" /> {#q-7-10}
 
 ::: details Answer {open}
-**Answer:** An immutable object is always valid after construction: validation happens once in the constructor, sharing it between goroutines or requests is safe, and "who changed this?" is no longer a question. The cost is more allocation, which only matters on hot paths.
+An immutable object is always valid after construction: validation happens once in the constructor, sharing it between goroutines or requests is safe, and "who changed this?" is no longer a question. The cost is more allocation, which only matters on hot paths.
 
 ```php
 final readonly class Money
@@ -462,7 +462,7 @@ Go has no keyword for it; you get it by convention: unexported fields, a constru
 ### 7.11 — Encapsulation and "Tell, Don't Ask"? <Badge type="info" text="Good to know" /> {#q-7-11}
 
 ::: details Answer {open}
-**Answer:** Encapsulation means the rule lives next to the data it protects, so that an invalid state cannot be constructed at all. A getter and setter for every field is not encapsulation; it is the same public field with more ceremony.
+Encapsulation means the rule lives next to the data it protects, so that an invalid state cannot be constructed at all. A getter and setter for every field is not encapsulation; it is the same public field with more ceremony.
 
 ```go
 // ask: the rule is repeated (and eventually forgotten) in every caller
@@ -493,7 +493,7 @@ func (a *Account) Withdraw(amount int64) error {
 ### 7.12 — What do you do about technical debt, and how do you drive a large refactor? <Badge type="danger" text="Must-know" /> {#q-7-12}
 
 ::: details Answer {open}
-**Answer:** Technical debt is like a loan: sometimes you take it knowingly to arrive sooner, but you pay its interest (every later change is slower). You do not have to pay all of it off; only the part with high interest.
+Technical debt is like a loan: sometimes you take it knowingly to arrive sooner, but you pay its interest (every later change is slower). You do not have to pay all of it off; only the part with high interest.
 
 **Steps:**
 
@@ -512,7 +512,7 @@ func (a *Account) Withdraw(amount int64) error {
 ### 7.13 — What do you look at in a code review, and in what order? <Badge type="warning" text="Important" /> {#q-7-13}
 
 ::: details Answer {open}
-**Answer:** From the most expensive mistake to the cheapest; whatever is hard to undo after the merge comes first.
+From the most expensive mistake to the cheapest; whatever is hard to undo after the merge comes first.
 
 | Priority | What | Sample question |
 | --- | --- | --- |
@@ -535,7 +535,7 @@ func (a *Account) Withdraw(amount int64) error {
 ### 7.14 — Error handling as part of API design? <Badge type="warning" text="Important" /> {#q-7-14}
 
 ::: details Answer {open}
-**Answer:** The errors a function returns are part of its contract. Three design decisions: which errors the caller must be able to tell apart (not found, conflict, transient, permanent), where a lower-layer error is translated into a domain error, and who logs (one place only, at the boundary).
+The errors a function returns are part of its contract. Three design decisions: which errors the caller must be able to tell apart (not found, conflict, transient, permanent), where a lower-layer error is translated into a domain error, and who logs (one place only, at the boundary).
 
 ```go
 var ErrNotFound = errors.New("order: not found")
@@ -569,7 +569,7 @@ func (r *Repo) ByID(ctx context.Context, id int64) (Order, error) {
 ### 7.15 — What does "premature optimisation" mean and where is the line? <Badge type="info" text="Good to know" /> {#q-7-15}
 
 ::: details Answer {open}
-**Answer:** It means complicating code for speed you have not measured and may not need. The right order: make it correct → make it readable → measure → optimise only the bottleneck. Most execution time is spent in a small part of the code, and human guesses about which part are usually wrong.
+It means complicating code for speed you have not measured and may not need. The right order: make it correct → make it readable → measure → optimise only the bottleneck. Most execution time is spent in a small part of the code, and human guesses about which part are usually wrong.
 
 Things that are not "premature" and must be right from the start, because changing them later is expensive:
 

@@ -203,7 +203,7 @@ func GetConfig() *Config {
 ### ۸.۴ — Repository Pattern؟ <Badge type="danger" text="حیاتی" /> {#q-8-4}
 
 ::: details پاسخ {open}
-**پاسخ:** Abstractionای مجموعه‌مانند روی persistence برای هر aggregate؛ domain از SQL و ORM بی‌خبر می‌ماند و Test با fake ساده می‌شود.
+Abstractionای مجموعه‌مانند روی persistence برای هر aggregate؛ domain از SQL و ORM بی‌خبر می‌ماند و Test با fake ساده می‌شود.
 
 ```go
 type OrderRepository interface {
@@ -218,7 +218,7 @@ type OrderRepository interface {
 ### ۸.۵ — Query Object Pattern (Directory / Finder)؟ <Badge type="warning" text="مهم" /> {#q-8-5}
 
 ::: details پاسخ {open}
-**پاسخ:** Classای فقط‌خواندنی که معیارهای یک خواندن را در یک جا نگه می‌دارد، تا همان `where`ها در Controller، CLI و job کپی نشوند. دو شکل دارد: Methodهای نام‌دار برای lookupهای پایدار Domain، و filter builder برای لیست‌هایی با Filterهای اختیاری زیاد.
+Classای فقط‌خواندنی که معیارهای یک خواندن را در یک جا نگه می‌دارد، تا همان `where`ها در Controller، CLI و job کپی نشوند. دو شکل دارد: Methodهای نام‌دار برای lookupهای پایدار Domain، و filter builder برای لیست‌هایی با Filterهای اختیاری زیاد.
 
 ```php
 final class InvoiceFinder
@@ -262,7 +262,7 @@ final class InvoiceFinder
 ### ۸.۸ — مشکل Singleton چیست و جایگزینش چه؟ <Badge type="warning" text="مهم" /> {#q-8-8}
 
 ::: details پاسخ {open}
-**پاسخ:** Singleton کلاسیک دو چیز را قاطی می‌کند: «فقط یک Instance داشته باش» (گاهی لازم است) و «از همه‌جا در دسترس باش» (state سراسری). مشکل‌ها از دومی می‌آیند:
+Singleton کلاسیک دو چیز را قاطی می‌کند: «فقط یک Instance داشته باش» (گاهی لازم است) و «از همه‌جا در دسترس باش» (state سراسری). مشکل‌ها از دومی می‌آیند:
 
 - Dependency پنهان: از Signature تابع معلوم نیست به چه چیزی وابسته است؛
 - Test: state بین Testها می‌ماند و جایگزینی با fake سخت است؛
@@ -293,7 +293,7 @@ func main() {
 ### ۸.۹ — Functional Options Pattern در Go؟ <Badge type="warning" text="مهم" /> {#q-8-9}
 
 ::: details پاسخ {open}
-**پاسخ:** Go Argument پیش‌فرض، named argument و overload ندارد. Functional Options راه idiomatic برای Constructorای با تنظیمات اختیاری است: هر گزینه تابعی است که Object را تغییر می‌دهد و Constructor بعد از گذاشتن پیش‌فرض‌های امن، آن‌ها را به ترتیب اعمال می‌کند.
+Go Argument پیش‌فرض، named argument و overload ندارد. Functional Options راه idiomatic برای Constructorای با تنظیمات اختیاری است: هر گزینه تابعی است که Object را تغییر می‌دهد و Constructor بعد از گذاشتن پیش‌فرض‌های امن، آن‌ها را به ترتیب اعمال می‌کند.
 
 ```go
 type Server struct {
@@ -332,7 +332,7 @@ func NewServer(addr string, opts ...Option) *Server {
 ### ۸.۱۰ — Middleware چه Patternای است و در Go و Laravel چطور کار می‌کند؟ <Badge type="danger" text="حیاتی" /> {#q-8-10}
 
 ::: details پاسخ {open}
-**پاسخ:** ترکیب دو Pattern: از نظر ساختار **Decorator** است (هر middleware یک handler را می‌پیچد و همان Interface را برمی‌گرداند) و از نظر رفتار **Chain of Responsibility** (هر حلقه می‌تواند درخواست را رد کند، تغییر دهد یا به بعدی بدهد). کد قبل از صدا زدن `next` در مسیر رفت و کد بعد از آن در مسیر برگشت اجرا می‌شود؛ مثل لایه‌های پیاز.
+ترکیب دو Pattern: از نظر ساختار **Decorator** است (هر middleware یک handler را می‌پیچد و همان Interface را برمی‌گرداند) و از نظر رفتار **Chain of Responsibility** (هر حلقه می‌تواند درخواست را رد کند، تغییر دهد یا به بعدی بدهد). کد قبل از صدا زدن `next` در مسیر رفت و کد بعد از آن در مسیر برگشت اجرا می‌شود؛ مثل لایه‌های پیاز.
 
 ```go
 type Middleware func(http.Handler) http.Handler
@@ -392,7 +392,7 @@ final class RequireJsonBody
 ### ۸.۱۱ — Observer، Pub/Sub و Mediator چه فرقی دارند؟ <Badge type="info" text="تکمیلی" /> {#q-8-11}
 
 ::: details پاسخ {open}
-**پاسخ:** هر سه فرستنده را از گیرنده جدا می‌کنند، ولی به اندازه‌های متفاوت.
+هر سه فرستنده را از گیرنده جدا می‌کنند، ولی به اندازه‌های متفاوت.
 
 | | Observer | Pub/Sub | Mediator |
 | --- | --- | --- | --- |
@@ -412,7 +412,7 @@ final class RequireJsonBody
 ### ۸.۱۲ — Active Record یا Data Mapper؟ (Eloquent در برابر Doctrine) <Badge type="warning" text="مهم" /> {#q-8-12}
 
 ::: details پاسخ {open}
-**پاسخ:** در Active Record هر Object یک ردیف جدول است و خودش ذخیره‌شدن را بلد است. در Data Mapper Domain Object چیزی از Database نمی‌داند و یک mapper جدا آن را می‌خواند و می‌نویسد؛ معمولاً همراه با Unit of Work و Identity Map.
+در Active Record هر Object یک ردیف جدول است و خودش ذخیره‌شدن را بلد است. در Data Mapper Domain Object چیزی از Database نمی‌داند و یک mapper جدا آن را می‌خواند و می‌نویسد؛ معمولاً همراه با Unit of Work و Identity Map.
 
 ```php
 // Active Record (Eloquent): the object knows how to save itself
@@ -443,7 +443,6 @@ $em->flush();
 ### ۸.۱۳ — DTO، Value Object و Entity چه فرقی دارند؟ <Badge type="warning" text="مهم" /> {#q-8-13}
 
 ::: details پاسخ {open}
-**پاسخ:**
 
 | | Entity | Value Object | DTO |
 | --- | --- | --- | --- |
@@ -479,7 +478,7 @@ func (e Email) String() string { return e.value }
 ### ۸.۱۴ — Template Method یا Strategy؟ <Badge type="info" text="تکمیلی" /> {#q-8-14}
 
 ::: details پاسخ {open}
-**پاسخ:** هر دو «بخش ثابت» Algorithm را از «بخش متغیر» جدا می‌کنند. Template Method با Inheritance: Class والد اسکلت را دارد و فرزند گام‌ها را پر می‌کند (انتخاب در زمان compile، یک بُعد تغییر). Strategy با Composition: بخش متغیر یک Object یا تابع جداست که Inject می‌شود (انتخاب در runtime، قابل ترکیب و Test مستقل).
+هر دو «بخش ثابت» Algorithm را از «بخش متغیر» جدا می‌کنند. Template Method با Inheritance: Class والد اسکلت را دارد و فرزند گام‌ها را پر می‌کند (انتخاب در زمان compile، یک بُعد تغییر). Strategy با Composition: بخش متغیر یک Object یا تابع جداست که Inject می‌شود (انتخاب در runtime، قابل ترکیب و Test مستقل).
 
 | | Template Method | Strategy |
 | --- | --- | --- |
@@ -500,7 +499,7 @@ func (e Email) String() string { return e.value }
 ### ۸.۱۵ — Factory Method، Abstract Factory و Builder را با مثال از هم جدا کن. <Badge type="info" text="تکمیلی" /> {#q-8-15}
 
 ::: details پاسخ {open}
-**پاسخ:** سؤال متفاوتی را جواب می‌دهند:
+سؤال متفاوتی را جواب می‌دهند:
 
 | Pattern | سؤالی که جواب می‌دهد | خروجی | مثال |
 | --- | --- | --- | --- |

@@ -227,7 +227,7 @@ for mask in range(1 << n):
 ### Q1 — What is the formal definition of Big O? Show that `3n² + 2n + 1000 log n + 5000 = O(n²)`. <Badge type="danger" text="Must-know" /> {#q-1}
 
 ::: details Answer {open}
-**Answer:** `f(n) = O(g(n))` means positive constants `c` and `n₀` **exist** such that `f(n) ≤ c·g(n)` for every `n ≥ n₀`. Finding one pair `c`, `n₀` is enough; it does not have to be the smallest.
+`f(n) = O(g(n))` means positive constants `c` and `n₀` **exist** such that `f(n) ≤ c·g(n)` for every `n ≥ n₀`. Finding one pair `c`, `n₀` is enough; it does not have to be the smallest.
 
 Proof: for `n ≥ 1` we have `log n ≤ n ≤ n²` and `1 ≤ n²`. So:
 
@@ -244,7 +244,7 @@ Proof: for `n ≥ 1` we have `log n ≤ n ≤ n²` and `1 ≤ n²`. So:
 ### Q2 — If `O(n¹⁰⁰)` is also "true" for a linear algorithm, why do we not say it? What is a tight bound? <Badge type="warning" text="Important" /> {#q-2}
 
 ::: details Answer {open}
-**Answer:** Big O is only an upper bound, so any larger function is a valid upper bound too: a linear algorithm is `O(n)`, `O(n²)` and `O(2ⁿ)`. A loose bound carries no information, though. A tight bound (`Θ`) means the same function is both an upper and a lower bound; in practice always state the **smallest** upper bound you can prove.
+Big O is only an upper bound, so any larger function is a valid upper bound too: a linear algorithm is `O(n)`, `O(n²)` and `O(2ⁿ)`. A loose bound carries no information, though. A tight bound (`Θ`) means the same function is both an upper and a lower bound; in practice always state the **smallest** upper bound you can prove.
 
 **Real-world example:** "this query takes at most an hour" is true of a 3 ms query and worthless for capacity planning. An `O(n²)` bound on code that is really `O(n log n)` is an estimate that is 50 thousand times too pessimistic at `n = 10⁶`.
 
@@ -256,7 +256,7 @@ Proof: for `n ≥ 1` we have `log n ≤ n ≤ n²` and `1 ≤ n²`. So:
 ### Q3 — Is `2ⁿ⁺¹ = O(2ⁿ)`? What about `2²ⁿ = O(2ⁿ)`? Why does the base of a logarithm not matter while the base of an exponential does? <Badge type="warning" text="Important" /> {#q-3}
 
 ::: details Answer {open}
-**Answer:** `2ⁿ⁺¹ = 2·2ⁿ`, just a constant factor: yes, `O(2ⁿ)`. But `2²ⁿ = 4ⁿ = 2ⁿ·2ⁿ`; its ratio to `2ⁿ` is `2ⁿ` itself, which goes to infinity: no. The rule: a constant **added to** the exponent is a constant factor; a constant **multiplying** the exponent changes the order. Changing a logarithm's base is an outer constant factor (`log₂ n = 3.32·log₁₀ n`); changing an exponential's base is the same as multiplying the exponent by a constant (`3ⁿ = 2^(1.585n)`).
+`2ⁿ⁺¹ = 2·2ⁿ`, just a constant factor: yes, `O(2ⁿ)`. But `2²ⁿ = 4ⁿ = 2ⁿ·2ⁿ`; its ratio to `2ⁿ` is `2ⁿ` itself, which goes to infinity: no. The rule: a constant **added to** the exponent is a constant factor; a constant **multiplying** the exponent changes the order. Changing a logarithm's base is an outer constant factor (`log₂ n = 3.32·log₁₀ n`); changing an exponential's base is the same as multiplying the exponent by a constant (`3ⁿ = 2^(1.585n)`).
 
 **Real-world example:** backtracking with a branching factor of 2 versus 3 at `n = 30`: about 10⁹ states (one second) versus about 2×10¹⁴ states (more than two days). That is why pruning even one branch per level turns an infeasible problem into a feasible one.
 
@@ -266,7 +266,7 @@ Proof: for `n ≥ 1` we have `log n ≤ n ≤ n²` and `1 ≤ n²`. So:
 ### Q4 — When must you say `O(n + m)` or `O(n·m)`, and when may you simplify to `O(n)` or `O(n²)`? <Badge type="danger" text="Must-know" /> {#q-4}
 
 ::: details Answer {open}
-**Answer:** Every independent input gets its own variable. Two loops **in sequence** over two inputs are `O(n + m)` and two **nested** loops are `O(n·m)`. You may simplify only when you know how the variables relate: if `m ≤ n` then `O(n + m) = O(n)`; if `m ≈ n` then `O(n·m) = O(n²)`.
+Every independent input gets its own variable. Two loops **in sequence** over two inputs are `O(n + m)` and two **nested** loops are `O(n·m)`. You may simplify only when you know how the variables relate: if `m ≤ n` then `O(n + m) = O(n)`; if `m ≈ n` then `O(n·m) = O(n²)`.
 
 | Situation | Complexity |
 | --- | --- |
@@ -282,7 +282,7 @@ Proof: for `n ≥ 1` we have `log n ≤ n ≤ n²` and `1 ≤ n²`. So:
 ### Q5 — How does little-o differ from Big O, and where is it used? <Badge type="info" text="Good to know" /> {#q-5}
 
 ::: details Answer {open}
-**Answer:** `f = O(g)` means `f` is at most of the order of `g` (like ≤). `f = o(g)` means `f` grows **strictly** slower (like a strict "less than"): the ratio `f/g` tends to zero. So `n = O(n)` is true but `n = o(n)` is false; `n = o(n²)` and `log n = o(n)` are true. `ω` is its mirror image for a strict lower bound.
+`f = O(g)` means `f` is at most of the order of `g` (like ≤). `f = o(g)` means `f` grows **strictly** slower (like a strict "less than"): the ratio `f/g` tends to zero. So `n = O(n)` is true but `n = o(n)` is false; `n = o(n²)` and `log n = o(n)` are true. `ω` is its mirror image for a strict lower bound.
 
 **Real-world example:** statements such as "the overhead of this index is `o(n)`" mean the overhead's share tends to zero as the data grows. Or in succinct data structures: `o(n)` extra bits.
 
@@ -294,7 +294,6 @@ Proof: for `n ≥ 1` we have `log n ≤ n ≤ n²` and `1 ≤ n²`. So:
 ### Q6 — Order these functions from slowest to fastest growth: `n log n`, `n^1.5`, `(log n)³`, `√n`, `2^(log₂ n)`, `n!`, `2ⁿ`, `n^0.01`. <Badge type="warning" text="Important" /> {#q-6}
 
 ::: details Answer {open}
-**Answer:**
 
 ```text
 (log n)^3  <  n^0.01  <  sqrt(n)  <  2^(log2 n) = n  <  n log n  <  n^1.5  <  2^n  <  n!
@@ -310,7 +309,6 @@ The rules used: any positive power of `n` (even `n^0.01`) eventually outgrows an
 ### Q7 — What are the sum and product rules of Big O, and what trouble does the `=` sign cause? <Badge type="warning" text="Important" /> {#q-7}
 
 ::: details Answer {open}
-**Answer:**
 
 | Rule | Example |
 | --- | --- |
@@ -328,7 +326,7 @@ The `=` sign here means "is a member of the set" and is one-way: `n = O(n²)` is
 ### Q8 — What exactly is `n`? Why is an `O(√N)` primality test actually exponential? <Badge type="info" text="Good to know" /> {#q-8}
 
 ::: details Answer {open}
-**Answer:** Strictly, `n` is the **size of the input** (number of bits or number of elements), not its numeric *value*. A number `N` is written with `b = log₂ N` bits; a loop up to `√N` is `2^(b/2)` steps: exponential in the input length. Such an algorithm is called **pseudo-polynomial**: polynomial in the numeric value, exponential in the input length.
+Strictly, `n` is the **size of the input** (number of bits or number of elements), not its numeric *value*. A number `N` is written with `b = log₂ N` bits; a loop up to `√N` is `2^(b/2)` steps: exponential in the input length. Such an algorithm is called **pseudo-polynomial**: polynomial in the numeric value, exponential in the input length.
 
 **Real-world example:** knapsack by DP is `O(n·W)`. If the capacity `W` is in cents and equals 10⁹, the DP table has a billion columns even though `W` is only 30 bits of input. The security of RSA rests on the same gap: factoring a 2048-bit number by trial division takes about `2¹⁰²⁴` steps.
 
@@ -340,7 +338,7 @@ The `=` sign here means "is a member of the set" and is one-way: `n = O(n²)` is
 ### Q9 — Traffic or data grows 10×. What does Big O let you estimate, and how do you identify a piece of code's order empirically? <Badge type="danger" text="Must-know" /> {#q-9}
 
 ::: details Answer {open}
-**Answer:** Big O gives you the growth factor of the cost directly. To identify the order empirically run the **doubling test**: measure the time for `n` and for `2n` and look at the ratio.
+Big O gives you the growth factor of the cost directly. To identify the order empirically run the **doubling test**: measure the time for `n` and for `2n` and look at the ratio.
 
 | Order | If `n` grows 10× | Ratio `T(2n) / T(n)` |
 | --- | --- | --- |

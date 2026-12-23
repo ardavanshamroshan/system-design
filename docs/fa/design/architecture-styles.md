@@ -233,7 +233,7 @@ CQRS و Event Sourcing مستقل‌اند: CQRS بدون Event Sourcing رای�
 ### ۹.۱ — Layered در برابر Hexagonal، Onion و Clean؟ <Badge type="danger" text="حیاتی" /> {#q-9-1}
 
 ::: details پاسخ {open}
-**پاسخ:** Layered سه Layer دارد و Dependency رو به پایین است؛ پس business به Database وابسته می‌شود. در Hexagonal (Ports &amp; Adapters) domain در مرکز است و port تعریف می‌کند؛ adapterها بیرون‌اند و Dependency رو به داخل است. Onion و Clean همین ایده با حلقه‌های متحدالمرکز است.
+Layered سه Layer دارد و Dependency رو به پایین است؛ پس business به Database وابسته می‌شود. در Hexagonal (Ports &amp; Adapters) domain در مرکز است و port تعریف می‌کند؛ adapterها بیرون‌اند و Dependency رو به داخل است. Onion و Clean همین ایده با حلقه‌های متحدالمرکز است.
 
 ```text
 internal/order/
@@ -250,7 +250,7 @@ internal/order/
 ### ۹.۲ — مفاهیم DDD؟ <Badge type="danger" text="حیاتی" /> {#q-9-2}
 
 ::: details پاسخ {open}
-**پاسخ:** راهبردی: Ubiquitous Language، Bounded Context، Anti-Corruption Layer. تاکتیکی: Entity، Value Object، Aggregate، Domain Event.
+راهبردی: Ubiquitous Language، Bounded Context، Anti-Corruption Layer. تاکتیکی: Entity، Value Object، Aggregate، Domain Event.
 
 **مثال واقعی:** «Product» در کاتالوگ با «Product» در انبار یکی نیست.
 :::
@@ -258,7 +258,7 @@ internal/order/
 ### ۹.۳ — CQRS و رابطه‌اش با Event Sourcing؟ <Badge type="danger" text="حیاتی" /> {#q-9-3}
 
 ::: details پاسخ {open}
-**پاسخ:** جداسازی مدل نوشتن از مدل خواندن. «CQRS Light» یعنی همان Database و فقط Classهای جدا برای command و query. شکل کامل read model جدا دارد که با Event به‌روز می‌شود. Event Sourcing تقریباً همیشه CQRS می‌خواهد، ولی CQRS بدون آن رایج است.
+جداسازی مدل نوشتن از مدل خواندن. «CQRS Light» یعنی همان Database و فقط Classهای جدا برای command و query. شکل کامل read model جدا دارد که با Event به‌روز می‌شود. Event Sourcing تقریباً همیشه CQRS می‌خواهد، ولی CQRS بدون آن رایج است.
 
 **مثال واقعی:** ثبت سفارش در Postgres و جست‌وجو از Elasticsearch. <strong class="qa-trap">دام مصاحبه:</strong> کاربر تغییر خودش را فوراً نمی‌بیند.
 :::
@@ -266,7 +266,7 @@ internal/order/
 ### ۹.۴ — Event Sourcing؟ <Badge type="warning" text="مهم" /> {#q-9-4}
 
 ::: details پاسخ {open}
-**پاسخ:** به‌جای state فعلی، دنباله‌ی Eventهای Immutable ذخیره می‌شود و state با replay به دست می‌آید.
+به‌جای state فعلی، دنباله‌ی Eventهای Immutable ذخیره می‌شود و state با replay به دست می‌آید.
 
 **مثال واقعی:** دفتر کل کیف پول. **یوزکیس:** حوزه‌های مالی و compliance.
 :::
@@ -286,7 +286,7 @@ internal/order/
 ### ۹.۶ — کی Microservice و کی Monolith؟ <Badge type="danger" text="حیاتی" /> {#q-9-6}
 
 ::: details پاسخ {open}
-**پاسخ:** Microservice وقتی چند تیم مستقل سرعت هم را می‌گیرند و مرزهای domain روشن است. Monolith وقتی تیم کوچک است و domain ناشناخته.
+Microservice وقتی چند تیم مستقل سرعت هم را می‌گیرند و مرزهای domain روشن است. Monolith وقتی تیم کوچک است و domain ناشناخته.
 
 **مثال واقعی:** تیم Prime Video در ۲۰۲۳ یک سرویس Monitoring را از serverless Distributed به Monolith برگرداند. <strong class="qa-trap">دام مصاحبه:</strong> یک سرویس و یک Database می‌تواند همه‌ی مرزها را پیاده کند؛ برای هر مفهوم یک Microservice لازم نیست.
 :::
@@ -294,7 +294,7 @@ internal/order/
 ### ۹.۷ — Twelve-Factor و stateless؟ <Badge type="warning" text="مهم" /> {#q-9-7}
 
 ::: details پاسخ {open}
-**پاسخ:** پیکربندی در env، process بدون state، Log به stdout.
+پیکربندی در env، process بدون state، Log به stdout.
 
 **مثال واقعی:** session در Redis به‌جای حافظه‌ی process.
 :::
@@ -302,7 +302,7 @@ internal/order/
 ### ۹.۸ — مرز Aggregate را چطور تعیین می‌کنی؟ <Badge type="danger" text="حیاتی" /> {#q-9-8}
 
 ::: details پاسخ {open}
-**پاسخ:** Aggregate مرز Consistency فوری است: هر چیزی که باید *در همان Transaction* با هم درست باشد داخل یک aggregate است و بقیه بیرون. چهار قاعده‌ی عملی:
+Aggregate مرز Consistency فوری است: هر چیزی که باید *در همان Transaction* با هم درست باشد داخل یک aggregate است و بقیه بیرون. چهار قاعده‌ی عملی:
 
 - invariant واقعی را پیدا کن («مجموع اقلام نباید از سقف اعتبار بیشتر شود»)؛ فقط چیزهایی که این قاعده لازم دارد داخل مرز باشند؛
 - کوچک نگهش دار؛ aggregate بزرگ یعنی Lock بزرگ، بارگذاری سنگین و تعارض Concurrency؛
@@ -326,7 +326,7 @@ internal/order/
 ### ۹.۹ — Anemic Domain Model در برابر Rich؛ همیشه rich بهتر است؟ <Badge type="warning" text="مهم" /> {#q-9-9}
 
 ::: details پاسخ {open}
-**پاسخ:** در مدل anemic Objectها فقط داده‌اند (getter و setter) و همه‌ی قاعده‌ها در Classهای service نوشته می‌شود (Transaction Script). در مدل rich، قاعده کنار داده است و Object اجازه نمی‌دهد به وضعیت نامعتبر برود.
+در مدل anemic Objectها فقط داده‌اند (getter و setter) و همه‌ی قاعده‌ها در Classهای service نوشته می‌شود (Transaction Script). در مدل rich، قاعده کنار داده است و Object اجازه نمی‌دهد به وضعیت نامعتبر برود.
 
 | | Anemic / Transaction Script | Rich Domain Model |
 | --- | --- | --- |
@@ -363,7 +363,7 @@ final class Order
 ### ۹.۱۰ — Validation در کدام Layer انجام می‌شود؟ <Badge type="warning" text="مهم" /> {#q-9-10}
 
 ::: details پاسخ {open}
-**پاسخ:** «validation» چهار چیز متفاوت است و هر کدام جای خودش را دارد:
+«validation» چهار چیز متفاوت است و هر کدام جای خودش را دارد:
 
 | نوع | سؤال | کجا | نتیجه‌ی شکست |
 | --- | --- | --- | --- |
@@ -384,7 +384,7 @@ final class Order
 ### ۹.۱۱ — مرز Moduleها را در Modular Monolith چطور تعریف و اجباری می‌کنی؟ <Badge type="warning" text="مهم" /> {#q-9-11}
 
 ::: details پاسخ {open}
-**پاسخ:** مرزی که فقط «قرار تیمی» باشد در شش ماه فرسوده می‌شود. هر Module سه چیز لازم دارد: یک API عمومی کوچک (Interface، DTO و Eventها)، داخلی‌های غیرقابل‌دسترس، و مالکیت انحصاری روی جدول‌هایش.
+مرزی که فقط «قرار تیمی» باشد در شش ماه فرسوده می‌شود. هر Module سه چیز لازم دارد: یک API عمومی کوچک (Interface، DTO و Eventها)، داخلی‌های غیرقابل‌دسترس، و مالکیت انحصاری روی جدول‌هایش.
 
 **گام‌ها:**
 
@@ -412,7 +412,7 @@ arch('billing does not reach into order internals')
 ### ۹.۱۲ — ADR چیست و چرا مهم است؟ <Badge type="info" text="تکمیلی" /> {#q-9-12}
 
 ::: details پاسخ {open}
-**پاسخ:** Architecture Decision Record یک سند کوتاه (یک صفحه) است که یک تصمیم Architecture را همراه با زمینه و پیامدهایش ثبت می‌کند. کد می‌گوید «چه»؛ ADR می‌گوید «چرا این و نه آن». در repo کنار کد نگه داشته می‌شود، شماره دارد و Immutable است: تصمیم جدید ADR قبلی را «superseded» می‌کند، ویرایشش نمی‌کند.
+Architecture Decision Record یک سند کوتاه (یک صفحه) است که یک تصمیم Architecture را همراه با زمینه و پیامدهایش ثبت می‌کند. کد می‌گوید «چه»؛ ADR می‌گوید «چرا این و نه آن». در repo کنار کد نگه داشته می‌شود، شماره دارد و Immutable است: تصمیم جدید ADR قبلی را «superseded» می‌کند، ویرایشش نمی‌کند.
 
 ```text
 # ADR-0012: Use the outbox pattern for publishing order events
@@ -445,7 +445,7 @@ Consequences
 ### ۹.۱۳ — Vertical Slice Architecture چیست و چه فرقی با Layering دارد؟ <Badge type="info" text="تکمیلی" /> {#q-9-13}
 
 ::: details پاسخ {open}
-**پاسخ:** به‌جای برش افقی (controller، service، repository)، کد بر اساس *use case* بریده می‌شود: هر feature یک پوشه دارد که همه‌چیزش (request، handler، validation، Query، پاسخ) داخل آن است. coupling بین sliceها کم و Cohesion داخل هر slice بالاست.
+به‌جای برش افقی (controller، service، repository)، کد بر اساس *use case* بریده می‌شود: هر feature یک پوشه دارد که همه‌چیزش (request، handler، validation، Query، پاسخ) داخل آن است. coupling بین sliceها کم و Cohesion داخل هر slice بالاست.
 
 ```text
 internal/order/
@@ -472,7 +472,7 @@ internal/order/
 ### ۹.۱۴ — قانون Conway و fitness function در Architecture؟ <Badge type="info" text="تکمیلی" /> {#q-9-14}
 
 ::: details پاسخ {open}
-**پاسخ:** **قانون Conway:** ساختار سیستم ساختار ارتباطی سازمانی را که آن را می‌سازد تکرار می‌کند. سه تیم که یک compiler می‌سازند یک compiler سه‌مرحله‌ای تحویل می‌دهند. نتیجه‌ی عملی (Inverse Conway Maneuver): اگر Architecture خاصی می‌خواهی، اول تیم‌ها را به همان شکل بچین؛ هر تیم مالک کامل یک bounded context باشد.
+**قانون Conway:** ساختار سیستم ساختار ارتباطی سازمانی را که آن را می‌سازد تکرار می‌کند. سه تیم که یک compiler می‌سازند یک compiler سه‌مرحله‌ای تحویل می‌دهند. نتیجه‌ی عملی (Inverse Conway Maneuver): اگر Architecture خاصی می‌خواهی، اول تیم‌ها را به همان شکل بچین؛ هر تیم مالک کامل یک bounded context باشد.
 
 **Fitness function:** یک آزمون خودکار که یک ویژگی Architecture را مدام می‌سنجد، تا Architecture به‌جای سند، چیزی اجرایی و قابل شکست در CI باشد.
 
@@ -493,7 +493,7 @@ internal/order/
 ### ۹.۱۵ — Serverless کجا خوب است و cold start چیست؟ <Badge type="info" text="تکمیلی" /> {#q-9-15}
 
 ::: details پاسخ {open}
-**پاسخ:** در FaaS کد به‌صورت تابع در پاسخ به Event اجرا می‌شود، Platform مقیاس را از صفر تا سقف Concurrency مدیریت می‌کند و فقط برای زمان اجرا پول می‌دهی. **Cold start** Latency اولین فراخوانی است وقتی Instance گرمی وجود ندارد: ساختن محیط اجرا، بارگذاری کد و مقداردهی اولیه. بسته به runtime و حجم بسته از ده‌ها میلی‌ثانیه تا چند ثانیه طول می‌کشد.
+در FaaS کد به‌صورت تابع در پاسخ به Event اجرا می‌شود، Platform مقیاس را از صفر تا سقف Concurrency مدیریت می‌کند و فقط برای زمان اجرا پول می‌دهی. **Cold start** Latency اولین فراخوانی است وقتی Instance گرمی وجود ندارد: ساختن محیط اجرا، بارگذاری کد و مقداردهی اولیه. بسته به runtime و حجم بسته از ده‌ها میلی‌ثانیه تا چند ثانیه طول می‌کشد.
 
 | خوب برای | بد برای |
 | --- | --- |
@@ -512,7 +512,7 @@ internal/order/
 ### ۹.۱۶ — Architecture Multi-Tenant: مدل‌های Isolation داده؟ <Badge type="warning" text="مهم" /> {#q-9-16}
 
 ::: details پاسخ {open}
-**پاسخ:** سه مدل اصلی، روی طیفی از «ارزان و مشترک» تا «گران و Isolated»:
+سه مدل اصلی، روی طیفی از «ارزان و مشترک» تا «گران و Isolated»:
 
 | | جدول مشترک (ستون `tenant_id`) | Schema به ازای tenant | Database به ازای tenant |
 | --- | --- | --- | --- |

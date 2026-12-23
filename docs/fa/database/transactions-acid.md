@@ -140,7 +140,7 @@ DB::transaction(function () use ($order) {
 ### ۲.۱ — ACID چیست؟ <Badge type="danger" text="حیاتی" /> {#q-2-1}
 
 ::: details پاسخ {open}
-**پاسخ:** Atomicity (همه یا هیچ)، Consistency (Constraintها قبل و بعد برقرارند)، Isolation (Transactionهای همزمان انگار پشت‌سرهم اجرا شده‌اند) و Durability (بعد از commit ماندگار است).
+Atomicity (همه یا هیچ)، Consistency (Constraintها قبل و بعد برقرارند)، Isolation (Transactionهای همزمان انگار پشت‌سرهم اجرا شده‌اند) و Durability (بعد از commit ماندگار است).
 
 **مثال واقعی:** انتقال وجه؛ کسر از A و واریز به B در یک Transaction. **یوزکیس:** هر عملیات مالی، موجودی و رزرو.
 
@@ -150,7 +150,7 @@ DB::transaction(function () use ($order) {
 ### ۲.۲ — Atomicity چطور پیاده می‌شود؟ <Badge type="warning" text="مهم" /> {#q-2-2}
 
 ::: details پاسخ {open}
-**پاسخ:** با Log. در مدل undo (InnoDB) مقدار قبلی نگه داشته و هنگام rollback برگردانده می‌شود. در Postgres نسخه‌ی جدید ردیف نوشته می‌شود و وضعیت Transaction (commit یا abort) تعیین می‌کند دیده شود یا نه؛ پس rollback تقریباً بی‌هزینه است.
+با Log. در مدل undo (InnoDB) مقدار قبلی نگه داشته و هنگام rollback برگردانده می‌شود. در Postgres نسخه‌ی جدید ردیف نوشته می‌شود و وضعیت Transaction (commit یا abort) تعیین می‌کند دیده شود یا نه؛ پس rollback تقریباً بی‌هزینه است.
 
 **مثال واقعی:** خطا وسط درج ۱۰۰۰ ردیف؛ هیچ‌کدام دیده نمی‌شوند. **یوزکیس:** savepoint برای rollback جزئی داخل یک Transaction.
 
@@ -160,7 +160,7 @@ DB::transaction(function () use ($order) {
 ### ۲.۳ — Durability دقیقاً چه تضمینی می‌دهد؟ <Badge type="warning" text="مهم" /> {#q-2-3}
 
 ::: details پاسخ {open}
-**پاسخ:** Record commit قبل از پاسخ به Client روی دیسک fsync می‌شود. group commit چند Transaction را با یک fsync می‌نویسد. در Postgres پارامتر `synchronous_commit` سطح را تعیین می‌کند: `off` (سریع؛ ریسک گم‌شدن چند Transaction آخر)، `on` و `remote_apply` (تا اعمال روی standby صبر می‌کند).
+Record commit قبل از پاسخ به Client روی دیسک fsync می‌شود. group commit چند Transaction را با یک fsync می‌نویسد. در Postgres پارامتر `synchronous_commit` سطح را تعیین می‌کند: `off` (سریع؛ ریسک گم‌شدن چند Transaction آخر)، `on` و `remote_apply` (تا اعمال روی standby صبر می‌کند).
 
 **مثال واقعی:** Event Log کم‌اهمیت با `off`؛ پرداخت با standby همگام. **یوزکیس:** تعیین RPO.
 
@@ -170,7 +170,7 @@ DB::transaction(function () use ($order) {
 ### ۲.۴ — Consistency در ACID با Consistency در CAP چه فرقی دارد؟ <Badge type="warning" text="مهم" /> {#q-2-4}
 
 ::: details پاسخ {open}
-**پاسخ:** در ACID یعنی برقرار ماندن Constraintها و invariantهای داده. در CAP یعنی همه‌ی Nodeها یک مقدار یکسان و تازه را ببینند (linearizability).
+در ACID یعنی برقرار ماندن Constraintها و invariantهای داده. در CAP یعنی همه‌ی Nodeها یک مقدار یکسان و تازه را ببینند (linearizability).
 
 **مثال واقعی:** Constraint «موجودی منفی نشود» از نوع اول است؛ «replica هنوز مقدار قدیمی را نشان می‌دهد» از نوع دوم.
 :::
@@ -178,7 +178,7 @@ DB::transaction(function () use ($order) {
 ### ۲.۵ — Isolation Levelها و پدیده‌های خواندن؟ <Badge type="danger" text="حیاتی" /> {#q-2-5}
 
 ::: details پاسخ {open}
-**پاسخ:** Dirty read خواندن داده‌ی commit‌نشده است؛ Non-repeatable read دو مقدار متفاوت برای یک ردیف؛ Phantom ردیف‌های جدید در تکرار یک Query بازه‌ای. Read Committed جلوی اولی را می‌گیرد، Repeatable Read جلوی دومی را، و Serializable همه را.
+Dirty read خواندن داده‌ی commit‌نشده است؛ Non-repeatable read دو مقدار متفاوت برای یک ردیف؛ Phantom ردیف‌های جدید در تکرار یک Query بازه‌ای. Read Committed جلوی اولی را می‌گیرد، Repeatable Read جلوی دومی را، و Serializable همه را.
 
 **نکته‌ی Postgres:** سطح Read Uncommitted عملاً Read Committed است؛ Repeatable Read آن snapshot isolation است؛ Serializable با SSI پیاده شده و خطای `40001` باید retry شود.
 
@@ -188,7 +188,7 @@ DB::transaction(function () use ($order) {
 ### ۲.۶ — Lost update چیست و چطور جلویش را می‌گیری؟ <Badge type="danger" text="حیاتی" /> {#q-2-6}
 
 ::: details پاسخ {open}
-**پاسخ:** دو Transaction مقدار را می‌خوانند، هر دو بر اساس مقدار قدیمی می‌نویسند و یکی از تغییرها گم می‌شود. چهار راه:
+دو Transaction مقدار را می‌خوانند، هر دو بر اساس مقدار قدیمی می‌نویسند و یکی از تغییرها گم می‌شود. چهار راه:
 
 1. به‌روزرسانی Atomic: `UPDATE t SET n = n - 1 WHERE id = ?`
 2. Pessimistic Lock: `SELECT ... FOR UPDATE`
@@ -201,7 +201,7 @@ DB::transaction(function () use ($order) {
 ### ۲.۷ — Write skew چیست و چرا snapshot isolation کافی نیست؟ <Badge type="warning" text="مهم" /> {#q-2-7}
 
 ::: details پاسخ {open}
-**پاسخ:** دو Transaction داده‌ی مشترکی را می‌خوانند، هرکدام ردیف متفاوتی را تغییر می‌دهند و مجموعاً یک قاعده را می‌شکنند. چون ردیف‌ها فرق دارند، تعارض نوشتن دیده نمی‌شود.
+دو Transaction داده‌ی مشترکی را می‌خوانند، هرکدام ردیف متفاوتی را تغییر می‌دهند و مجموعاً یک قاعده را می‌شکنند. چون ردیف‌ها فرق دارند، تعارض نوشتن دیده نمی‌شود.
 
 **مثال واقعی:** دو پزشک آنکال همزمان چک می‌کنند «یک نفر دیگر هست» و هر دو off می‌شوند. **یوزکیس:** راه‌حل: Serializable، یا Lock روی ردیف مشترک (`FOR UPDATE`)، یا Constraint در Database (exclusion constraint برای رزرو بازه‌ای).
 :::
@@ -209,7 +209,7 @@ DB::transaction(function () use ($order) {
 ### ۲.۸ — Savepoint و Transaction تو در تو؟ <Badge type="warning" text="مهم" /> {#q-2-8}
 
 ::: details پاسخ {open}
-**پاسخ:** Databaseهای رابطه‌ای Transaction تو در توی واقعی ندارند؛ savepoint نقطه‌ای است که می‌شود فقط تا آن rollback کرد.
+Databaseهای رابطه‌ای Transaction تو در توی واقعی ندارند؛ savepoint نقطه‌ای است که می‌شود فقط تا آن rollback کرد.
 
 **مثال واقعی:** `DB::transaction()` تو در تو در Laravel با savepoint پیاده شده. **یوزکیس:** ادامه‌ی batch وقتی یک مورد خطا می‌دهد.
 
@@ -219,7 +219,7 @@ DB::transaction(function () use ($order) {
 ### ۲.۹ — چرا Transaction طولانی خطرناک است؟ <Badge type="danger" text="حیاتی" /> {#q-2-9}
 
 ::: details پاسخ {open}
-**پاسخ:** Lockها را نگه می‌دارد، جلوی VACUUM را می‌گیرد، lag می‌سازد و Connection pool را اشغال می‌کند.
+Lockها را نگه می‌دارد، جلوی VACUUM را می‌گیرد، lag می‌سازد و Connection pool را اشغال می‌کند.
 
 **مثال واقعی:** فراخوانی HTTP Payment Gateway داخل Transaction. **یوزکیس:** کار بیرونی را قبل یا بعد از Transaction انجام بده و با Outbox هماهنگ کن.
 :::
@@ -227,7 +227,7 @@ DB::transaction(function () use ($order) {
 ### ۲.۱۰ — Transaction با retry را چطور می‌نویسی؟ <Badge type="warning" text="مهم" /> {#q-2-10}
 
 ::: details پاسخ {open}
-**پاسخ:** خطاهای serialization (`40001`) و deadlock (`40P01`) گذرا هستند و کل Transaction باید از اول اجرا شود؛ پس بدنه باید بدون اثر جانبی بیرونی باشد.
+خطاهای serialization (`40001`) و deadlock (`40P01`) گذرا هستند و کل Transaction باید از اول اجرا شود؛ پس بدنه باید بدون اثر جانبی بیرونی باشد.
 
 ```go
 func withTx(ctx context.Context, db *sql.DB, fn func(*sql.Tx) error) error {
@@ -257,7 +257,7 @@ func withTx(ctx context.Context, db *sql.DB, fn func(*sql.Tx) error) error {
 ### ۲.۱۱ — ACID یا BASE؟ Transaction بین چند سرویس؟ <Badge type="warning" text="مهم" /> {#q-2-11}
 
 ::: details پاسخ {open}
-**پاسخ:** داخل یک سرویس ACID؛ بین سرویس‌ها eventual consistency با Saga، Outbox و Consumer idempotent. 2PC ممکن است ولی Blocking و شکننده.
+داخل یک سرویس ACID؛ بین سرویس‌ها eventual consistency با Saga، Outbox و Consumer idempotent. 2PC ممکن است ولی Blocking و شکننده.
 
 **مثال واقعی:** سفارش و پرداخت در دو سرویس جدا.
 :::
@@ -265,7 +265,7 @@ func withTx(ctx context.Context, db *sql.DB, fn func(*sql.Tx) error) error {
 ### ۲.۱۲ — Read Committed و Repeatable Read در Postgres دقیقاً چه فرقی در رفتار دارند؟ <Badge type="danger" text="حیاتی" /> {#q-2-12}
 
 ::: details پاسخ {open}
-**پاسخ:** دو فرق. اول، زمان snapshot: در Read Committed هر دستور snapshot تازه می‌گیرد، در Repeatable Read کل Transaction با snapshot اولین دستور کار می‌کند (نه لحظه‌ی `BEGIN`). دوم، رفتار نوشتن روی ردیفی که Transaction دیگری همزمان تغییرش داده: در Read Committed دستور منتظر می‌ماند، بعد از commit طرف مقابل شرط `WHERE` را روی نسخه‌ی جدید دوباره ارزیابی می‌کند و ادامه می‌دهد؛ در Repeatable Read با خطای `40001` (`could not serialize access due to concurrent update`) لغو می‌شود و باید کل Transaction را retry کنی.
+دو فرق. اول، زمان snapshot: در Read Committed هر دستور snapshot تازه می‌گیرد، در Repeatable Read کل Transaction با snapshot اولین دستور کار می‌کند (نه لحظه‌ی `BEGIN`). دوم، رفتار نوشتن روی ردیفی که Transaction دیگری همزمان تغییرش داده: در Read Committed دستور منتظر می‌ماند، بعد از commit طرف مقابل شرط `WHERE` را روی نسخه‌ی جدید دوباره ارزیابی می‌کند و ادامه می‌دهد؛ در Repeatable Read با خطای `40001` (`could not serialize access due to concurrent update`) لغو می‌شود و باید کل Transaction را retry کنی.
 
 ```sql
 -- session A                                   -- session B
@@ -284,7 +284,7 @@ COMMIT;
 ### ۲.۱۳ — autocommit چیست و چه دام‌هایی در Go و PHP دارد؟ <Badge type="danger" text="حیاتی" /> {#q-2-13}
 
 ::: details پاسخ {open}
-**پاسخ:** بدون `BEGIN` صریح، هر دستور Transaction مستقل خودش است و بلافاصله commit می‌شود. پس دو دستور پشت‌سرهم Atomic نیستند: اگر بین آن‌ها process بمیرد، اولی مانده و دومی اجرا نشده. دام رایج در Go این است که داخل Transaction، یک Query با `db` به‌جای `tx` اجرا شود؛ آن Query روی Connection دیگری از pool و بیرون از Transaction است.
+بدون `BEGIN` صریح، هر دستور Transaction مستقل خودش است و بلافاصله commit می‌شود. پس دو دستور پشت‌سرهم Atomic نیستند: اگر بین آن‌ها process بمیرد، اولی مانده و دومی اجرا نشده. دام رایج در Go این است که داخل Transaction، یک Query با `db` به‌جای `tx` اجرا شود؛ آن Query روی Connection دیگری از pool و بیرون از Transaction است.
 
 ```go
 tx, _ := db.BeginTx(ctx, nil)
@@ -304,7 +304,7 @@ db.ExecContext(ctx, `INSERT INTO ledger (order_id) VALUES ($1)`, id) // BUG: db,
 ### ۲.۱۴ — چرا نباید ایمیل، Queue job یا event را داخل Transaction فرستاد؟ <Badge type="danger" text="حیاتی" /> {#q-2-14}
 
 ::: details پاسخ {open}
-**پاسخ:** اثر جانبی بیرونی با rollback برنمی‌گردد و ترتیبش با commit تضمین‌شده نیست. دو خرابی رایج: (۱) job قبل از commit به Queue می‌رود، worker فوراً آن را برمی‌دارد و ردیف را پیدا نمی‌کند (`ModelNotFoundException`) یا داده‌ی قدیمی می‌بیند؛ (۲) ایمیل یا event فرستاده می‌شود ولی Transaction بعداً rollback می‌شود و مشتری رسید سفارشی را گرفته که وجود ندارد.
+اثر جانبی بیرونی با rollback برنمی‌گردد و ترتیبش با commit تضمین‌شده نیست. دو خرابی رایج: (۱) job قبل از commit به Queue می‌رود، worker فوراً آن را برمی‌دارد و ردیف را پیدا نمی‌کند (`ModelNotFoundException`) یا داده‌ی قدیمی می‌بیند؛ (۲) ایمیل یا event فرستاده می‌شود ولی Transaction بعداً rollback می‌شود و مشتری رسید سفارشی را گرفته که وجود ندارد.
 
 ```php
 DB::transaction(function () use ($user) {
@@ -323,7 +323,7 @@ DB::transaction(function () use ($user) {
 ### ۲.۱۵ — اگر Connection درست هنگام `COMMIT` قطع شود چه می‌کنی؟ retry امن چطور ساخته می‌شود؟ <Badge type="warning" text="مهم" /> {#q-2-15}
 
 ::: details پاسخ {open}
-**پاسخ:** نتیجه نامعلوم است: ممکن است commit انجام شده و فقط پاسخ نرسیده باشد. خطاهای `40001` و `40P01` یعنی «قطعاً انجام نشد» و retry کورکورانه امن است؛ خطای شبکه یا timeout هنگام commit چنین نیست و retry کورکورانه یعنی کسر دوباره از حساب. راه‌حل این است که خود Transaction idempotent باشد: یک کلید یکتا برای هر درخواست، با UNIQUE Constraint، در همان Transaction ثبت شود.
+نتیجه نامعلوم است: ممکن است commit انجام شده و فقط پاسخ نرسیده باشد. خطاهای `40001` و `40P01` یعنی «قطعاً انجام نشد» و retry کورکورانه امن است؛ خطای شبکه یا timeout هنگام commit چنین نیست و retry کورکورانه یعنی کسر دوباره از حساب. راه‌حل این است که خود Transaction idempotent باشد: یک کلید یکتا برای هر درخواست، با UNIQUE Constraint، در همان Transaction ثبت شود.
 
 ```sql
 BEGIN;
@@ -342,7 +342,7 @@ COMMIT;
 ### ۲.۱۶ — 2PC و XA چطور کار می‌کنند و چرا کمتر استفاده می‌شوند؟ <Badge type="info" text="تکمیلی" /> {#q-2-16}
 
 ::: details پاسخ {open}
-**پاسخ:** در فاز اول (prepare) هماهنگ‌کننده از هر شرکت‌کننده می‌خواهد Transaction را تا مرز commit ببرد و قول بدهد که می‌تواند commit کند؛ در فاز دوم اگر همه قول دادند دستور commit می‌دهد، وگرنه rollback. XA رابط استاندارد همین Protocol است. در Postgres با `PREPARE TRANSACTION` پیاده می‌شود و پیش‌فرض خاموش است (`max_prepared_transactions = 0`).
+در فاز اول (prepare) هماهنگ‌کننده از هر شرکت‌کننده می‌خواهد Transaction را تا مرز commit ببرد و قول بدهد که می‌تواند commit کند؛ در فاز دوم اگر همه قول دادند دستور commit می‌دهد، وگرنه rollback. XA رابط استاندارد همین Protocol است. در Postgres با `PREPARE TRANSACTION` پیاده می‌شود و پیش‌فرض خاموش است (`max_prepared_transactions = 0`).
 
 ```sql
 -- on each participant
@@ -365,7 +365,7 @@ SELECT gid, prepared FROM pg_prepared_xacts;
 ### ۲.۱۷ — Constraint deferred چیست و کجا لازم می‌شود؟ <Badge type="info" text="تکمیلی" /> {#q-2-17}
 
 ::: details پاسخ {open}
-**پاسخ:** به‌طور پیش‌فرض Constraintها بلافاصله بعد از هر دستور بررسی می‌شوند (و UNIQUE معمولی در Postgres حتی ردیف‌به‌ردیف). Constraintی که `DEFERRABLE` تعریف شده را می‌شود تا لحظه‌ی commit عقب انداخت؛ یعنی وسط Transaction حالت موقتاً نامعتبر مجاز است، به شرط اینکه در پایان معتبر باشد. فقط UNIQUE، PRIMARY KEY، FOREIGN KEY و EXCLUDE این قابلیت را دارند؛ `NOT NULL` و `CHECK` همیشه فوری‌اند.
+به‌طور پیش‌فرض Constraintها بلافاصله بعد از هر دستور بررسی می‌شوند (و UNIQUE معمولی در Postgres حتی ردیف‌به‌ردیف). Constraintی که `DEFERRABLE` تعریف شده را می‌شود تا لحظه‌ی commit عقب انداخت؛ یعنی وسط Transaction حالت موقتاً نامعتبر مجاز است، به شرط اینکه در پایان معتبر باشد. فقط UNIQUE، PRIMARY KEY، FOREIGN KEY و EXCLUDE این قابلیت را دارند؛ `NOT NULL` و `CHECK` همیشه فوری‌اند.
 
 ```sql
 ALTER TABLE slides
@@ -387,7 +387,7 @@ COMMIT; -- checked here
 ### ۲.۱۸ — Transaction read-only به چه درد می‌خورد؟ گزارش طولانی را چطور امن اجرا می‌کنی؟ <Badge type="info" text="تکمیلی" /> {#q-2-18}
 
 ::: details پاسخ {open}
-**پاسخ:** Transaction برای خواندن هم معنا دارد: چند `SELECT` در یک Transaction Repeatable Read همه از یک snapshot می‌خوانند و اعدادشان با هم جور درمی‌آید. `READ ONLY` جلوی نوشتن تصادفی را می‌گیرد و قصد را مستند می‌کند. `pg_dump` دقیقاً همین‌طور یک backup سازگار می‌گیرد.
+Transaction برای خواندن هم معنا دارد: چند `SELECT` در یک Transaction Repeatable Read همه از یک snapshot می‌خوانند و اعدادشان با هم جور درمی‌آید. `READ ONLY` جلوی نوشتن تصادفی را می‌گیرد و قصد را مستند می‌کند. `pg_dump` دقیقاً همین‌طور یک backup سازگار می‌گیرد.
 
 ```sql
 BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY;
