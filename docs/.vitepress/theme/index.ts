@@ -3,7 +3,7 @@ import Layout from './Layout.vue'
 import NavNewBadge from './components/NavNewBadge.vue'
 import QaControls from './components/QaControls.vue'
 import ComplexityChart from './components/ComplexityChart.vue'
-import './custom.css'
+import './exercises.css'
 import './paths.css'
 import type { EnhanceAppContext } from 'vitepress'
 

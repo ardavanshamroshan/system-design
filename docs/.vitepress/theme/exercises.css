@@ -1,0 +1,451 @@
+/* ---- Q&A: controls, importance levels, interview traps ---- */
+.qa-controls {
+  margin: 16px 0 24px;
+  padding: 12px 14px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  background: var(--vp-c-bg-soft);
+  font-size: 13px;
+}
+
+.qa-controls__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.qa-controls__label {
+  color: var(--vp-c-text-2);
+}
+
+.qa-controls button,
+.cx-sizes button {
+  padding: 3px 12px;
+  border: 1px solid var(--vp-c-brand-1);
+  border-radius: 999px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-brand-1);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.qa-controls button:hover,
+.qa-controls button.active,
+.cx-sizes button:hover,
+.cx-sizes button.active {
+  background: var(--vp-c-brand-1);
+  color: #fff;
+}
+
+.vp-doc .qa-controls__legend {
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--vp-c-text-2);
+}
+
+.vp-doc .qa-controls__legend li {
+  margin: 2px 0;
+}
+
+.vp-doc .qa-controls__legend .VPBadge {
+  margin-inline: 0 6px;
+  transform: none;
+}
+
+.vp-doc h2 .VPBadge,
+.vp-doc h3 .VPBadge,
+.vp-doc td .VPBadge,
+.vp-doc li .VPBadge {
+  white-space: nowrap;
+}
+
+.vp-doc strong.qa-trap {
+  color: var(--vp-c-danger-1);
+}
+
+.vp-doc [hidden] {
+  display: none !important;
+}
+
+/* ---- Complexity growth chart ---- */
+.cx-chart {
+  margin: 20px 0;
+  padding: 14px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+}
+
+.cx-chart figure {
+  margin: 0;
+}
+
+.cx-chart figcaption {
+  margin-bottom: 6px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.cx-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cx-axis {
+  stroke: var(--vp-c-text-2);
+  stroke-width: 1.2;
+}
+
+.cx-grid {
+  stroke: var(--vp-c-divider);
+  stroke-width: 1;
+}
+
+.cx-tick,
+.cx-label {
+  fill: var(--vp-c-text-2);
+  font-size: 11px;
+  font-family: var(--vp-font-family-mono);
+}
+
+.cx-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 14px;
+  margin: 8px 0;
+  font-family: var(--vp-font-family-mono);
+  font-size: 12px;
+}
+
+.cx-legend i,
+.cx-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-inline-end: 5px;
+  border-radius: 50%;
+}
+
+.cx-range {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.cx-range input {
+  width: min(280px, 100%);
+  accent-color: var(--vp-c-brand-1);
+}
+
+.cx-table {
+  margin-top: 16px;
+  overflow-x: auto;
+}
+
+.cx-sizes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.vp-doc .cx-table table {
+  display: table;
+  width: 100%;
+  margin: 8px 0;
+  font-size: 13px;
+}
+
+.cx-note {
+  margin: 4px 0 0;
+  color: var(--vp-c-text-2);
+  font-size: 12px;
+}
+
+
+/* ---- Status chips (Done / WIP / Todo) — same chrome as Database Engineering ---- */
+.ch-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28em;
+  margin-inline-start: 0.5rem;
+  padding: 0.18em 0.65em 0.2em;
+  border-radius: 999px;
+  font-family: var(--vp-font-family-base);
+  font-size: 0.68em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  vertical-align: middle;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+.vp-doc h1 .ch-status {
+  transform: translateY(-0.18em);
+}
+
+.ch-status::before {
+  content: '';
+  width: 0.45em;
+  height: 0.45em;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.95;
+}
+
+.ch-status--done {
+  color: #fff7f5;
+  background: linear-gradient(
+    135deg,
+    var(--color-brand-3) 0%,
+    var(--color-brand) 55%,
+    var(--color-brand-bright) 100%
+  );
+  border-color: color-mix(in oklab, var(--color-brand-bright) 35%, transparent);
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--color-brand-2) 40%, transparent),
+    0 1px 2px color-mix(in oklab, #000 28%, transparent);
+}
+
+.ch-status--wip {
+  color: #fffbeb;
+  background: linear-gradient(135deg, #b45309 0%, #d97706 100%);
+  border-color: color-mix(in oklab, #fbbf24 40%, transparent);
+  box-shadow: 0 1px 2px color-mix(in oklab, #000 22%, transparent);
+}
+
+.ch-status--todo {
+  color: var(--vp-c-text-2);
+  background: var(--vp-c-bg-soft);
+  border-color: var(--vp-c-divider);
+  box-shadow: none;
+}
+
+.ch-status--todo::before {
+  background: #94a3b8;
+  opacity: 1;
+}
+
+.ch-legend .ch-status,
+.ch-progress .ch-status,
+.vp-doc li .ch-status {
+  margin-inline-start: 0;
+  margin-inline-end: 0.4rem;
+  font-size: 0.72rem;
+  transform: none;
+}
+
+/* ---- Inline VPBadges (Must-know / Check / Extra) ---- */
+.vp-doc .VPBadge {
+  border-radius: 999px;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  border: 1px solid transparent;
+  padding: 0 0.5em;
+  line-height: 1.55;
+}
+
+.vp-doc .VPBadge.tip {
+  color: #fff7f5;
+  background: color-mix(in oklab, var(--color-brand) 82%, #000);
+  border-color: color-mix(in oklab, var(--color-brand-bright) 35%, transparent);
+}
+
+.vp-doc .VPBadge.info {
+  color: #e0f2fe;
+  background: #0369a1;
+  border-color: color-mix(in oklab, #38bdf8 35%, transparent);
+}
+
+.vp-doc .VPBadge.warning {
+  color: #fffbeb;
+  background: #b45309;
+  border-color: color-mix(in oklab, #fbbf24 35%, transparent);
+}
+
+.vp-doc .VPBadge.danger {
+  color: #fff1f2;
+  background: #be123c;
+  border-color: color-mix(in oklab, #fb7185 35%, transparent);
+}
+
+.vp-doc h1 .VPBadge,
+.vp-doc h2 .VPBadge,
+.vp-doc h3 .VPBadge,
+.vp-doc li .VPBadge,
+.vp-doc td .VPBadge {
+  vertical-align: middle;
+  transform: translateY(-0.05em);
+  white-space: nowrap;
+}
+
+.vp-doc h1 .VPBadge {
+  margin-inline-start: 0.45rem;
+  font-size: 0.72em;
+}
+
+/* Chapter meta strip under title */
+.ch-meta {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0 0 1.5rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 0.5rem;
+  background: var(--vp-c-bg-soft);
+}
+
+.ch-meta__row {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: 0.75rem;
+  align-items: start;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.ch-meta__label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-brand);
+  padding-top: 0.15rem;
+}
+
+.ch-meta__value {
+  color: var(--vp-c-text-2);
+}
+
+.ch-legend {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0.75rem 0 1.25rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 0.5rem;
+  background: var(--vp-c-bg-soft);
+  font-size: 0.92rem;
+}
+
+.ch-legend .VPBadge {
+  margin-inline-end: 0.4rem;
+}
+
+.ch-legend--dots {
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+}
+
+.ch-progress {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
+  margin: 0.75rem 0 1.25rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 0.5rem;
+  background: var(--vp-c-bg-soft);
+  font-size: 0.92rem;
+}
+
+.ch-progress__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--vp-c-text-2);
+}
+
+.ch-progress__item .VPBadge {
+  margin-inline-end: 0.15rem;
+}
+
+.ch-related {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.55rem;
+  margin: 1rem 0 1.25rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid color-mix(in oklab, var(--color-brand) 28%, var(--vp-c-divider));
+  border-radius: 0.5rem;
+  background: color-mix(in oklab, var(--color-brand) 8%, var(--vp-c-bg-soft));
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.ch-related__label {
+  display: inline-block;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: var(--color-brand);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ch-related a {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
+  font-size: 0.82rem;
+  text-decoration: none !important;
+  color: var(--vp-c-brand-1) !important;
+}
+
+.ch-related a:hover {
+  border-color: var(--color-brand);
+  background: color-mix(in oklab, var(--color-brand) 10%, var(--vp-c-bg));
+}
+
+/* ---- Sidebar status / importance dots (Database Engineering chrome) ---- */
+.sidebar-lvl {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-inline-end: 7px;
+  border-radius: 50%;
+  vertical-align: middle;
+  background: var(--vp-c-text-3);
+}
+
+.sidebar-lvl--1 {
+  background: var(--color-brand-bright);
+  box-shadow: 0 0 0 2px color-mix(in oklab, var(--color-brand) 28%, transparent);
+}
+
+.sidebar-lvl--2 {
+  background: #d97706;
+}
+
+.sidebar-lvl--3 {
+  background: #64748b;
+}
+
+.VPSidebarItem.is-active > .item .sidebar-lvl--1 {
+  box-shadow: 0 0 0 2px color-mix(in oklab, var(--color-brand) 45%, transparent);
+}
+
+/* The sidebar is a column flex container: when its content is taller than the viewport the
+   fixed-height curtain must not shrink, otherwise the first group slides under the nav bar. */
+.VPSidebar > .curtain,
+.VPSidebar > .nav,
+.VPSidebar > .sidebar-profile {
+  flex-shrink: 0;
+}

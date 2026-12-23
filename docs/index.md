@@ -12,6 +12,34 @@ intro:
     - theme: alt
       text: GitHub
       link: https://github.com/ardavanshamroshan/system-design
+groups:
+- name: Reliability
+  tab: Reliability
+  count: 2
+- name: Architecture and algorithms
+  tab: Design
+  count: 2
+- name: Patterns and services
+  tab: Patterns
+  count: 2
+shortcuts:
+- - Retry lab
+  - Send a reminder
+  - /labs/notification
+  - 1
+- - Transactions
+  - Explore ACID
+  - /database/transactions-acid
+  - 0
+- - Patterns
+  - Compare designs
+  - /design/design-patterns
+  - 2
+- - Handbook
+  - Trace a service
+  - /handbook/
+  - 5
+
 lessons:
   - title: Notification lab
     details: Run nine tests for retries, cancellation and recovery after a crash.

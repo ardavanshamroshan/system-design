@@ -12,6 +12,34 @@ intro:
     - theme: alt
       text: GitHub
       link: https://github.com/ardavanshamroshan/system-design
+groups:
+- name: قابلیت اطمینان
+  tab: قابلیت اطمینان
+  count: 2
+- name: طراحی
+  tab: طراحی
+  count: 2
+- name: الگوها
+  tab: الگوها
+  count: 2
+shortcuts:
+- - آزمایش
+  - ارسال یادآور
+  - /fa/labs/notification
+  - 1
+- - تراکنش‌ها
+  - بررسی ACID
+  - /fa/database/transactions-acid
+  - 0
+- - الگوها
+  - مقایسهٔ طرح‌ها
+  - /fa/design/design-patterns
+  - 2
+- - راهنما
+  - بررسی سرویس
+  - /fa/handbook/
+  - 5
+
 lessons:
   - title: آزمایش یادآور
     details: با ۹ آزمون، تلاش مجدد، لغو و بازیابی پس از توقف را بررسی کنید.
