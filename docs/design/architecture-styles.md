@@ -171,7 +171,7 @@ Spend the tactical patterns only on the core subdomain. Writing aggregates and d
 | Level | What is separated | Cost |
 | --- | --- | --- |
 | CQS | a method either changes something or answers | none |
-| CQRS light | separate command and query classes, one database | low; <span class="vip-locked" title="VIP members only">CQRS Light <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> |
+| CQRS light | separate command and query classes, one database | low; CQRS Light |
 | Full CQRS | a separate read model (Elasticsearch, a denormalized table) | eventual consistency, projectors, rebuilds |
 | Event Sourcing | the source of truth is the sequence of events, not the state | event versioning, snapshots, a different team mindset |
 
@@ -543,6 +543,6 @@ SET LOCAL app.tenant_id = '42';
 
 ## Related {#related}
 
-- <span class="vip-locked" title="VIP members only">CQRS Light <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <span class="vip-locked" title="VIP members only">Microservices and resilience <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- CQRS Light
+- Microservices and resilience
 - [Design Principles](/design/principles)

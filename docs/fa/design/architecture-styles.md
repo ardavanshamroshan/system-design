@@ -171,7 +171,7 @@ Patternهای تاکتیکی را فقط در core subdomain خرج کن. نوش
 | سطح | چه چیزی جدا می‌شود | هزینه |
 | --- | --- | --- |
 | CQS | Method یا تغییر می‌دهد یا جواب می‌دهد | هیچ |
-| CQRS Light | Classهای command و query جدا، یک Database | کم؛ <span class="vip-locked" title="VIP members only">CQRS Light <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> |
+| CQRS Light | Classهای command و query جدا، یک Database | کم؛ CQRS Light |
 | CQRS کامل | read model جدا (Elasticsearch، جدول denormalized) | eventual consistency، projector، بازسازی |
 | Event Sourcing | Source of Truth دنباله‌ی Eventهاست، نه state | Versioning Event، snapshot، ذهنیت متفاوت تیم |
 
@@ -543,6 +543,6 @@ SET LOCAL app.tenant_id = '42';
 
 ## مطالب مرتبط {#related}
 
-- <span class="vip-locked" title="VIP members only">CQRS Light <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <span class="vip-locked" title="VIP members only">Microservice و Resilience <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- CQRS Light
+- Microservice و Resilience
 - [اصول طراحی](/fa/design/principles)

@@ -51,9 +51,9 @@ Read [Big O](https://ardavanshamroshan.github.io/system-design/fundamentals/big-
 
 For a worked example, read [Factory Method](docs/design/gof/creational/factory-method.md) or explore [single responsibility](docs/design/gof/solid/srp.md).
 
-## Members’ material
+## Further practice
 
-The [service engineering handbook](docs/handbook/index.md) and [interview index](docs/interview/index.md) outline the full collection. The notification lab is free. Extra service chapters and the full collection of interview answers are available to members. [فهرست راهنما](docs/fa/handbook/index.md) · [فهرست مصاحبه](docs/fa/interview/index.md)
+The [service engineering handbook](docs/handbook/index.md) and [interview index](docs/interview/index.md) connect the free notification lab to service design and interview practice. [فهرست راهنما](docs/fa/handbook/index.md) · [فهرست مصاحبه](docs/fa/interview/index.md)
 
 ## Run the public site
 

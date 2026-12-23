@@ -119,7 +119,7 @@ DB::transaction(function () use ($order) {
 
 ### Distributed transactions: just a pointer <Badge type="info" text="Good to know" />
 
-All of the guarantees above hold inside one database. As soon as an operation involves two databases, or a database and a message broker, there is no longer "one commit". There are two ways out: 2PC/XA (atomic but blocking; question 2.16) or giving up atomicity and reaching eventual consistency with <span class="vip-locked" title="VIP members only">Saga <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> and <span class="vip-locked" title="VIP members only">Outbox <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>. In a service-oriented architecture the second is chosen almost always: the event is written to an outbox table in the same local transaction and published later.
+All of the guarantees above hold inside one database. As soon as an operation involves two databases, or a database and a message broker, there is no longer "one commit". There are two ways out: 2PC/XA (atomic but blocking; question 2.16) or giving up atomicity and reaching eventual consistency with Saga and Outbox. In a service-oriented architecture the second is chosen almost always: the event is written to an outbox table in the same local transaction and published later.
 
 ### Quick summary
 
@@ -317,7 +317,7 @@ DB::transaction(function () use ($user) {
 
 **Real-world example:** This bug only shows up under load: in development the worker is slower than the commit and everything works. **Use case:** In Laravel, the `after_commit` option in the queue connection config, the `afterCommit()` method on a job and the `ShouldDispatchAfterCommit` interface for events. In Go, run the side effect after `Commit()` has returned successfully.
 
-<strong class="qa-trap">Interview trap:</strong> "After commit" is not a guarantee either: if the process dies between the commit and the dispatch, the message is never sent. When losing the message is unacceptable, write the message to an outbox table in the same transaction and publish it separately (<span class="vip-locked" title="VIP members only">Outbox <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>).
+<strong class="qa-trap">Interview trap:</strong> "After commit" is not a guarantee either: if the process dies between the commit and the dispatch, the message is never sent. When losing the message is unacceptable, write the message to an outbox table in the same transaction and publish it separately (Outbox).
 :::
 
 ### 2.15 — What do you do if the connection drops right at `COMMIT`? How do you build a safe retry? <Badge type="warning" text="Important" /> {#q-2-15}
@@ -405,6 +405,6 @@ In Go the same thing is built with `sql.TxOptions{Isolation: sql.LevelRepeatable
 
 ## Related {#related}
 
-- <span class="vip-locked" title="VIP members only">Optimistic vs Pessimistic Locking <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <span class="vip-locked" title="VIP members only">Locks & Concurrency <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <span class="vip-locked" title="VIP members only">Saga Pattern <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- Optimistic vs Pessimistic Locking
+- Locks & Concurrency
+- Saga Pattern

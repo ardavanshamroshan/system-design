@@ -14,7 +14,7 @@ const pair = computed(() => {
   if (rel === 'index.md' || rel === 'fa/index.md') {
     return { en: '/', fa: '/fa/' }
   }
-  const bare = rel.replace(/^fa\//, '').replace(/\.md$/, '')
+  const bare = rel.replace(/^fa\//, '').replace(/\.md$/, '').replace(/\/index$/, '/')
   return {
     en: `/${bare}`,
     fa: `/fa/${bare}`,

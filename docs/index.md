@@ -1,6 +1,7 @@
 ---
 layout: home
-hero:
+markdownStyles: false
+intro:
   name: System Design
   text: One reminder, two deliveries
   tagline: Run a Python and SQLite lab to see how one crash leads to a second delivery. Then follow the design decisions behind the result.
@@ -11,7 +12,7 @@ hero:
     - theme: alt
       text: GitHub
       link: https://github.com/ardavanshamroshan/system-design
-features:
+lessons:
   - title: Notification lab
     details: Run nine tests for retries, cancellation and recovery after a crash.
     link: /labs/notification
@@ -31,5 +32,3 @@ features:
     details: Trace a durable workflow across a service boundary.
     link: /handbook/
 ---
-
-The complete learning path includes further cases, practice and interview answers. [Ask about access](mailto:ardavanshamroshan@yahoo.com?subject=System%20Design).

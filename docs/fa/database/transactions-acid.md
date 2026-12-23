@@ -119,7 +119,7 @@ DB::transaction(function () use ($order) {
 
 ### Distributed Transaction: فقط یک اشاره <Badge type="info" text="تکمیلی" />
 
-همه‌ی تضمین‌های بالا داخل یک Database است. به محض اینکه یک عملیات دو Database، یا Database و message broker را درگیر کند، دیگر «یک commit» وجود ندارد. دو راه هست: 2PC/XA (Atomic ولی Blocking؛ سؤال ۲.۱۶) یا کنار گذاشتن Atomicity و رسیدن به Eventual Consistency با <span class="vip-locked" title="VIP members only">Saga <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> و <span class="vip-locked" title="VIP members only">Outbox <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>. در معماری سرویس‌محور تقریباً همیشه راه دوم انتخاب می‌شود: Event در همان Transaction محلی در جدول outbox نوشته و بعداً منتشر می‌شود.
+همه‌ی تضمین‌های بالا داخل یک Database است. به محض اینکه یک عملیات دو Database، یا Database و message broker را درگیر کند، دیگر «یک commit» وجود ندارد. دو راه هست: 2PC/XA (Atomic ولی Blocking؛ سؤال ۲.۱۶) یا کنار گذاشتن Atomicity و رسیدن به Eventual Consistency با Saga و Outbox. در معماری سرویس‌محور تقریباً همیشه راه دوم انتخاب می‌شود: Event در همان Transaction محلی در جدول outbox نوشته و بعداً منتشر می‌شود.
 
 ### جمع‌بندی سریع
 
@@ -317,7 +317,7 @@ DB::transaction(function () use ($user) {
 
 **مثال واقعی:** این باگ فقط زیر بار دیده می‌شود: در محیط توسعه worker کندتر از commit است و همه‌چیز کار می‌کند. **یوزکیس:** در Laravel گزینه‌ی `after_commit` در تنظیمات Queue Connection، Method `afterCommit()` روی job و Interface `ShouldDispatchAfterCommit` برای event. در Go اثر جانبی را بعد از برگشتن موفق `Commit()` اجرا کن.
 
-<strong class="qa-trap">دام مصاحبه:</strong> «بعد از commit» هم تضمین نیست: اگر process بین commit و dispatch بمیرد، Message هرگز فرستاده نمی‌شود. وقتی گم‌شدن Message پذیرفتنی نیست، Message را در همان Transaction در جدول outbox بنویس و جدا منتشر کن (<span class="vip-locked" title="VIP members only">Outbox <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>).
+<strong class="qa-trap">دام مصاحبه:</strong> «بعد از commit» هم تضمین نیست: اگر process بین commit و dispatch بمیرد، Message هرگز فرستاده نمی‌شود. وقتی گم‌شدن Message پذیرفتنی نیست، Message را در همان Transaction در جدول outbox بنویس و جدا منتشر کن (Outbox).
 :::
 
 ### ۲.۱۵ — اگر Connection درست هنگام `COMMIT` قطع شود چه می‌کنی؟ retry امن چطور ساخته می‌شود؟ <Badge type="warning" text="مهم" /> {#q-2-15}
@@ -405,6 +405,6 @@ COMMIT;
 
 ## مطالب مرتبط {#related}
 
-- <span class="vip-locked" title="VIP members only">Optimistic و Pessimistic Lock <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <span class="vip-locked" title="VIP members only">Lockها و Concurrency <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <span class="vip-locked" title="VIP members only">Saga Pattern <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- Optimistic و Pessimistic Lock
+- Lockها و Concurrency
+- Saga Pattern

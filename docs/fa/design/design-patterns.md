@@ -107,11 +107,11 @@ $order = app(Pipeline::class)
 | Pattern | یک‌خطی | بیشتر بخوان |
 | --- | --- | --- |
 | Repository | مجموعه‌ی در حافظه‌مانند برای هر aggregate | سؤال ۸.۴ |
-| Query Object / Directory | خواندن‌های نام‌دار و بدون اثر جانبی | <span class="vip-locked" title="VIP members only">Directory / Query Class <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> |
-| CQRS Light | مسیر نوشتن غنی، مسیر خواندن تخت | <span class="vip-locked" title="VIP members only">CQRS Light <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> |
+| Query Object / Directory | خواندن‌های نام‌دار و بدون اثر جانبی | Directory / Query Class |
+| CQRS Light | مسیر نوشتن غنی، مسیر خواندن تخت | CQRS Light |
 | Unit of Work | ردگیری تغییرها و یک commit | سؤال ۸.۶ |
 | Active Record / Data Mapper | Object خودش را ذخیره می‌کند در برابر mapper جدا | سؤال ۸.۱۲ |
-| Cache-Aside، Read/Write-Through | جای cache نسبت به منبع اصلی | <span class="vip-locked" title="VIP members only">Patternهای Cache <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> |
+| Cache-Aside، Read/Write-Through | جای cache نسبت به منبع اصلی | Patternهای Cache |
 | DTO / Value Object / Entity | حمل داده، مقدار بی‌هویت، Object باهویت | سؤال ۸.۱۳ |
 
 ### Concurrency Patterns در Go
@@ -339,7 +339,7 @@ type Middleware func(http.Handler) http.Handler
 
 func Chain(h http.Handler, mws ...Middleware) http.Handler {
 	for i := len(mws) - 1; i >= 0; i-- {
-		h = mws<span class="vip-locked" title="VIP members only">i <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> // wrap from the inside out so mws[0] runs first
+		h = mwsi // wrap from the inside out so mws[0] runs first
 	}
 	return h
 }
@@ -531,6 +531,6 @@ func NewNotifier(kind string, cfg Config) (Notifier, error) {
 
 ## مطالب مرتبط {#related}
 
-- <span class="vip-locked" title="VIP members only">Directory / Query Class <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <span class="vip-locked" title="VIP members only">CQRS Light <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- Directory / Query Class
+- CQRS Light
 - [اصول طراحی](/fa/design/principles)

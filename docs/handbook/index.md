@@ -30,20 +30,20 @@ A browser reaches the admin backend. The admin backend and calling sites use the
 
 ## Read and implement
 
-The sidebar groups these guides by subject: API gateway under **System Architecture**; JWT/JWKS and mTLS under **Software Patterns → Authentication**; REST/AMQP and durable jobs under **Messaging**; and Traefik, Docker/Octane, and telemetry under **DevOps**. This overview keeps the sequential learning path.
+Use these topics to review the design with your team.
 
 | Chapter | Knowledge and procedure | Main example |
 | --- | --- | --- |
-| <span class="vip-locked" title="VIP members only">1. API gateway <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | Routes, request budgets, BFF coordination, failure contracts | Concurrent Python/HTTPX aggregation |
-| <span class="vip-locked" title="VIP members only">2. Traefik on Docker <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | Discovery, router/service/middleware syntax, safe rollout | Compose and YAML |
-| <span class="vip-locked" title="VIP members only">3. Site-to-site mTLS <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | Trust, identity mapping, rotation, handshake diagnosis | OpenSSL, HTTPX, PHP |
-| <span class="vip-locked" title="VIP members only">4. JWT and JWKS <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | Issuers, claims, key rotation, permission enforcement | FastAPI/PyJWT and Laravel contracts |
-| <span class="vip-locked" title="VIP members only">5. REST and AMQP <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | Idempotent commands, event contracts, inbox/outbox | HTTP, JSON, Python/Pika |
-| <span class="vip-locked" title="VIP members only">6. Docker and application workers <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | Images, process roles, warm worker safety, deployment | FastAPI and Laravel Octane |
-| <span class="vip-locked" title="VIP members only">7. Durable workflows and jobs <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | Two-day timers, cancellation, Redis, reconciliation | SQL and a tested Python transaction lab |
-| <span class="vip-locked" title="VIP members only">8. Operational telemetry <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | JSON logs, Sentry, ClickStack, traces, incident response | Python, PHP/Monolog, OpenTelemetry |
+| 1. API gateway | Routes, request budgets, BFF coordination, failure contracts | Concurrent Python/HTTPX aggregation |
+| 2. Traefik on Docker | Discovery, router/service/middleware syntax, safe rollout | Compose and YAML |
+| 3. Site-to-site mTLS | Trust, identity mapping, rotation, handshake diagnosis | OpenSSL, HTTPX, PHP |
+| 4. JWT and JWKS | Issuers, claims, key rotation, permission enforcement | FastAPI/PyJWT and Laravel contracts |
+| 5. REST and AMQP | Idempotent commands, event contracts, inbox/outbox | HTTP, JSON, Python/Pika |
+| 6. Docker and application workers | Images, process roles, warm worker safety, deployment | FastAPI and Laravel Octane |
+| 7. Durable workflows and jobs | Two-day timers, cancellation, Redis, reconciliation | SQL and a tested Python transaction lab |
+| 8. Operational telemetry | JSON logs, Sentry, ClickStack, traces, incident response | Python, PHP/Monolog, OpenTelemetry |
 
-Each chapter contains implementation steps, failure cases, verification, and a knowledge record. Examples labeled **integration sketch** need application-specific adapters. The Python transaction lab is executable without third-party packages; configuration fragments are not a complete production stack. Version-sensitive examples target Traefik v3, Laravel 13, Python 3.10+, PyJWT 2, and AMQP 0-9-1. Select and lock maintained patch releases before deployment.
+Test each failure case before deploying an integration.
 
 ## Implementation order
 
@@ -95,6 +95,6 @@ The lab tests repeated writes, conflicting payloads, tenant isolation, inbox rol
 
 Before a production launch, demonstrate that an untrusted certificate fails, an invalid token fails, a duplicate event is harmless, a paused workflow does not initiate a new send, a broker outage preserves intent, and an ambiguous provider response enters reconciliation.
 
-## Existing knowledge to connect
+## Related concepts
 
-Continue with <span class="vip-locked" title="VIP members only">API gateway foundations <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>, <span class="vip-locked" title="VIP members only">outbox <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>, <span class="vip-locked" title="VIP members only">acknowledgment <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>, <span class="vip-locked" title="VIP members only">dead-letter queues <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>, <span class="vip-locked" title="VIP members only">sagas <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>, <span class="vip-locked" title="VIP members only">resilience <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>, and <span class="vip-locked" title="VIP members only">Compose profiles <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>. The handbook supplies the implementation and operating context around those patterns.
+Continue with API gateway foundations, outbox, acknowledgment, dead-letter queues, sagas, resilience, and Compose profiles. The handbook supplies the implementation and operating context around those patterns.

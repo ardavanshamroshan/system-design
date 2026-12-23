@@ -43,6 +43,11 @@ enSidebar[1].items!.push(
   { text: 'Factory Method', link: '/design/gof/creational/factory-method' },
 )
 const faSidebar = lessons(true)
+faSidebar[1].items!.push(
+  { text: 'الگوهای طراحی و SOLID', link: '/fa/design/gof/' },
+  { text: 'اصل مسئولیت واحد', link: '/fa/design/gof/solid/srp' },
+  { text: 'روش کارخانه', link: '/fa/design/gof/creational/factory-method' },
+)
 
 const enNav: DefaultTheme.NavItem[] = [
   { text: 'Free lab', link: '/labs/notification' },
@@ -66,6 +71,7 @@ export default defineConfig({
   themeConfig: {
     search: { provider: 'local', options: { detailedView: true } },
   },
+  appearance: 'light',
   cleanUrls: true,
   lastUpdated: true,
 
@@ -75,7 +81,7 @@ export default defineConfig({
     ['link', { rel: 'icon', href: `${base}favicon-16x16.png`, type: 'image/png', sizes: '16x16' }],
     ['link', { rel: 'icon', href: `${base}favicon.ico`, sizes: 'any' }],
     ['link', { rel: 'apple-touch-icon', href: `${base}apple-touch-icon.png`, sizes: '180x180' }],
-    ['meta', { name: 'theme-color', content: '#f53003' }],
+    ['meta', { name: 'theme-color', content: '#ba3021' }],
   ],
 
   markdown: {

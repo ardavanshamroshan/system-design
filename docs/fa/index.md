@@ -1,6 +1,7 @@
 ---
 layout: home
-hero:
+markdownStyles: false
+intro:
   name: طراحی سیستم
   text: یک یادآور، دو بار تحویل
   tagline: با پایتون و SQLite ببینید چطور توقف یک فرایند باعث تحویل دوبارهٔ یک پیام می‌شود. سپس تصمیم‌های طراحی را بررسی کنید.
@@ -11,7 +12,7 @@ hero:
     - theme: alt
       text: GitHub
       link: https://github.com/ardavanshamroshan/system-design
-features:
+lessons:
   - title: آزمایش یادآور
     details: با ۹ آزمون، تلاش مجدد، لغو و بازیابی پس از توقف را بررسی کنید.
     link: /fa/labs/notification
@@ -31,5 +32,3 @@ features:
     details: یک گردش کار پایدار را میان سرویس‌ها دنبال کنید.
     link: /fa/handbook/
 ---
-
-مسیر کامل شامل نمونه‌های بیشتر، تمرین و پاسخ‌های مصاحبه است. [درخواست دسترسی](mailto:ardavanshamroshan@yahoo.com?subject=System%20Design)

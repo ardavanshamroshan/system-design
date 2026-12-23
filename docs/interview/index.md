@@ -18,16 +18,7 @@ Yes. The same outbox row is still pending. Both attempts can carry the same even
 
 </details>
 
-The index below includes the full curriculum. Linked questions open free lessons. Stars mark material in the complete edition.
-
-> Question bank last revised: 22 November 2026 · Reference versions: Go 1.27, PHP 8.6, PostgreSQL 19, Kafka 4.2, RabbitMQ 4.x, OWASP Top 10:2025
-
-## How to use it
-
-- Each question has an answer, a real-world example, a use case and sometimes an **interview trap**.
-- For self-testing, press **Close all** on a topic page and open the answers one by one.
-- Short on time? Use the level filter on each page and do the **Must-know** questions first, then **Important**.
-- Pages marked *Lessons + Q&A* start with a lesson; the other pages are full docs that end with a Q&A section.
+Try answering each question aloud. Linked questions open a worked explanation. Use the other prompts for independent practice.
 
 ## Importance levels
 
@@ -93,280 +84,280 @@ The index below includes the full curriculum. Linked questions open free lessons
 
 ### Recursion
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 17 questions
+Self-study · 17 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What is recursion, and which two things does every correct recursive function need? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — What happens in memory when a recursive function runs, and where does stack overflow come from? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — Why is naive recursive Fibonacci slow, and how do you make it fast? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — What is tail recursion, and do Go or PHP optimise it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — How do you compute the space complexity of a recursive function? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — How does memoization differ from tabulation, and when do you pick each? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q7 — What is backtracking, and what does its general template look like? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — In Go backtracking all the results come out identical; why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q9 — When do you write recursion and when a loop? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q10 — How do you convert a recursive DFS into a non-recursive one? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q11 — How many moves does the Tower of Hanoi with n disks need, and why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q12 — How do you read a category tree or nested comments from the database? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — Why is recursion over user input a security risk, and how do you defend against it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q14 — How do you compute `xⁿ` in O(log n), and what is the usual implementation mistake? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q15 — What are mutual recursion and nested recursion, and where do they show up? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q16 — What is the complexity of generating all subsets, permutations and combinations? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q17 — How do you reason about or prove the correctness of a recursive function? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What is recursion, and which two things does every correct recursive function need?
+- <Badge type="danger" text="Must-know" /> Q2 — What happens in memory when a recursive function runs, and where does stack overflow come from?
+- <Badge type="danger" text="Must-know" /> Q3 — Why is naive recursive Fibonacci slow, and how do you make it fast?
+- <Badge type="warning" text="Important" /> Q4 — What is tail recursion, and do Go or PHP optimise it?
+- <Badge type="danger" text="Must-know" /> Q5 — How do you compute the space complexity of a recursive function?
+- <Badge type="warning" text="Important" /> Q6 — How does memoization differ from tabulation, and when do you pick each?
+- <Badge type="danger" text="Must-know" /> Q7 — What is backtracking, and what does its general template look like?
+- <Badge type="warning" text="Important" /> Q8 — In Go backtracking all the results come out identical; why?
+- <Badge type="danger" text="Must-know" /> Q9 — When do you write recursion and when a loop?
+- <Badge type="warning" text="Important" /> Q10 — How do you convert a recursive DFS into a non-recursive one?
+- <Badge type="info" text="Good to know" /> Q11 — How many moves does the Tower of Hanoi with n disks need, and why?
+- <Badge type="warning" text="Important" /> Q12 — How do you read a category tree or nested comments from the database?
+- <Badge type="warning" text="Important" /> Q13 — Why is recursion over user input a security risk, and how do you defend against it?
+- <Badge type="warning" text="Important" /> Q14 — How do you compute `xⁿ` in O(log n), and what is the usual implementation mistake?
+- <Badge type="info" text="Good to know" /> Q15 — What are mutual recursion and nested recursion, and where do they show up?
+- <Badge type="warning" text="Important" /> Q16 — What is the complexity of generating all subsets, permutations and combinations?
+- <Badge type="info" text="Good to know" /> Q17 — How do you reason about or prove the correctness of a recursive function?
 
 ### Divide and Conquer
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 12 questions
+Self-study · 12 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What is divide and conquer, and what are its three steps? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — How does D&C differ from dynamic programming? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — Why is merge sort O(n log n)? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — When does quicksort hit its worst case, and how do you prevent it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — How do you find the k-th smallest element (the median, say) without sorting the whole array? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — Using the Master theorem, give the complexity of these three: `2T(n/2) + n`, `T(n/2) + 1`, `4T(n/2) + n`. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — How do you sort a 100 GB file with 4 GB of RAM? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — How do you solve maximum subarray with D&C, and why is Kadane better? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — What is "binary search on the answer", and when can it be used? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q10 — Why don't we start a goroutine for every subproblem in parallel D&C? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q11 — What lesson about D&C do Karatsuba and Strassen teach? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q12 — When is divide and conquer not a good choice? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What is divide and conquer, and what are its three steps?
+- <Badge type="danger" text="Must-know" /> Q2 — How does D&C differ from dynamic programming?
+- <Badge type="danger" text="Must-know" /> Q3 — Why is merge sort O(n log n)?
+- <Badge type="danger" text="Must-know" /> Q4 — When does quicksort hit its worst case, and how do you prevent it?
+- <Badge type="warning" text="Important" /> Q5 — How do you find the k-th smallest element (the median, say) without sorting the whole array?
+- <Badge type="warning" text="Important" /> Q6 — Using the Master theorem, give the complexity of these three: `2T(n/2) + n`, `T(n/2) + 1`, `4T(n/2) + n`.
+- <Badge type="warning" text="Important" /> Q7 — How do you sort a 100 GB file with 4 GB of RAM?
+- <Badge type="warning" text="Important" /> Q8 — How do you solve maximum subarray with D&C, and why is Kadane better?
+- <Badge type="warning" text="Important" /> Q9 — What is "binary search on the answer", and when can it be used?
+- <Badge type="info" text="Good to know" /> Q10 — Why don't we start a goroutine for every subproblem in parallel D&C?
+- <Badge type="info" text="Good to know" /> Q11 — What lesson about D&C do Karatsuba and Strassen teach?
+- <Badge type="info" text="Good to know" /> Q12 — When is divide and conquer not a good choice?
 
 ### Greedy Algorithms
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 12 questions
+Self-study · 12 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What is a greedy algorithm and when does it give the optimal answer? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Why is greedy wrong for coins `{1, 3, 4}` and amount 6, and which coin systems are safe? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — In interval scheduling, why sort by end time rather than start or duration? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — How do you decide between greedy and DP in an interview? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — What is an exchange argument? Show it on an example. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — What is the difference between fractional and 0/1 knapsack, and why is one greedy and the other not? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — How do you find the minimum number of meeting rooms? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — Why is Dijkstra greedy and why does it fail with negative edges? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — How do you solve Jump Game greedily, and why is DP unnecessary? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q10 — How does Huffman coding work and why is it optimal? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q11 — When the exact answer is NP-hard, what guarantee can greedy give? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q12 — What is the power of two choices and why does it beat "the least loaded server"? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What is a greedy algorithm and when does it give the optimal answer?
+- <Badge type="danger" text="Must-know" /> Q2 — Why is greedy wrong for coins `{1, 3, 4}` and amount 6, and which coin systems are safe?
+- <Badge type="danger" text="Must-know" /> Q3 — In interval scheduling, why sort by end time rather than start or duration?
+- <Badge type="danger" text="Must-know" /> Q4 — How do you decide between greedy and DP in an interview?
+- <Badge type="warning" text="Important" /> Q5 — What is an exchange argument? Show it on an example.
+- <Badge type="warning" text="Important" /> Q6 — What is the difference between fractional and 0/1 knapsack, and why is one greedy and the other not?
+- <Badge type="warning" text="Important" /> Q7 — How do you find the minimum number of meeting rooms?
+- <Badge type="warning" text="Important" /> Q8 — Why is Dijkstra greedy and why does it fail with negative edges?
+- <Badge type="warning" text="Important" /> Q9 — How do you solve Jump Game greedily, and why is DP unnecessary?
+- <Badge type="info" text="Good to know" /> Q10 — How does Huffman coding work and why is it optimal?
+- <Badge type="info" text="Good to know" /> Q11 — When the exact answer is NP-hard, what guarantee can greedy give?
+- <Badge type="info" text="Good to know" /> Q12 — What is the power of two choices and why does it beat "the least loaded server"?
 
 ### Dynamic Programming
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 14 questions
+Self-study · 14 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What is dynamic programming and when does it apply? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — What is the difference between memoization (top-down) and tabulation (bottom-up), and which do you pick? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — How do you find the state of a DP problem? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — Solve coin change: fewest coins and number of ways. Why does the loop order matter? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — How do DP, greedy and divide & conquer differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — In 0/1 knapsack with a 1D array, why iterate the capacity downward? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — How do LCS and edit distance differ, and where are they used? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — How do you solve LIS in `O(n log n)`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — How do you reconstruct the solution itself, not only its value? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q10 — When can you drop a dimension from a DP table? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q11 — What are the risks of top-down DP in production? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q12 — Why is knapsack still called NP-hard when it runs in `O(n·W)`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q13 — What is bitmask DP and how does it take TSP from `O(n!)` to `O(n²·2ⁿ)`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q14 — Why are Bellman-Ford, Floyd-Warshall and join ordering in a query optimizer considered DP? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What is dynamic programming and when does it apply?
+- <Badge type="danger" text="Must-know" /> Q2 — What is the difference between memoization (top-down) and tabulation (bottom-up), and which do you pick?
+- <Badge type="danger" text="Must-know" /> Q3 — How do you find the state of a DP problem?
+- <Badge type="danger" text="Must-know" /> Q4 — Solve coin change: fewest coins and number of ways. Why does the loop order matter?
+- <Badge type="danger" text="Must-know" /> Q5 — How do DP, greedy and divide & conquer differ?
+- <Badge type="warning" text="Important" /> Q6 — In 0/1 knapsack with a 1D array, why iterate the capacity downward?
+- <Badge type="warning" text="Important" /> Q7 — How do LCS and edit distance differ, and where are they used?
+- <Badge type="warning" text="Important" /> Q8 — How do you solve LIS in `O(n log n)`?
+- <Badge type="warning" text="Important" /> Q9 — How do you reconstruct the solution itself, not only its value?
+- <Badge type="warning" text="Important" /> Q10 — When can you drop a dimension from a DP table?
+- <Badge type="warning" text="Important" /> Q11 — What are the risks of top-down DP in production?
+- <Badge type="info" text="Good to know" /> Q12 — Why is knapsack still called NP-hard when it runs in `O(n·W)`?
+- <Badge type="info" text="Good to know" /> Q13 — What is bitmask DP and how does it take TSP from `O(n!)` to `O(n²·2ⁿ)`?
+- <Badge type="info" text="Good to know" /> Q14 — Why are Bellman-Ford, Floyd-Warshall and join ordering in a query optimizer considered DP?
 
 ### Arrays
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 17 questions
+Self-study · 17 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Why is index access `O(1)`, and what breaks that guarantee? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Why does a dynamic array grow by a factor instead of a constant? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — What does this Go code print, and why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — Array vs slice in Go, and nil slice vs empty slice? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — What is a PHP array really, and what does it cost? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q6 — Two Sum: unsorted array, sorted array, and when memory is tight? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q7 — When does a sliding window work, and when does it not? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — How many subarrays sum to exactly K? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — How does Kadane's algorithm work? What if all numbers are negative? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q10 — How do you delete every element matching a condition without `O(n²)`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q11 — Rotate an array by k positions with `O(1)` extra memory. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q12 — One number is missing from an array of 0 to n; find it with `O(1)` memory. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — What is the minimum number of meeting rooms for a set of time intervals? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q14 — Why is column-wise traversal of a large matrix slower than row-wise? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q15 — How do you find the k-th largest element of an array? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q16 — Why does cutting the first 10 characters of Persian text with `substr` or `s&#91;:10&#93;` break? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q17 — Searching a rotated sorted array? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Why is index access `O(1)`, and what breaks that guarantee?
+- <Badge type="danger" text="Must-know" /> Q2 — Why does a dynamic array grow by a factor instead of a constant?
+- <Badge type="danger" text="Must-know" /> Q3 — What does this Go code print, and why?
+- <Badge type="warning" text="Important" /> Q4 — Array vs slice in Go, and nil slice vs empty slice?
+- <Badge type="warning" text="Important" /> Q5 — What is a PHP array really, and what does it cost?
+- <Badge type="danger" text="Must-know" /> Q6 — Two Sum: unsorted array, sorted array, and when memory is tight?
+- <Badge type="danger" text="Must-know" /> Q7 — When does a sliding window work, and when does it not?
+- <Badge type="warning" text="Important" /> Q8 — How many subarrays sum to exactly K?
+- <Badge type="warning" text="Important" /> Q9 — How does Kadane's algorithm work? What if all numbers are negative?
+- <Badge type="danger" text="Must-know" /> Q10 — How do you delete every element matching a condition without `O(n²)`?
+- <Badge type="info" text="Good to know" /> Q11 — Rotate an array by k positions with `O(1)` extra memory.
+- <Badge type="info" text="Good to know" /> Q12 — One number is missing from an array of 0 to n; find it with `O(1)` memory.
+- <Badge type="warning" text="Important" /> Q13 — What is the minimum number of meeting rooms for a set of time intervals?
+- <Badge type="warning" text="Important" /> Q14 — Why is column-wise traversal of a large matrix slower than row-wise?
+- <Badge type="info" text="Good to know" /> Q15 — How do you find the k-th largest element of an array?
+- <Badge type="warning" text="Important" /> Q16 — Why does cutting the first 10 characters of Persian text with `substr` or `s&#91;:10&#93;` break?
+- <Badge type="info" text="Good to know" /> Q17 — Searching a rotated sorted array?
 
 ### Linked list
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 13 questions
+Self-study · 13 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — People say insertion into a linked list is `O(1)`; what exactly does that mean? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Reverse a singly linked list, iteratively and recursively. Which one do you ship? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — How do you detect a cycle in a list, and why is Floyd's algorithm correct? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — What problem does a dummy (sentinel) node solve? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — You only have a pointer to one node of a singly linked list (not `head`); delete it. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — Find the middle of a list and the n-th node from the end in one pass. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — Merge k sorted lists into one sorted list. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — If both are `O(n)`, why is traversing a linked list slower than an array? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q9 — When do you need a doubly linked list rather than a singly linked one? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q10 — How do you sort a linked list, and why merge sort? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q11 — Why can a doubly linked list leak memory in PHP? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q12 — Why does binary search not work on a linked list, and what does a skip list fix? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — Why does an LRU need both a hash map and a doubly linked list? Why is one not enough? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — People say insertion into a linked list is `O(1)`; what exactly does that mean?
+- <Badge type="danger" text="Must-know" /> Q2 — Reverse a singly linked list, iteratively and recursively. Which one do you ship?
+- <Badge type="danger" text="Must-know" /> Q3 — How do you detect a cycle in a list, and why is Floyd's algorithm correct?
+- <Badge type="danger" text="Must-know" /> Q4 — What problem does a dummy (sentinel) node solve?
+- <Badge type="warning" text="Important" /> Q5 — You only have a pointer to one node of a singly linked list (not `head`); delete it.
+- <Badge type="warning" text="Important" /> Q6 — Find the middle of a list and the n-th node from the end in one pass.
+- <Badge type="warning" text="Important" /> Q7 — Merge k sorted lists into one sorted list.
+- <Badge type="warning" text="Important" /> Q8 — If both are `O(n)`, why is traversing a linked list slower than an array?
+- <Badge type="info" text="Good to know" /> Q9 — When do you need a doubly linked list rather than a singly linked one?
+- <Badge type="info" text="Good to know" /> Q10 — How do you sort a linked list, and why merge sort?
+- <Badge type="info" text="Good to know" /> Q11 — Why can a doubly linked list leak memory in PHP?
+- <Badge type="info" text="Good to know" /> Q12 — Why does binary search not work on a linked list, and what does a skip list fix?
+- <Badge type="warning" text="Important" /> Q13 — Why does an LRU need both a hash map and a doubly linked list? Why is one not enough?
 
 ### Stack
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 13 questions
+Self-study · 13 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What is a stack, what do its operations cost, and when do you pick it over a plain array? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q2 — Do you build a stack on a dynamic array or a linked list? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — What are the call stack and a stack frame, and why does a stack overflow happen? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — What is the difference between stack and heap memory, and what does Go's escape analysis do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — Can every recursive function be written without recursion? When should you do it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q6 — How do you validate balanced brackets? What if there is only one bracket type? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — Design a stack that returns `min` in `O(1)`. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — What is a monotonic stack and why is it `O(n)` despite the nested loop? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q9 — Why do calculators and interpreters convert expressions to postfix? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q10 — In what order does `defer` run in Go, and what are its traps? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q11 — Build a queue from two stacks. Why is it amortized `O(1)`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q12 — Design Undo/Redo for an editor. How do you keep memory under control? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q13 — How do you make a stack safe for several goroutines? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What is a stack, what do its operations cost, and when do you pick it over a plain array?
+- <Badge type="warning" text="Important" /> Q2 — Do you build a stack on a dynamic array or a linked list?
+- <Badge type="danger" text="Must-know" /> Q3 — What are the call stack and a stack frame, and why does a stack overflow happen?
+- <Badge type="warning" text="Important" /> Q4 — What is the difference between stack and heap memory, and what does Go's escape analysis do?
+- <Badge type="warning" text="Important" /> Q5 — Can every recursive function be written without recursion? When should you do it?
+- <Badge type="danger" text="Must-know" /> Q6 — How do you validate balanced brackets? What if there is only one bracket type?
+- <Badge type="warning" text="Important" /> Q7 — Design a stack that returns `min` in `O(1)`.
+- <Badge type="warning" text="Important" /> Q8 — What is a monotonic stack and why is it `O(n)` despite the nested loop?
+- <Badge type="info" text="Good to know" /> Q9 — Why do calculators and interpreters convert expressions to postfix?
+- <Badge type="danger" text="Must-know" /> Q10 — In what order does `defer` run in Go, and what are its traps?
+- <Badge type="warning" text="Important" /> Q11 — Build a queue from two stacks. Why is it amortized `O(1)`?
+- <Badge type="info" text="Good to know" /> Q12 — Design Undo/Redo for an editor. How do you keep memory under control?
+- <Badge type="info" text="Good to know" /> Q13 — How do you make a stack safe for several goroutines?
 
 ### Queue
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 13 questions
+Self-study · 13 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What is a queue, and in which problems is FIFO essential? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q2 — Why are PHP's `array_shift` and Go's `q = q&#91;1:&#93;` problematic for queues? What replaces them? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q3 — In a ring buffer, how do you tell "full" from "empty"? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — What is a deque and where do you need it instead of a queue or a stack? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — How do you implement a priority queue, and why a heap rather than a sorted array? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q6 — Bounded or unbounded queue? What does backpressure mean? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q7 — Why does BFS with a queue give the shortest path, and a stack does not? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — Solve sliding window maximum in `O(n)`. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — How do buffered and unbuffered channels differ in Go, and how do you choose the buffer size? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q10 — What is starvation in a priority queue and how do you prevent it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q11 — How do you design a delay queue (run at a future time)? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q12 — Build a stack using only queues. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — Is FIFO order preserved with multiple consumers? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What is a queue, and in which problems is FIFO essential?
+- <Badge type="warning" text="Important" /> Q2 — Why are PHP's `array_shift` and Go's `q = q&#91;1:&#93;` problematic for queues? What replaces them?
+- <Badge type="info" text="Good to know" /> Q3 — In a ring buffer, how do you tell "full" from "empty"?
+- <Badge type="warning" text="Important" /> Q4 — What is a deque and where do you need it instead of a queue or a stack?
+- <Badge type="danger" text="Must-know" /> Q5 — How do you implement a priority queue, and why a heap rather than a sorted array?
+- <Badge type="danger" text="Must-know" /> Q6 — Bounded or unbounded queue? What does backpressure mean?
+- <Badge type="danger" text="Must-know" /> Q7 — Why does BFS with a queue give the shortest path, and a stack does not?
+- <Badge type="warning" text="Important" /> Q8 — Solve sliding window maximum in `O(n)`.
+- <Badge type="warning" text="Important" /> Q9 — How do buffered and unbuffered channels differ in Go, and how do you choose the buffer size?
+- <Badge type="warning" text="Important" /> Q10 — What is starvation in a priority queue and how do you prevent it?
+- <Badge type="info" text="Good to know" /> Q11 — How do you design a delay queue (run at a future time)?
+- <Badge type="info" text="Good to know" /> Q12 — Build a stack using only queues.
+- <Badge type="warning" text="Important" /> Q13 — Is FIFO order preserved with multiple consumers?
 
 ### Hash Table
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 16 questions
+Self-study · 16 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Under exactly which assumptions is a hash table lookup `O(1)`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Separate chaining or open addressing? When each? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q3 — What is a tombstone and why can you not simply empty a slot in open addressing? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — Why is the load factor around 0.75, and what do you do if you know the final size? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q5 — Why are table sizes powers of two, and what is the risk? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q6 — Why not SHA-256 for a map, and why not Murmur for passwords? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — What is the difference between hashing, encryption and encoding? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q8 — Why is map iteration order random in Go, and how do you produce deterministic output? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q9 — A map shared between goroutines: `RWMutex`, `sync.Map` or sharding? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q10 — A Go map does not give memory back after deleting millions of keys. Why, and what do you do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q11 — What surprising behaviour do PHP array keys have? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q12 — What problem does consistent hashing solve, and why are virtual nodes needed? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — What is a Bloom filter and where does it replace a real set? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q14 — In PostgreSQL, when do you create a hash index instead of a B-tree? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q15 — Solve two-sum and name the general pattern. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q16 — What makes a bad map key? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Under exactly which assumptions is a hash table lookup `O(1)`?
+- <Badge type="danger" text="Must-know" /> Q2 — Separate chaining or open addressing? When each?
+- <Badge type="warning" text="Important" /> Q3 — What is a tombstone and why can you not simply empty a slot in open addressing?
+- <Badge type="warning" text="Important" /> Q4 — Why is the load factor around 0.75, and what do you do if you know the final size?
+- <Badge type="info" text="Good to know" /> Q5 — Why are table sizes powers of two, and what is the risk?
+- <Badge type="danger" text="Must-know" /> Q6 — Why not SHA-256 for a map, and why not Murmur for passwords?
+- <Badge type="warning" text="Important" /> Q7 — What is the difference between hashing, encryption and encoding?
+- <Badge type="danger" text="Must-know" /> Q8 — Why is map iteration order random in Go, and how do you produce deterministic output?
+- <Badge type="danger" text="Must-know" /> Q9 — A map shared between goroutines: `RWMutex`, `sync.Map` or sharding?
+- <Badge type="warning" text="Important" /> Q10 — A Go map does not give memory back after deleting millions of keys. Why, and what do you do?
+- <Badge type="warning" text="Important" /> Q11 — What surprising behaviour do PHP array keys have?
+- <Badge type="danger" text="Must-know" /> Q12 — What problem does consistent hashing solve, and why are virtual nodes needed?
+- <Badge type="warning" text="Important" /> Q13 — What is a Bloom filter and where does it replace a real set?
+- <Badge type="info" text="Good to know" /> Q14 — In PostgreSQL, when do you create a hash index instead of a B-tree?
+- <Badge type="warning" text="Important" /> Q15 — Solve two-sum and name the general pattern.
+- <Badge type="info" text="Good to know" /> Q16 — What makes a bad map key?
 
 ### Tree
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 18 questions
+Self-study · 18 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What exactly is a tree and how does it differ from a graph? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — What do depth, height and "balanced" mean, and why does height matter so much? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — The four tree traversals and what each is for? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — Recursive or iterative traversal? When to use which? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — What is the BST invariant and how do you validate it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — How do you delete a node with two children from a BST? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — AVL or Red-Black? Why did the standard libraries pick Red-Black? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q8 — Go has no ordered map; what do you do when you need key order? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q9 — Heap or balanced BST? Where does each fit? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q10 — Why is building a heap from an array `O(n)` and not `O(n log n)`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q11 — Trie or hash map? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q12 — Why is a database index a B+tree and not a balanced binary tree? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — B-tree or LSM-tree? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q14 — How do you store a category tree in PostgreSQL? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q15 — How do you find the lowest common ancestor (LCA)? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q16 — What is a Merkle tree and where is it used? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q17 — Which traversals do you need to rebuild a binary tree uniquely? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q18 — How do you load nested comments without an N+1 problem? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What exactly is a tree and how does it differ from a graph?
+- <Badge type="danger" text="Must-know" /> Q2 — What do depth, height and "balanced" mean, and why does height matter so much?
+- <Badge type="danger" text="Must-know" /> Q3 — The four tree traversals and what each is for?
+- <Badge type="warning" text="Important" /> Q4 — Recursive or iterative traversal? When to use which?
+- <Badge type="danger" text="Must-know" /> Q5 — What is the BST invariant and how do you validate it?
+- <Badge type="warning" text="Important" /> Q6 — How do you delete a node with two children from a BST?
+- <Badge type="warning" text="Important" /> Q7 — AVL or Red-Black? Why did the standard libraries pick Red-Black?
+- <Badge type="info" text="Good to know" /> Q8 — Go has no ordered map; what do you do when you need key order?
+- <Badge type="danger" text="Must-know" /> Q9 — Heap or balanced BST? Where does each fit?
+- <Badge type="info" text="Good to know" /> Q10 — Why is building a heap from an array `O(n)` and not `O(n log n)`?
+- <Badge type="warning" text="Important" /> Q11 — Trie or hash map?
+- <Badge type="danger" text="Must-know" /> Q12 — Why is a database index a B+tree and not a balanced binary tree?
+- <Badge type="warning" text="Important" /> Q13 — B-tree or LSM-tree?
+- <Badge type="warning" text="Important" /> Q14 — How do you store a category tree in PostgreSQL?
+- <Badge type="warning" text="Important" /> Q15 — How do you find the lowest common ancestor (LCA)?
+- <Badge type="info" text="Good to know" /> Q16 — What is a Merkle tree and where is it used?
+- <Badge type="info" text="Good to know" /> Q17 — Which traversals do you need to rebuild a binary tree uniquely?
+- <Badge type="warning" text="Important" /> Q18 — How do you load nested comments without an N+1 problem?
 
 ### Graph
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 18 questions
+Self-study · 18 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — How do you represent a graph in code? Adjacency list or matrix? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — BFS or DFS? Where does each fit? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — Why does BFS give the shortest path in an unweighted graph and DFS does not? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — In BFS do you mark a vertex at enqueue or at dequeue? Why does it matter? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — How do you detect a cycle in an undirected and in a directed graph? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q6 — What is a topological sort and where is it used? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q7 — How does Dijkstra work, what is its complexity and why does it fail with negative edges? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — Which shortest-path algorithm do you pick when? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q9 — How does A* differ from Dijkstra? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q10 — What is Union-Find, what does it cost and where is it useful? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q11 — Kruskal or Prim? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q12 — How does a database detect a deadlock? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — How do you implement "friends of friends" at scale? SQL or a graph database? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q14 — How do you solve "number of islands"? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q15 — What is the problem with recursive DFS on a very large graph and what do you do about it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q16 — What is a strongly connected component (SCC) and what is it good for? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q17 — How do you compute the blast radius of a failing service? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q18 — How does a garbage collector know an object is garbage? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — How do you represent a graph in code? Adjacency list or matrix?
+- <Badge type="danger" text="Must-know" /> Q2 — BFS or DFS? Where does each fit?
+- <Badge type="danger" text="Must-know" /> Q3 — Why does BFS give the shortest path in an unweighted graph and DFS does not?
+- <Badge type="warning" text="Important" /> Q4 — In BFS do you mark a vertex at enqueue or at dequeue? Why does it matter?
+- <Badge type="danger" text="Must-know" /> Q5 — How do you detect a cycle in an undirected and in a directed graph?
+- <Badge type="danger" text="Must-know" /> Q6 — What is a topological sort and where is it used?
+- <Badge type="danger" text="Must-know" /> Q7 — How does Dijkstra work, what is its complexity and why does it fail with negative edges?
+- <Badge type="warning" text="Important" /> Q8 — Which shortest-path algorithm do you pick when?
+- <Badge type="info" text="Good to know" /> Q9 — How does A* differ from Dijkstra?
+- <Badge type="warning" text="Important" /> Q10 — What is Union-Find, what does it cost and where is it useful?
+- <Badge type="info" text="Good to know" /> Q11 — Kruskal or Prim?
+- <Badge type="warning" text="Important" /> Q12 — How does a database detect a deadlock?
+- <Badge type="warning" text="Important" /> Q13 — How do you implement "friends of friends" at scale? SQL or a graph database?
+- <Badge type="warning" text="Important" /> Q14 — How do you solve "number of islands"?
+- <Badge type="warning" text="Important" /> Q15 — What is the problem with recursive DFS on a very large graph and what do you do about it?
+- <Badge type="info" text="Good to know" /> Q16 — What is a strongly connected component (SCC) and what is it good for?
+- <Badge type="info" text="Good to know" /> Q17 — How do you compute the blast radius of a failing service?
+- <Badge type="info" text="Good to know" /> Q18 — How does a garbage collector know an object is garbage?
 
 ### Quick Sort, Merge Sort & Binary Search
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 11 questions
+Self-study · 11 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Compare Quick Sort and Merge Sort; when do you use which? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — What are the common bugs in a binary search implementation? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — What does a stable sort mean and where does it really matter? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — `ORDER BY created_at DESC LIMIT 20` is slow in PostgreSQL; what do you check? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — Why can a comparison sort not beat `O(n log n)`, and how does counting sort manage it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — Which algorithm is `sort` in your language, and is it stable? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — How do you sort a 100 GB file with 4 GB of RAM? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — What is "binary search on the answer" and how do you spot it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — To find the K largest elements: sort, heap or quickselect? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q10 — Why do hybrid sorts switch to insertion sort for small pieces? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q11 — How do you search a rotated sorted array in `O(log n)`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Compare Quick Sort and Merge Sort; when do you use which?
+- <Badge type="danger" text="Must-know" /> Q2 — What are the common bugs in a binary search implementation?
+- <Badge type="danger" text="Must-know" /> Q3 — What does a stable sort mean and where does it really matter?
+- <Badge type="danger" text="Must-know" /> Q4 — `ORDER BY created_at DESC LIMIT 20` is slow in PostgreSQL; what do you check?
+- <Badge type="warning" text="Important" /> Q5 — Why can a comparison sort not beat `O(n log n)`, and how does counting sort manage it?
+- <Badge type="warning" text="Important" /> Q6 — Which algorithm is `sort` in your language, and is it stable?
+- <Badge type="warning" text="Important" /> Q7 — How do you sort a 100 GB file with 4 GB of RAM?
+- <Badge type="warning" text="Important" /> Q8 — What is "binary search on the answer" and how do you spot it?
+- <Badge type="warning" text="Important" /> Q9 — To find the K largest elements: sort, heap or quickselect?
+- <Badge type="info" text="Good to know" /> Q10 — Why do hybrid sorts switch to insertion sort for small pieces?
+- <Badge type="info" text="Good to know" /> Q11 — How do you search a rotated sorted array in `O(log n)`?
 
 ### More Common Algorithms
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 8 questions
+Self-study · 8 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — To find a duplicate in an array, is a hash or a sort better? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — How do fixed-size and variable-size sliding windows differ, and what is the general template? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — Compare BFS and DFS; which one for shortest paths and why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — When does two pointers work, and why does it usually need sorted data? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — How do you keep the K largest elements of a stream? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — When is a hash map not `O(1)`, and what is the risk in production? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — What goes wrong with recursive DFS on a large graph and how do you fix it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q8 — What is wrong with a fixed-window rate limiter and how does a sliding window fix it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — To find a duplicate in an array, is a hash or a sort better?
+- <Badge type="danger" text="Must-know" /> Q2 — How do fixed-size and variable-size sliding windows differ, and what is the general template?
+- <Badge type="danger" text="Must-know" /> Q3 — Compare BFS and DFS; which one for shortest paths and why?
+- <Badge type="warning" text="Important" /> Q4 — When does two pointers work, and why does it usually need sorted data?
+- <Badge type="warning" text="Important" /> Q5 — How do you keep the K largest elements of a stream?
+- <Badge type="warning" text="Important" /> Q6 — When is a hash map not `O(1)`, and what is the risk in production?
+- <Badge type="info" text="Good to know" /> Q7 — What goes wrong with recursive DFS on a large graph and how do you fix it?
+- <Badge type="info" text="Good to know" /> Q8 — What is wrong with a fixed-window rate limiter and how does a sliding window fix it?
 
 ### Data Structures & Algorithms
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 25 questions
+Self-study · 25 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">1.1 — What is Big-O and what does amortized mean? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">1.2 — Array or linked list? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">1.3 — How does a hash table work? Collision, load factor and resize? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">1.4 — Why is the worst case of a hash table `O(n)`? What is HashDoS? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">1.5 — What are the characteristics of the map type in Go and array in PHP? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">1.6 — Hash table or balanced tree? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">1.7 — Why did databases choose the B+tree rather than a BST or a hash? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">1.8 — What is the height of a B-tree for one billion rows? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">1.9 — What is a heap and how do you solve top-K? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">1.10 — Where are Trie and Radix tree useful? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">1.11 — What is a skip list and why does Redis use it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">1.12 — Design an LRU cache with `O(1)` operations. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">1.13 — Stack and Queue; build a queue from two stacks. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">1.14 — Quick sort or Merge sort? How do you sort a 10 GB file? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">1.15 — Binary search and its traps? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">1.16 — Problem-solving patterns: which one when? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">1.17 — BFS or DFS? Shortest path in a weighted graph? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">1.18 — Finding a duplicate element: hash or sort? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">1.19 — Bloom filter or Set? How do you dedup one billion keys? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">1.20 — What is Union-Find and where does it beat BFS/DFS? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">1.21 — What is a monotonic stack? Solve "next greater element" in `O(n)`. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">1.22 — Interval problems: merging intervals and the minimum number of meeting rooms? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">1.23 — How do you take k uniform random samples from a stream of unknown length? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">1.24 — Design a structure where insert, delete and "random element" are all `O(1)`. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">1.25 — How do you count daily unique users and the most frequent keys with little memory? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> 1.1 — What is Big-O and what does amortized mean?
+- <Badge type="danger" text="Must-know" /> 1.2 — Array or linked list?
+- <Badge type="danger" text="Must-know" /> 1.3 — How does a hash table work? Collision, load factor and resize?
+- <Badge type="warning" text="Important" /> 1.4 — Why is the worst case of a hash table `O(n)`? What is HashDoS?
+- <Badge type="warning" text="Important" /> 1.5 — What are the characteristics of the map type in Go and array in PHP?
+- <Badge type="danger" text="Must-know" /> 1.6 — Hash table or balanced tree?
+- <Badge type="danger" text="Must-know" /> 1.7 — Why did databases choose the B+tree rather than a BST or a hash?
+- <Badge type="info" text="Good to know" /> 1.8 — What is the height of a B-tree for one billion rows?
+- <Badge type="danger" text="Must-know" /> 1.9 — What is a heap and how do you solve top-K?
+- <Badge type="warning" text="Important" /> 1.10 — Where are Trie and Radix tree useful?
+- <Badge type="warning" text="Important" /> 1.11 — What is a skip list and why does Redis use it?
+- <Badge type="danger" text="Must-know" /> 1.12 — Design an LRU cache with `O(1)` operations.
+- <Badge type="warning" text="Important" /> 1.13 — Stack and Queue; build a queue from two stacks.
+- <Badge type="warning" text="Important" /> 1.14 — Quick sort or Merge sort? How do you sort a 10 GB file?
+- <Badge type="danger" text="Must-know" /> 1.15 — Binary search and its traps?
+- <Badge type="warning" text="Important" /> 1.16 — Problem-solving patterns: which one when?
+- <Badge type="danger" text="Must-know" /> 1.17 — BFS or DFS? Shortest path in a weighted graph?
+- <Badge type="info" text="Good to know" /> 1.18 — Finding a duplicate element: hash or sort?
+- <Badge type="warning" text="Important" /> 1.19 — Bloom filter or Set? How do you dedup one billion keys?
+- <Badge type="info" text="Good to know" /> 1.20 — What is Union-Find and where does it beat BFS/DFS?
+- <Badge type="info" text="Good to know" /> 1.21 — What is a monotonic stack? Solve "next greater element" in `O(n)`.
+- <Badge type="warning" text="Important" /> 1.22 — Interval problems: merging intervals and the minimum number of meeting rooms?
+- <Badge type="info" text="Good to know" /> 1.23 — How do you take k uniform random samples from a stream of unknown length?
+- <Badge type="warning" text="Important" /> 1.24 — Design a structure where insert, delete and "random element" are all `O(1)`.
+- <Badge type="warning" text="Important" /> 1.25 — How do you count daily unique users and the most frequent keys with little memory?
 
 ## Database
 
@@ -395,461 +386,461 @@ The index below includes the full curriculum. Linked questions open free lessons
 
 ### Isolation Levels: Definitions, Anomalies and Real-World Use Cases
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 26 questions
+Self-study · 26 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What is an isolation level, and why is Serializable not the default? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Name the four SQL-standard levels and the three classic anomalies. What does that table not tell you? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q3 — Where does a dirty read really hurt, and is it ever acceptable? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — What is the difference between a non-repeatable read and a phantom read? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — What is a lost update and which level prevents it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q6 — Explain write skew with an example. Why does Snapshot Isolation not prevent it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — What is read skew, and why does a financial report on Read Committed sometimes not balance? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q8 — In PostgreSQL, what exactly is the difference between Read Committed and Repeatable Read? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q9 — How does Repeatable Read differ between PostgreSQL and MySQL InnoDB? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q10 — What is Snapshot Isolation and why is it not the same as Serializable? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q11 — How is Serializable implemented? Compare the three approaches. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q12 — How does SSI work in PostgreSQL, and what raises the abort rate? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q13 — Scenario: two requests withdraw from the same wallet at the same time. Which isolation level, and why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q14 — Scenario: a single-use coupon was redeemed twice. What happened and how do you prevent it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q15 — Scenario: in a flash sale the last item is sold to two people. What are the options and their trade-offs? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q16 — Scenario: sign-up with a unique username. The code runs `SELECT` first and `INSERT`s if absent. What is wrong? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q17 — In PostgreSQL Read Committed, what does an `UPDATE … WHERE` that waited on a lock do once it is released? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q18 — Why does Repeatable Read in InnoDB block inserts into a range? What changes when you move to Read Committed? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q19 — Your application gets error `40001` (or deadlock 1213). What do you do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q20 — What does a long transaction at Repeatable Read cost? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q21 — The monthly report must run while entries are being posted and its numbers must agree with each other. How? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q22 — How does isolation (say Serializable) differ from linearizability? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q23 — What do read replicas and caches do to isolation guarantees? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q24 — Sagas have no isolation. Which anomalies do you see in practice and what do you do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q25 — Where do MongoDB and Redis stand in the isolation discussion? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q26 — A teammate proposes "let's make every transaction Serializable to be safe". Your view? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What is an isolation level, and why is Serializable not the default?
+- <Badge type="danger" text="Must-know" /> Q2 — Name the four SQL-standard levels and the three classic anomalies. What does that table not tell you?
+- <Badge type="warning" text="Important" /> Q3 — Where does a dirty read really hurt, and is it ever acceptable?
+- <Badge type="danger" text="Must-know" /> Q4 — What is the difference between a non-repeatable read and a phantom read?
+- <Badge type="danger" text="Must-know" /> Q5 — What is a lost update and which level prevents it?
+- <Badge type="danger" text="Must-know" /> Q6 — Explain write skew with an example. Why does Snapshot Isolation not prevent it?
+- <Badge type="warning" text="Important" /> Q7 — What is read skew, and why does a financial report on Read Committed sometimes not balance?
+- <Badge type="danger" text="Must-know" /> Q8 — In PostgreSQL, what exactly is the difference between Read Committed and Repeatable Read?
+- <Badge type="danger" text="Must-know" /> Q9 — How does Repeatable Read differ between PostgreSQL and MySQL InnoDB?
+- <Badge type="warning" text="Important" /> Q10 — What is Snapshot Isolation and why is it not the same as Serializable?
+- <Badge type="warning" text="Important" /> Q11 — How is Serializable implemented? Compare the three approaches.
+- <Badge type="info" text="Good to know" /> Q12 — How does SSI work in PostgreSQL, and what raises the abort rate?
+- <Badge type="danger" text="Must-know" /> Q13 — Scenario: two requests withdraw from the same wallet at the same time. Which isolation level, and why?
+- <Badge type="warning" text="Important" /> Q14 — Scenario: a single-use coupon was redeemed twice. What happened and how do you prevent it?
+- <Badge type="warning" text="Important" /> Q15 — Scenario: in a flash sale the last item is sold to two people. What are the options and their trade-offs?
+- <Badge type="warning" text="Important" /> Q16 — Scenario: sign-up with a unique username. The code runs `SELECT` first and `INSERT`s if absent. What is wrong?
+- <Badge type="info" text="Good to know" /> Q17 — In PostgreSQL Read Committed, what does an `UPDATE … WHERE` that waited on a lock do once it is released?
+- <Badge type="warning" text="Important" /> Q18 — Why does Repeatable Read in InnoDB block inserts into a range? What changes when you move to Read Committed?
+- <Badge type="danger" text="Must-know" /> Q19 — Your application gets error `40001` (or deadlock 1213). What do you do?
+- <Badge type="warning" text="Important" /> Q20 — What does a long transaction at Repeatable Read cost?
+- <Badge type="warning" text="Important" /> Q21 — The monthly report must run while entries are being posted and its numbers must agree with each other. How?
+- <Badge type="info" text="Good to know" /> Q22 — How does isolation (say Serializable) differ from linearizability?
+- <Badge type="warning" text="Important" /> Q23 — What do read replicas and caches do to isolation guarantees?
+- <Badge type="info" text="Good to know" /> Q24 — Sagas have no isolation. Which anomalies do you see in practice and what do you do?
+- <Badge type="info" text="Good to know" /> Q25 — Where do MongoDB and Redis stand in the isolation discussion?
+- <Badge type="warning" text="Important" /> Q26 — A teammate proposes "let's make every transaction Serializable to be safe". Your view?
 
 ### Locks & Concurrency
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 22 questions
+Self-study · 22 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">3.1 — Shared vs Exclusive locks and their compatibility? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">3.2 — How does a lock differ from a latch? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">3.3 — Why can a simple ALTER TABLE take the whole site down? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">3.4 — What are the four row-lock modes in Postgres for? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">3.5 — Gap locks and next-key locks in InnoDB? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">3.6 — Intention locks and lock escalation? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">3.7 — What is a deadlock and how is it detected and prevented? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">3.8 — Livelock, starvation and priority inversion? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">3.9 — Optimistic or pessimistic locking? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">3.10 — SKIP LOCKED, NOWAIT and advisory locks? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">3.11 — Mutex, RWMutex, semaphore, spinlock and condition variable? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">3.12 — Atomics and CAS; lock-free and wait-free; the ABA problem? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">3.13 — How does locking work in PHP when every request is a separate process? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">3.14 — Distributed locks, leases and fencing tokens? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">3.15 — How do you find and reduce lock contention? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">3.16 — Scenario: two users book the last seat at the same time. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">3.17 — How do `lock_timeout`, `statement_timeout` and `idle_in_transaction_session_timeout` differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">3.18 — What goes wrong with a session-level advisory lock behind PgBouncer or a pool? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">3.19 — What is a data race in Go and how do you find it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">3.20 — Where do `sync.Once` and `singleflight` fit, and what are their traps? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">3.21 — Two batch jobs that update the same rows keep deadlocking; why, and what do you do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">3.22 — How do you prevent overlapping bookings (two bookings of one room in intersecting ranges)? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> 3.1 — Shared vs Exclusive locks and their compatibility?
+- <Badge type="info" text="Good to know" /> 3.2 — How does a lock differ from a latch?
+- <Badge type="danger" text="Must-know" /> 3.3 — Why can a simple ALTER TABLE take the whole site down?
+- <Badge type="warning" text="Important" /> 3.4 — What are the four row-lock modes in Postgres for?
+- <Badge type="warning" text="Important" /> 3.5 — Gap locks and next-key locks in InnoDB?
+- <Badge type="info" text="Good to know" /> 3.6 — Intention locks and lock escalation?
+- <Badge type="danger" text="Must-know" /> 3.7 — What is a deadlock and how is it detected and prevented?
+- <Badge type="info" text="Good to know" /> 3.8 — Livelock, starvation and priority inversion?
+- <Badge type="danger" text="Must-know" /> 3.9 — Optimistic or pessimistic locking?
+- <Badge type="danger" text="Must-know" /> 3.10 — SKIP LOCKED, NOWAIT and advisory locks?
+- <Badge type="warning" text="Important" /> 3.11 — Mutex, RWMutex, semaphore, spinlock and condition variable?
+- <Badge type="warning" text="Important" /> 3.12 — Atomics and CAS; lock-free and wait-free; the ABA problem?
+- <Badge type="warning" text="Important" /> 3.13 — How does locking work in PHP when every request is a separate process?
+- <Badge type="danger" text="Must-know" /> 3.14 — Distributed locks, leases and fencing tokens?
+- <Badge type="warning" text="Important" /> 3.15 — How do you find and reduce lock contention?
+- <Badge type="danger" text="Must-know" /> 3.16 — Scenario: two users book the last seat at the same time.
+- <Badge type="warning" text="Important" /> 3.17 — How do `lock_timeout`, `statement_timeout` and `idle_in_transaction_session_timeout` differ?
+- <Badge type="warning" text="Important" /> 3.18 — What goes wrong with a session-level advisory lock behind PgBouncer or a pool?
+- <Badge type="danger" text="Must-know" /> 3.19 — What is a data race in Go and how do you find it?
+- <Badge type="warning" text="Important" /> 3.20 — Where do `sync.Once` and `singleflight` fit, and what are their traps?
+- <Badge type="warning" text="Important" /> 3.21 — Two batch jobs that update the same rows keep deadlocking; why, and what do you do?
+- <Badge type="info" text="Good to know" /> 3.22 — How do you prevent overlapping bookings (two bookings of one room in intersecting ranges)?
 
 ### Optimistic vs Pessimistic Locking
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Show how a lost update happens in ordinary Laravel code, and the ways to fix it. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Why does `lockForUpdate()` do nothing outside a transaction? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — Money transfer between two wallets: how do you avoid deadlocks, and what does the code do when one still occurs? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — A user keeps an edit form open for five minutes. How do you apply optimistic locking across HTTP requests? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — Does a stricter isolation level prevent lost updates, so that you can skip explicit locking? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — Two requests each check "no booking exists for this room and day" and then insert. `lockForUpdate()` is in place and you still get two bookings. Why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — What goes wrong when two transactions take `sharedLock()` on a row and then both update it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q8 — `lockForUpdate()` on a query that filters on an unindexed column, or joins two tables: which rows end up locked? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — Scenario: a wallet balance is negative in production, although the code checks `balance >= amount` before withdrawing. Walk me through it. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Show how a lost update happens in ordinary Laravel code, and the ways to fix it.
+- <Badge type="danger" text="Must-know" /> Q2 — Why does `lockForUpdate()` do nothing outside a transaction?
+- <Badge type="danger" text="Must-know" /> Q3 — Money transfer between two wallets: how do you avoid deadlocks, and what does the code do when one still occurs?
+- <Badge type="warning" text="Important" /> Q4 — A user keeps an edit form open for five minutes. How do you apply optimistic locking across HTTP requests?
+- <Badge type="warning" text="Important" /> Q5 — Does a stricter isolation level prevent lost updates, so that you can skip explicit locking?
+- <Badge type="warning" text="Important" /> Q6 — Two requests each check "no booking exists for this room and day" and then insert. `lockForUpdate()` is in place and you still get two bookings. Why?
+- <Badge type="info" text="Good to know" /> Q7 — What goes wrong when two transactions take `sharedLock()` on a row and then both update it?
+- <Badge type="info" text="Good to know" /> Q8 — `lockForUpdate()` on a query that filters on an unindexed column, or joins two tables: which rows end up locked?
+- <Badge type="warning" text="Important" /> Q9 — Scenario: a wallet balance is negative in production, although the code checks `balance >= amount` before withdrawing. Walk me through it.
 
 ### PostgreSQL & Database Fundamentals
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 19 questions
+Self-study · 19 questions
 
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">4.1 — The role of WAL in crash recovery and replication? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">4.2 — What is MVCC and how does it manage concurrency? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">4.3 — Why are VACUUM and autovacuum needed? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">4.4 — Index types and their uses? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">4.5 — Composite and covering indexes? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">4.6 — How do you find a slow query and debug it with EXPLAIN ANALYZE? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">4.7 — Normalization or denormalization? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">4.8 — The N+1 query problem? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">4.9 — Changing the schema without downtime? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">4.10 — Primary key: bigint, UUIDv4 or UUIDv7? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">4.11 — How does PostgreSQL differ from MySQL/InnoDB? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">4.12 — Choosing a column data type: common traps? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">4.13 — We have an index but Postgres still does a Seq Scan; why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">4.14 — What is an index-only scan and what role does the visibility map play? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">4.15 — Why is `OFFSET` slow on deep pages and what is the alternative? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">4.16 — What is `work_mem` and how do you detect a sort on disk? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">4.17 — What is transaction ID wraparound and why can it stop the database? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">4.18 — How does upsert with `ON CONFLICT` work and what are its traps? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">4.19 — JSONB and GIN indexes: when is it good and what does it cost? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="warning" text="Important" /> 4.1 — The role of WAL in crash recovery and replication?
+- <Badge type="danger" text="Must-know" /> 4.2 — What is MVCC and how does it manage concurrency?
+- <Badge type="danger" text="Must-know" /> 4.3 — Why are VACUUM and autovacuum needed?
+- <Badge type="warning" text="Important" /> 4.4 — Index types and their uses?
+- <Badge type="danger" text="Must-know" /> 4.5 — Composite and covering indexes?
+- <Badge type="danger" text="Must-know" /> 4.6 — How do you find a slow query and debug it with EXPLAIN ANALYZE?
+- <Badge type="warning" text="Important" /> 4.7 — Normalization or denormalization?
+- <Badge type="danger" text="Must-know" /> 4.8 — The N+1 query problem?
+- <Badge type="danger" text="Must-know" /> 4.9 — Changing the schema without downtime?
+- <Badge type="warning" text="Important" /> 4.10 — Primary key: bigint, UUIDv4 or UUIDv7?
+- <Badge type="warning" text="Important" /> 4.11 — How does PostgreSQL differ from MySQL/InnoDB?
+- <Badge type="info" text="Good to know" /> 4.12 — Choosing a column data type: common traps?
+- <Badge type="danger" text="Must-know" /> 4.13 — We have an index but Postgres still does a Seq Scan; why?
+- <Badge type="warning" text="Important" /> 4.14 — What is an index-only scan and what role does the visibility map play?
+- <Badge type="warning" text="Important" /> 4.15 — Why is `OFFSET` slow on deep pages and what is the alternative?
+- <Badge type="warning" text="Important" /> 4.16 — What is `work_mem` and how do you detect a sort on disk?
+- <Badge type="info" text="Good to know" /> 4.17 — What is transaction ID wraparound and why can it stop the database?
+- <Badge type="warning" text="Important" /> 4.18 — How does upsert with `ON CONFLICT` work and what are its traps?
+- <Badge type="info" text="Good to know" /> 4.19 — JSONB and GIN indexes: when is it good and what does it cost?
 
 ### Partitioning and Sharding in PostgreSQL
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 28 questions
+Self-study · 28 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What is the difference between partitioning and sharding? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Does PostgreSQL support sharding natively? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — When do you partition a table? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — Why must the primary key include the partition key? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — What is partition pruning and how do you verify it works? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q6 — For retention: `DELETE` or `DROP PARTITION`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — What is wrong with too many partitions? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — How do you partition a live 500 GB table without downtime? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q9 — Read replicas or sharding? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q10 — How do you choose a shard key? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q11 — What is a hot shard and how do you find and fix it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q12 — `hash % N`, consistent hashing or logical shards? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — How do you do a cross-shard join? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q14 — Cross-shard transactions and the dangers of 2PC? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q15 — A unique email across a sharded system? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q16 — How do you generate IDs in a sharded system? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q17 — Walk through online resharding step by step. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q18 — In Citus, what is the difference between a distributed table and a reference table, and what is co-location? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q19 — Application-level sharding, Citus or distributed SQL? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q20 — Why is `postgres_fdw` + partitioning not enough for real sharding? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q21 — How do you run a schema migration on 64 shards? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q22 — Multi-tenant models in PostgreSQL, and which is closest to sharding? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q23 — Scenario: one tenant produces 40% of the load. What do you do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q24 — Pagination and `ORDER BY … LIMIT` across shards? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q25 — Backups and PITR in a sharded system? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q26 — Can PgBouncer do sharding? What can a proxy do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q27 — Scenario: the `orders` table is 2 TB and writes are saturating the primary. What is your plan? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q28 — What would make you **not** shard? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What is the difference between partitioning and sharding?
+- <Badge type="danger" text="Must-know" /> Q2 — Does PostgreSQL support sharding natively?
+- <Badge type="danger" text="Must-know" /> Q3 — When do you partition a table?
+- <Badge type="warning" text="Important" /> Q4 — Why must the primary key include the partition key?
+- <Badge type="danger" text="Must-know" /> Q5 — What is partition pruning and how do you verify it works?
+- <Badge type="danger" text="Must-know" /> Q6 — For retention: `DELETE` or `DROP PARTITION`?
+- <Badge type="info" text="Good to know" /> Q7 — What is wrong with too many partitions?
+- <Badge type="warning" text="Important" /> Q8 — How do you partition a live 500 GB table without downtime?
+- <Badge type="danger" text="Must-know" /> Q9 — Read replicas or sharding?
+- <Badge type="danger" text="Must-know" /> Q10 — How do you choose a shard key?
+- <Badge type="warning" text="Important" /> Q11 — What is a hot shard and how do you find and fix it?
+- <Badge type="warning" text="Important" /> Q12 — `hash % N`, consistent hashing or logical shards?
+- <Badge type="warning" text="Important" /> Q13 — How do you do a cross-shard join?
+- <Badge type="danger" text="Must-know" /> Q14 — Cross-shard transactions and the dangers of 2PC?
+- <Badge type="warning" text="Important" /> Q15 — A unique email across a sharded system?
+- <Badge type="warning" text="Important" /> Q16 — How do you generate IDs in a sharded system?
+- <Badge type="warning" text="Important" /> Q17 — Walk through online resharding step by step.
+- <Badge type="warning" text="Important" /> Q18 — In Citus, what is the difference between a distributed table and a reference table, and what is co-location?
+- <Badge type="warning" text="Important" /> Q19 — Application-level sharding, Citus or distributed SQL?
+- <Badge type="info" text="Good to know" /> Q20 — Why is `postgres_fdw` + partitioning not enough for real sharding?
+- <Badge type="warning" text="Important" /> Q21 — How do you run a schema migration on 64 shards?
+- <Badge type="warning" text="Important" /> Q22 — Multi-tenant models in PostgreSQL, and which is closest to sharding?
+- <Badge type="warning" text="Important" /> Q23 — Scenario: one tenant produces 40% of the load. What do you do?
+- <Badge type="info" text="Good to know" /> Q24 — Pagination and `ORDER BY … LIMIT` across shards?
+- <Badge type="info" text="Good to know" /> Q25 — Backups and PITR in a sharded system?
+- <Badge type="info" text="Good to know" /> Q26 — Can PgBouncer do sharding? What can a proxy do?
+- <Badge type="danger" text="Must-know" /> Q27 — Scenario: the `orders` table is 2 TB and writes are saturating the primary. What is your plan?
+- <Badge type="danger" text="Must-know" /> Q28 — What would make you **not** shard?
 
 ### MySQL Storage Engines: InnoDB vs MyISAM and the Rest
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 21 questions
+Self-study · 21 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What are the main differences between InnoDB and MyISAM, and which do you choose today? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Why is `SELECT COUNT(*)` instant on MyISAM and slow on InnoDB? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — What happens to a MyISAM table when the server crashes mid-write? And to InnoDB? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — Why does InnoDB need a primary key, and what happens if you do not define one? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — Table locks vs row locks under load: what difference do you see in practice? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q6 — What is a clustered index, and why is a random UUID a bad primary key in InnoDB? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — What roles do the redo log, the undo log and the doublewrite buffer each play? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — What values does `innodb_flush_log_at_trx_commit` take, and when do you reach for `2`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — How does InnoDB's buffer pool differ from MyISAM's key cache? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q10 — How do you move a 200 GB MyISAM table to InnoDB without downtime? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q11 — After migrating to InnoDB more disk is used and some queries are slower. Why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q12 — Is the MEMORY engine a good idea for sessions or a cache? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — Is MyISAM really faster than InnoDB for reads? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q14 — How does full-text search differ between MyISAM and InnoDB? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q15 — A multi-row `UPDATE` on MyISAM fails midway. What state is the table in? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q16 — In one transaction you change both an InnoDB table and a MyISAM table and then roll back. What happens? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q17 — How do you read the LATEST DETECTED DEADLOCK section of `SHOW ENGINE INNODB STATUS`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q18 — InnoDB's history list length keeps growing. What does it mean and what do you do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q19 — Where are ARCHIVE, BLACKHOLE and CSV each useful? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q20 — When is MyRocks preferable to InnoDB? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q21 — How does NDB Cluster differ from "InnoDB + replication"? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What are the main differences between InnoDB and MyISAM, and which do you choose today?
+- <Badge type="danger" text="Must-know" /> Q2 — Why is `SELECT COUNT(*)` instant on MyISAM and slow on InnoDB?
+- <Badge type="danger" text="Must-know" /> Q3 — What happens to a MyISAM table when the server crashes mid-write? And to InnoDB?
+- <Badge type="danger" text="Must-know" /> Q4 — Why does InnoDB need a primary key, and what happens if you do not define one?
+- <Badge type="danger" text="Must-know" /> Q5 — Table locks vs row locks under load: what difference do you see in practice?
+- <Badge type="danger" text="Must-know" /> Q6 — What is a clustered index, and why is a random UUID a bad primary key in InnoDB?
+- <Badge type="warning" text="Important" /> Q7 — What roles do the redo log, the undo log and the doublewrite buffer each play?
+- <Badge type="warning" text="Important" /> Q8 — What values does `innodb_flush_log_at_trx_commit` take, and when do you reach for `2`?
+- <Badge type="warning" text="Important" /> Q9 — How does InnoDB's buffer pool differ from MyISAM's key cache?
+- <Badge type="warning" text="Important" /> Q10 — How do you move a 200 GB MyISAM table to InnoDB without downtime?
+- <Badge type="warning" text="Important" /> Q11 — After migrating to InnoDB more disk is used and some queries are slower. Why?
+- <Badge type="warning" text="Important" /> Q12 — Is the MEMORY engine a good idea for sessions or a cache?
+- <Badge type="warning" text="Important" /> Q13 — Is MyISAM really faster than InnoDB for reads?
+- <Badge type="info" text="Good to know" /> Q14 — How does full-text search differ between MyISAM and InnoDB?
+- <Badge type="warning" text="Important" /> Q15 — A multi-row `UPDATE` on MyISAM fails midway. What state is the table in?
+- <Badge type="warning" text="Important" /> Q16 — In one transaction you change both an InnoDB table and a MyISAM table and then roll back. What happens?
+- <Badge type="danger" text="Must-know" /> Q17 — How do you read the LATEST DETECTED DEADLOCK section of `SHOW ENGINE INNODB STATUS`?
+- <Badge type="warning" text="Important" /> Q18 — InnoDB's history list length keeps growing. What does it mean and what do you do?
+- <Badge type="info" text="Good to know" /> Q19 — Where are ARCHIVE, BLACKHOLE and CSV each useful?
+- <Badge type="info" text="Good to know" /> Q20 — When is MyRocks preferable to InnoDB?
+- <Badge type="info" text="Good to know" /> Q21 — How does NDB Cluster differ from "InnoDB + replication"?
 
 ### Connection Pooling — What and Why?
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What exactly is expensive about opening a database connection, and what does a pool change? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Do the fleet math: 6 app nodes with `pm.max_children = 40`, 2 Horizon nodes with 25 workers each, PostgreSQL `max_connections = 200`. Is it safe? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — You move to PgBouncer in `transaction` mode. What breaks in the application? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — The database is saturated. Why does increasing the pool size make things worse? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — How does pooling work in Go's `database/sql`, and which defaults hurt in production? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — How do you detect a connection leak or sessions stuck in a transaction? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — Why do pools have a max lifetime, and what happens to pooled connections during a database failover? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q8 — PgBouncer is now in front of everything. Is it a bottleneck or a single point of failure? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — Scenario: at peak, p99 jumps from 80 ms to 6 s and the logs show `FATAL: sorry, too many clients already`. Walk me through it. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What exactly is expensive about opening a database connection, and what does a pool change?
+- <Badge type="danger" text="Must-know" /> Q2 — Do the fleet math: 6 app nodes with `pm.max_children = 40`, 2 Horizon nodes with 25 workers each, PostgreSQL `max_connections = 200`. Is it safe?
+- <Badge type="danger" text="Must-know" /> Q3 — You move to PgBouncer in `transaction` mode. What breaks in the application?
+- <Badge type="warning" text="Important" /> Q4 — The database is saturated. Why does increasing the pool size make things worse?
+- <Badge type="warning" text="Important" /> Q5 — How does pooling work in Go's `database/sql`, and which defaults hurt in production?
+- <Badge type="warning" text="Important" /> Q6 — How do you detect a connection leak or sessions stuck in a transaction?
+- <Badge type="info" text="Good to know" /> Q7 — Why do pools have a max lifetime, and what happens to pooled connections during a database failover?
+- <Badge type="info" text="Good to know" /> Q8 — PgBouncer is now in front of everything. Is it a bottleneck or a single point of failure?
+- <Badge type="warning" text="Important" /> Q9 — Scenario: at peak, p99 jumps from 80 ms to 6 s and the logs show `FATAL: sorry, too many clients already`. Walk me through it.
 
 ### NoSQL: families, data models and how they differ
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 20 questions
+Self-study · 20 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What exactly does NoSQL mean, and what does it not mean? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — For a new service, do you pick SQL or NoSQL? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q3 — How do BASE and ACID differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — What does `R + W > N` mean and what does it not guarantee? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — Hash partitioning, range partitioning and consistent hashing? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — How do you detect and fix a hot partition or a hot key? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — Why are secondary indexes expensive in a distributed database? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q8 — What does "model for the query, not the entity" mean? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q9 — How do LWW, vector clocks and CRDTs differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q10 — Redis is single-threaded; why is it fast? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q11 — RDB or AOF? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q12 — Is `MULTI`/`EXEC` in Redis the same as a SQL transaction? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — Partition key vs clustering key in Cassandra, and why is `ORDER BY` restricted? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q14 — What is a tombstone and why does it cause trouble? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q15 — How do the inverted index and BM25 work? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q16 — Why should Elasticsearch not be the primary store, and how do you keep it in sync? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q17 — Why is deep pagination expensive in Elasticsearch? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q18 — How does vector search work and why is it "approximate"? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q19 — What problem does NewSQL solve and what does it cost? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q20 — What is single-table design in DynamoDB and when is it useful? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What exactly does NoSQL mean, and what does it not mean?
+- <Badge type="danger" text="Must-know" /> Q2 — For a new service, do you pick SQL or NoSQL?
+- <Badge type="warning" text="Important" /> Q3 — How do BASE and ACID differ?
+- <Badge type="danger" text="Must-know" /> Q4 — What does `R + W > N` mean and what does it not guarantee?
+- <Badge type="danger" text="Must-know" /> Q5 — Hash partitioning, range partitioning and consistent hashing?
+- <Badge type="warning" text="Important" /> Q6 — How do you detect and fix a hot partition or a hot key?
+- <Badge type="warning" text="Important" /> Q7 — Why are secondary indexes expensive in a distributed database?
+- <Badge type="danger" text="Must-know" /> Q8 — What does "model for the query, not the entity" mean?
+- <Badge type="info" text="Good to know" /> Q9 — How do LWW, vector clocks and CRDTs differ?
+- <Badge type="danger" text="Must-know" /> Q10 — Redis is single-threaded; why is it fast?
+- <Badge type="warning" text="Important" /> Q11 — RDB or AOF?
+- <Badge type="warning" text="Important" /> Q12 — Is `MULTI`/`EXEC` in Redis the same as a SQL transaction?
+- <Badge type="warning" text="Important" /> Q13 — Partition key vs clustering key in Cassandra, and why is `ORDER BY` restricted?
+- <Badge type="info" text="Good to know" /> Q14 — What is a tombstone and why does it cause trouble?
+- <Badge type="warning" text="Important" /> Q15 — How do the inverted index and BM25 work?
+- <Badge type="danger" text="Must-know" /> Q16 — Why should Elasticsearch not be the primary store, and how do you keep it in sync?
+- <Badge type="warning" text="Important" /> Q17 — Why is deep pagination expensive in Elasticsearch?
+- <Badge type="info" text="Good to know" /> Q18 — How does vector search work and why is it "approximate"?
+- <Badge type="info" text="Good to know" /> Q19 — What problem does NewSQL solve and what does it cost?
+- <Badge type="info" text="Good to know" /> Q20 — What is single-table design in DynamoDB and when is it useful?
 
 ### Redis: Data Structures, Practical Commands and Patterns
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 28 questions
+Self-study · 28 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Redis is single-threaded; why is it still fast? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — What is wrong with `KEYS`, and what does `SCAN` guarantee? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q3 — Store an object as a String (JSON) or as a Hash? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — Why is `SETNX` + `EXPIRE` wrong and `SET key val NX EX n` right? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — How is a Sorted Set built internally, and why a skip list? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — How would you design a leaderboard for ten million users? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q7 — Implement a rate limiter with Redis. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q8 — What are the pitfalls of a distributed lock on Redis? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q9 — How do Pipeline, `MULTI`/`EXEC` and Lua differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q10 — Does `MULTI`/`EXEC` roll back on error? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q11 — What happens when Redis runs out of memory? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q12 — When exactly does Redis delete an expired key? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — RDB or AOF? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q14 — Can Redis lose data after a failover? Is it consistent? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q15 — What do you do about multi-key commands in Redis Cluster? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q16 — Sentinel or Cluster? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q17 — What is a cache stampede and how do you prevent it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q18 — How do you find and fix big keys and hot keys? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q19 — Why does a Bloom filter have false positives, and how do you size it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q20 — For counting unique visitors: a Set or HyperLogLog? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q21 — Design a delayed queue with Redis. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q22 — For a queue in Redis: List, Stream or Pub/Sub? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q23 — When do you choose Redis Search over Elasticsearch? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q24 — How do you count daily active users (DAU) with the least memory? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q25 — Redis latency suddenly went up; where do you start? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q26 — Redis or Memcached? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q27 — What must you observe in a Lua script? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q28 — Can the expiry keyspace notification be used as a scheduler? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Redis is single-threaded; why is it still fast?
+- <Badge type="danger" text="Must-know" /> Q2 — What is wrong with `KEYS`, and what does `SCAN` guarantee?
+- <Badge type="warning" text="Important" /> Q3 — Store an object as a String (JSON) or as a Hash?
+- <Badge type="danger" text="Must-know" /> Q4 — Why is `SETNX` + `EXPIRE` wrong and `SET key val NX EX n` right?
+- <Badge type="danger" text="Must-know" /> Q5 — How is a Sorted Set built internally, and why a skip list?
+- <Badge type="warning" text="Important" /> Q6 — How would you design a leaderboard for ten million users?
+- <Badge type="danger" text="Must-know" /> Q7 — Implement a rate limiter with Redis.
+- <Badge type="danger" text="Must-know" /> Q8 — What are the pitfalls of a distributed lock on Redis?
+- <Badge type="danger" text="Must-know" /> Q9 — How do Pipeline, `MULTI`/`EXEC` and Lua differ?
+- <Badge type="warning" text="Important" /> Q10 — Does `MULTI`/`EXEC` roll back on error?
+- <Badge type="danger" text="Must-know" /> Q11 — What happens when Redis runs out of memory?
+- <Badge type="warning" text="Important" /> Q12 — When exactly does Redis delete an expired key?
+- <Badge type="warning" text="Important" /> Q13 — RDB or AOF?
+- <Badge type="danger" text="Must-know" /> Q14 — Can Redis lose data after a failover? Is it consistent?
+- <Badge type="warning" text="Important" /> Q15 — What do you do about multi-key commands in Redis Cluster?
+- <Badge type="warning" text="Important" /> Q16 — Sentinel or Cluster?
+- <Badge type="danger" text="Must-know" /> Q17 — What is a cache stampede and how do you prevent it?
+- <Badge type="warning" text="Important" /> Q18 — How do you find and fix big keys and hot keys?
+- <Badge type="warning" text="Important" /> Q19 — Why does a Bloom filter have false positives, and how do you size it?
+- <Badge type="warning" text="Important" /> Q20 — For counting unique visitors: a Set or HyperLogLog?
+- <Badge type="warning" text="Important" /> Q21 — Design a delayed queue with Redis.
+- <Badge type="warning" text="Important" /> Q22 — For a queue in Redis: List, Stream or Pub/Sub?
+- <Badge type="info" text="Good to know" /> Q23 — When do you choose Redis Search over Elasticsearch?
+- <Badge type="info" text="Good to know" /> Q24 — How do you count daily active users (DAU) with the least memory?
+- <Badge type="warning" text="Important" /> Q25 — Redis latency suddenly went up; where do you start?
+- <Badge type="info" text="Good to know" /> Q26 — Redis or Memcached?
+- <Badge type="info" text="Good to know" /> Q27 — What must you observe in a Lua script?
+- <Badge type="info" text="Good to know" /> Q28 — Can the expiry keyspace notification be used as a scheduler?
 
 ### MongoDB in depth
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 22 questions
+Self-study · 22 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — When do you embed and when do you reference? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q2 — What problems do the 16 MB limit and unbounded arrays cause? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — What is the ESR rule and why does it work? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — How do you read the output of `explain("executionStats")`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q5 — What is a covered query? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q6 — What are the limits of multikey indexes? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q7 — How does MongoDB sort, and what is the 100 MB limit? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — Why is `skip`/`limit` bad for pagination and what replaces it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — How does WiredTiger differ from PostgreSQL's heap and InnoDB's clustered index? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q10 — Does MongoDB have ACID transactions? When do you use them? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q11 — What can be lost with `w: 1`, and what does `w: "majority"` guarantee? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q12 — How do read concern and read preference differ, and where do stale reads come from? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — How do elections work and when does a rollback happen? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q14 — What is the oplog and what do change streams add to it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q15 — What makes a good shard key? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q16 — Scatter-gather versus targeted, and sorting in a cluster? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q17 — How does `$lookup` differ from a SQL JOIN? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q18 — How does NoSQL injection happen in MongoDB and how do you prevent it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q19 — MongoDB or PostgreSQL with JSONB? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q20 — What is the structure of an `ObjectId` and what follows from it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q21 — What does "the working set must fit in RAM" mean? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q22 — How do you build a safe job queue on MongoDB? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — When do you embed and when do you reference?
+- <Badge type="warning" text="Important" /> Q2 — What problems do the 16 MB limit and unbounded arrays cause?
+- <Badge type="danger" text="Must-know" /> Q3 — What is the ESR rule and why does it work?
+- <Badge type="danger" text="Must-know" /> Q4 — How do you read the output of `explain("executionStats")`?
+- <Badge type="info" text="Good to know" /> Q5 — What is a covered query?
+- <Badge type="info" text="Good to know" /> Q6 — What are the limits of multikey indexes?
+- <Badge type="danger" text="Must-know" /> Q7 — How does MongoDB sort, and what is the 100 MB limit?
+- <Badge type="warning" text="Important" /> Q8 — Why is `skip`/`limit` bad for pagination and what replaces it?
+- <Badge type="warning" text="Important" /> Q9 — How does WiredTiger differ from PostgreSQL's heap and InnoDB's clustered index?
+- <Badge type="danger" text="Must-know" /> Q10 — Does MongoDB have ACID transactions? When do you use them?
+- <Badge type="danger" text="Must-know" /> Q11 — What can be lost with `w: 1`, and what does `w: "majority"` guarantee?
+- <Badge type="warning" text="Important" /> Q12 — How do read concern and read preference differ, and where do stale reads come from?
+- <Badge type="warning" text="Important" /> Q13 — How do elections work and when does a rollback happen?
+- <Badge type="warning" text="Important" /> Q14 — What is the oplog and what do change streams add to it?
+- <Badge type="danger" text="Must-know" /> Q15 — What makes a good shard key?
+- <Badge type="warning" text="Important" /> Q16 — Scatter-gather versus targeted, and sorting in a cluster?
+- <Badge type="warning" text="Important" /> Q17 — How does `$lookup` differ from a SQL JOIN?
+- <Badge type="warning" text="Important" /> Q18 — How does NoSQL injection happen in MongoDB and how do you prevent it?
+- <Badge type="danger" text="Must-know" /> Q19 — MongoDB or PostgreSQL with JSONB?
+- <Badge type="info" text="Good to know" /> Q20 — What is the structure of an `ObjectId` and what follows from it?
+- <Badge type="info" text="Good to know" /> Q21 — What does "the working set must fit in RAM" mean?
+- <Badge type="warning" text="Important" /> Q22 — How do you build a safe job queue on MongoDB?
 
 ### Storage Engines and the Search, Sort & Join Algorithms Inside Databases
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 22 questions
+Self-study · 22 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What is a storage engine, and why are B-tree and LSM the two main families? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — How does a heap table differ from a clustered table, and what does a secondary-index lookup cost in each? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — Why is a random UUID a problematic primary key, and what are the alternatives? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — What exactly reaches the disk when you `COMMIT`? What is a torn page? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — What path do a write and a read take in an LSM-tree? What is the Bloom filter for? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — How do size-tiered, leveled and time-window compaction differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — What is a tombstone, and why do many deletes slow down reads in an LSM? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — How does MVCC differ between PostgreSQL, InnoDB and WiredTiger, and what trouble does each cause in practice? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — If you relax `fsync` for speed, what exactly are you putting at risk? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q10 — You have an index but the planner does a Seq Scan; why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q11 — What is a bitmap index scan and what problem does it solve? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q12 — What is an index-only scan, and why is it sometimes slow even with a covering index? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — `WHERE name LIKE '%phone%'` is slow on a 50-million-row table; what do you do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q14 — How does a database execute `ORDER BY`, and how do you know the sort went to disk? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q15 — How does `ORDER BY score DESC LIMIT 10` run over 100 million rows? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q16 — Why is a large `OFFSET` slow, and how does keyset pagination fix it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q17 — How do nested loop, hash join and merge join differ, and when does the planner pick each? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q18 — How does the planner choose a join order, and why do 15-table queries get bad plans? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q19 — Why is a columnar database tens of times faster for analytics, and why is it bad for OLTP? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q20 — How does an inverted index work, and how does Elasticsearch rank results? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q21 — How does HNSW find the nearest vectors, and how does it differ from IVF? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q22 — In a sharded cluster, what do a query without the partition key and deep pagination cost? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What is a storage engine, and why are B-tree and LSM the two main families?
+- <Badge type="danger" text="Must-know" /> Q2 — How does a heap table differ from a clustered table, and what does a secondary-index lookup cost in each?
+- <Badge type="danger" text="Must-know" /> Q3 — Why is a random UUID a problematic primary key, and what are the alternatives?
+- <Badge type="warning" text="Important" /> Q4 — What exactly reaches the disk when you `COMMIT`? What is a torn page?
+- <Badge type="danger" text="Must-know" /> Q5 — What path do a write and a read take in an LSM-tree? What is the Bloom filter for?
+- <Badge type="warning" text="Important" /> Q6 — How do size-tiered, leveled and time-window compaction differ?
+- <Badge type="info" text="Good to know" /> Q7 — What is a tombstone, and why do many deletes slow down reads in an LSM?
+- <Badge type="warning" text="Important" /> Q8 — How does MVCC differ between PostgreSQL, InnoDB and WiredTiger, and what trouble does each cause in practice?
+- <Badge type="warning" text="Important" /> Q9 — If you relax `fsync` for speed, what exactly are you putting at risk?
+- <Badge type="danger" text="Must-know" /> Q10 — You have an index but the planner does a Seq Scan; why?
+- <Badge type="warning" text="Important" /> Q11 — What is a bitmap index scan and what problem does it solve?
+- <Badge type="warning" text="Important" /> Q12 — What is an index-only scan, and why is it sometimes slow even with a covering index?
+- <Badge type="warning" text="Important" /> Q13 — `WHERE name LIKE '%phone%'` is slow on a 50-million-row table; what do you do?
+- <Badge type="danger" text="Must-know" /> Q14 — How does a database execute `ORDER BY`, and how do you know the sort went to disk?
+- <Badge type="warning" text="Important" /> Q15 — How does `ORDER BY score DESC LIMIT 10` run over 100 million rows?
+- <Badge type="danger" text="Must-know" /> Q16 — Why is a large `OFFSET` slow, and how does keyset pagination fix it?
+- <Badge type="danger" text="Must-know" /> Q17 — How do nested loop, hash join and merge join differ, and when does the planner pick each?
+- <Badge type="info" text="Good to know" /> Q18 — How does the planner choose a join order, and why do 15-table queries get bad plans?
+- <Badge type="warning" text="Important" /> Q19 — Why is a columnar database tens of times faster for analytics, and why is it bad for OLTP?
+- <Badge type="warning" text="Important" /> Q20 — How does an inverted index work, and how does Elasticsearch rank results?
+- <Badge type="info" text="Good to know" /> Q21 — How does HNSW find the nearest vectors, and how does it differ from IVF?
+- <Badge type="info" text="Good to know" /> Q22 — In a sharded cluster, what do a query without the partition key and deep pagination cost?
 
 ### Storage & Data Scaling
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 19 questions
+Self-study · 19 questions
 
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">5.1 — How do a heap and a page differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">5.2 — Read replicas and read/write splitting? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">5.3 — Sharding or partitioning? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">5.4 — Why does connection pooling matter? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">5.5 — Physical replication, logical replication and CDC? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">5.6 — RPO, RTO and failover? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">5.7 — How does Redis work? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">5.8 — SQL or the kinds of NoSQL? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">5.9 — B-tree or LSM-tree as the storage engine? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">5.10 — How do you choose a shard key and what do you do about a hot shard? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">5.11 — How is adding a new shard (resharding) done without downtime? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">5.12 — Compare Redis persistence (RDB and AOF) and the eviction policies. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">5.13 — Redis Sentinel or Redis Cluster? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">5.14 — What is a cache stampede and how do you prevent it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">5.15 — How do you archive or delete old data (hot and cold)? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">5.16 — Where do you store files and images: the database or object storage? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">5.17 — How do you keep Elasticsearch in sync with the primary database? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">5.18 — Data isolation models in a multi-tenant system? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">5.19 — Migrating live data from one store to another, without downtime? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="info" text="Good to know" /> 5.1 — How do a heap and a page differ?
+- <Badge type="danger" text="Must-know" /> 5.2 — Read replicas and read/write splitting?
+- <Badge type="danger" text="Must-know" /> 5.3 — Sharding or partitioning?
+- <Badge type="danger" text="Must-know" /> 5.4 — Why does connection pooling matter?
+- <Badge type="warning" text="Important" /> 5.5 — Physical replication, logical replication and CDC?
+- <Badge type="danger" text="Must-know" /> 5.6 — RPO, RTO and failover?
+- <Badge type="danger" text="Must-know" /> 5.7 — How does Redis work?
+- <Badge type="warning" text="Important" /> 5.8 — SQL or the kinds of NoSQL?
+- <Badge type="warning" text="Important" /> 5.9 — B-tree or LSM-tree as the storage engine?
+- <Badge type="danger" text="Must-know" /> 5.10 — How do you choose a shard key and what do you do about a hot shard?
+- <Badge type="warning" text="Important" /> 5.11 — How is adding a new shard (resharding) done without downtime?
+- <Badge type="warning" text="Important" /> 5.12 — Compare Redis persistence (RDB and AOF) and the eviction policies.
+- <Badge type="info" text="Good to know" /> 5.13 — Redis Sentinel or Redis Cluster?
+- <Badge type="danger" text="Must-know" /> 5.14 — What is a cache stampede and how do you prevent it?
+- <Badge type="info" text="Good to know" /> 5.15 — How do you archive or delete old data (hot and cold)?
+- <Badge type="warning" text="Important" /> 5.16 — Where do you store files and images: the database or object storage?
+- <Badge type="warning" text="Important" /> 5.17 — How do you keep Elasticsearch in sync with the primary database?
+- <Badge type="warning" text="Important" /> 5.18 — Data isolation models in a multi-tenant system?
+- <Badge type="warning" text="Important" /> 5.19 — Migrating live data from one store to another, without downtime?
 
 ## Messaging
 
 ### Messaging & Event-Driven Architecture
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 20 questions
+Self-study · 20 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">6.1 — RabbitMQ or Kafka? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">6.2 — What is Event Streaming? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">6.3 — Kafka's internal components? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">6.4 — at-least-once and exactly-once? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">6.5 — Idempotency in message processing? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">6.6 — The Outbox pattern? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">6.7 — Dead Letter Queue? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">6.8 — Message ordering, backpressure and lag? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">6.9 — Evolving event schemas? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">6.10 — How does Message Acknowledgment work? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">6.11 — Where does Redis Streams fit? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">6.12 — HTTP for commands and AMQP for events; always? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">6.13 — sync or async? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">6.14 — What is a consumer group rebalance and why does it hurt? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">6.15 — How do you choose a partition key and what do you do about a hot partition? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">6.16 — What exactly does exactly-once in Kafka guarantee, and what does it not? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">6.17 — Retention vs Log Compaction? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">6.18 — The Outbox relay: polling or CDC (Debezium)? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">6.19 — How do you replay events safely? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">6.20 — What do you monitor on a message-driven system? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> 6.1 — RabbitMQ or Kafka?
+- <Badge type="info" text="Good to know" /> 6.2 — What is Event Streaming?
+- <Badge type="danger" text="Must-know" /> 6.3 — Kafka's internal components?
+- <Badge type="danger" text="Must-know" /> 6.4 — at-least-once and exactly-once?
+- <Badge type="danger" text="Must-know" /> 6.5 — Idempotency in message processing?
+- <Badge type="danger" text="Must-know" /> 6.6 — The Outbox pattern?
+- <Badge type="danger" text="Must-know" /> 6.7 — Dead Letter Queue?
+- <Badge type="warning" text="Important" /> 6.8 — Message ordering, backpressure and lag?
+- <Badge type="warning" text="Important" /> 6.9 — Evolving event schemas?
+- <Badge type="warning" text="Important" /> 6.10 — How does Message Acknowledgment work?
+- <Badge type="info" text="Good to know" /> 6.11 — Where does Redis Streams fit?
+- <Badge type="info" text="Good to know" /> 6.12 — HTTP for commands and AMQP for events; always?
+- <Badge type="warning" text="Important" /> 6.13 — sync or async?
+- <Badge type="warning" text="Important" /> 6.14 — What is a consumer group rebalance and why does it hurt?
+- <Badge type="danger" text="Must-know" /> 6.15 — How do you choose a partition key and what do you do about a hot partition?
+- <Badge type="warning" text="Important" /> 6.16 — What exactly does exactly-once in Kafka guarantee, and what does it not?
+- <Badge type="info" text="Good to know" /> 6.17 — Retention vs Log Compaction?
+- <Badge type="warning" text="Important" /> 6.18 — The Outbox relay: polling or CDC (Debezium)?
+- <Badge type="warning" text="Important" /> 6.19 — How do you replay events safely?
+- <Badge type="warning" text="Important" /> 6.20 — What do you monitor on a message-driven system?
 
 ### Kafka, RabbitMQ, or Redis Streams?
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — A new service needs every order event from the last 30 days. What happens with RabbitMQ, Kafka and Redis Streams? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — What ordering does each broker guarantee, and what silently breaks it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q3 — How does consumer scaling differ between the three? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — For each broker, which settings do you need so that a message the producer believes is sent cannot be lost? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — How do you implement "retry this message in 5 minutes" on each broker? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q6 — How does Laravel's Redis queue work internally, and which setting causes double processing? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — Why is Kafka's throughput so much higher than a classic queue's? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — A Laravel shop runs jobs on Redis. Now four teams need order events, including analytics with replay. What do you change? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — A RabbitMQ queue has grown to 5 million messages and publishers start to hang. Walk through it. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — A new service needs every order event from the last 30 days. What happens with RabbitMQ, Kafka and Redis Streams?
+- <Badge type="danger" text="Must-know" /> Q2 — What ordering does each broker guarantee, and what silently breaks it?
+- <Badge type="warning" text="Important" /> Q3 — How does consumer scaling differ between the three?
+- <Badge type="danger" text="Must-know" /> Q4 — For each broker, which settings do you need so that a message the producer believes is sent cannot be lost?
+- <Badge type="warning" text="Important" /> Q5 — How do you implement "retry this message in 5 minutes" on each broker?
+- <Badge type="info" text="Good to know" /> Q6 — How does Laravel's Redis queue work internally, and which setting causes double processing?
+- <Badge type="info" text="Good to know" /> Q7 — Why is Kafka's throughput so much higher than a classic queue's?
+- <Badge type="warning" text="Important" /> Q8 — A Laravel shop runs jobs on Redis. Now four teams need order events, including analytics with replay. What do you change?
+- <Badge type="warning" text="Important" /> Q9 — A RabbitMQ queue has grown to 5 million messages and publishers start to hang. Walk through it.
 
 ### Redis vs RabbitMQ vs Kafka: sending models, acknowledgment types and data verification
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 24 questions
+Self-study · 24 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Redis has four ways to do messaging. How do they differ and which ones lose messages? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — How do push and pull differ across these three systems and what does it mean for backpressure? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — What exactly do a producer ack and a consumer ack each prove? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — What exactly does `acks=all` with `min.insync.replicas=2` and a replication factor of 3 guarantee? What if two brokers die? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — Why can you not ack a single message in Kafka? What do you do when a message in the middle of a batch fails? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q6 — Commit before processing vs after processing; and where does auto-commit lose messages? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — How do `basic.ack`, `basic.nack` and `basic.reject` differ? What are `multiple` and the delivery-tag scope? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q8 — You received a publisher confirm but the message never reached a consumer. How is that possible? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — A Redis Stream consumer crashes mid-processing. What happens to the message and how do you recover? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q10 — How do you build a reliable queue on a Redis List and what is still missing? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q11 — Does Redis `WAIT` give you durability? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q12 — "Events for each order must be processed in order." How, in all three systems? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q13 — How is priority implemented in each system? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q14 — How does request-reply (RPC) over a broker work and when should you not use it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q15 — How do you prove no message was lost between producer and consumer? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q16 — What are the Schema Registry compatibility modes and which side do you deploy first in each? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q17 — A stale event arrives after a fresh one. How does the consumer detect it and what does it do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q18 — Why are TCP/TLS checksums not enough for end-to-end integrity, and where do you need an HMAC? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q19 — How does a poison message behave in each of these systems? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q20 — Why is Kafka not a good job queue? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q21 — When is PostgreSQL with `SKIP LOCKED` enough as a queue? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q22 — Kafka lag is growing, RabbitMQ queue depth is growing, Redis memory is growing. What do you look at first in each? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q23 — A 20 MB report must move between two services. Do you send it through the broker? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q24 — Design: (a) email sending and background jobs, (b) order events for five teams with replay, (c) a "user came online" notification. What do you pick for each? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Redis has four ways to do messaging. How do they differ and which ones lose messages?
+- <Badge type="danger" text="Must-know" /> Q2 — How do push and pull differ across these three systems and what does it mean for backpressure?
+- <Badge type="danger" text="Must-know" /> Q3 — What exactly do a producer ack and a consumer ack each prove?
+- <Badge type="danger" text="Must-know" /> Q4 — What exactly does `acks=all` with `min.insync.replicas=2` and a replication factor of 3 guarantee? What if two brokers die?
+- <Badge type="danger" text="Must-know" /> Q5 — Why can you not ack a single message in Kafka? What do you do when a message in the middle of a batch fails?
+- <Badge type="danger" text="Must-know" /> Q6 — Commit before processing vs after processing; and where does auto-commit lose messages?
+- <Badge type="warning" text="Important" /> Q7 — How do `basic.ack`, `basic.nack` and `basic.reject` differ? What are `multiple` and the delivery-tag scope?
+- <Badge type="danger" text="Must-know" /> Q8 — You received a publisher confirm but the message never reached a consumer. How is that possible?
+- <Badge type="warning" text="Important" /> Q9 — A Redis Stream consumer crashes mid-processing. What happens to the message and how do you recover?
+- <Badge type="info" text="Good to know" /> Q10 — How do you build a reliable queue on a Redis List and what is still missing?
+- <Badge type="warning" text="Important" /> Q11 — Does Redis `WAIT` give you durability?
+- <Badge type="danger" text="Must-know" /> Q12 — "Events for each order must be processed in order." How, in all three systems?
+- <Badge type="info" text="Good to know" /> Q13 — How is priority implemented in each system?
+- <Badge type="warning" text="Important" /> Q14 — How does request-reply (RPC) over a broker work and when should you not use it?
+- <Badge type="warning" text="Important" /> Q15 — How do you prove no message was lost between producer and consumer?
+- <Badge type="warning" text="Important" /> Q16 — What are the Schema Registry compatibility modes and which side do you deploy first in each?
+- <Badge type="warning" text="Important" /> Q17 — A stale event arrives after a fresh one. How does the consumer detect it and what does it do?
+- <Badge type="info" text="Good to know" /> Q18 — Why are TCP/TLS checksums not enough for end-to-end integrity, and where do you need an HMAC?
+- <Badge type="warning" text="Important" /> Q19 — How does a poison message behave in each of these systems?
+- <Badge type="warning" text="Important" /> Q20 — Why is Kafka not a good job queue?
+- <Badge type="info" text="Good to know" /> Q21 — When is PostgreSQL with `SKIP LOCKED` enough as a queue?
+- <Badge type="warning" text="Important" /> Q22 — Kafka lag is growing, RabbitMQ queue depth is growing, Redis memory is growing. What do you look at first in each?
+- <Badge type="info" text="Good to know" /> Q23 — A 20 MB report must move between two services. Do you send it through the broker?
+- <Badge type="danger" text="Must-know" /> Q24 — Design: (a) email sending and background jobs, (b) order events for five teams with replay, (c) a "user came online" notification. What do you pick for each?
 
 ### Message Acknowledgment Patterns
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — A consumer writes to the database and then acks. Where can it crash, and what happens in each case? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Why is exactly-once delivery impossible, and how do you build "effectively once"? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q3 — A handler fails and you `nack` with `requeue=true`. What goes wrong? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — How do you choose the prefetch count? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — In Kafka, what does committing an offset mean, and how do auto-commit and long processing cause loss or duplicates? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — Consumer acks are covered. What is the producer-side equivalent, and what does it not tell you? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — A job needs 20 minutes. How do you keep the broker from redelivering it while it is still running? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — After a deploy, some customers received the same email twice. Walk through the investigation. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q9 — When is acknowledging in batches worth it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — A consumer writes to the database and then acks. Where can it crash, and what happens in each case?
+- <Badge type="danger" text="Must-know" /> Q2 — Why is exactly-once delivery impossible, and how do you build "effectively once"?
+- <Badge type="warning" text="Important" /> Q3 — A handler fails and you `nack` with `requeue=true`. What goes wrong?
+- <Badge type="warning" text="Important" /> Q4 — How do you choose the prefetch count?
+- <Badge type="danger" text="Must-know" /> Q5 — In Kafka, what does committing an offset mean, and how do auto-commit and long processing cause loss or duplicates?
+- <Badge type="warning" text="Important" /> Q6 — Consumer acks are covered. What is the producer-side equivalent, and what does it not tell you?
+- <Badge type="info" text="Good to know" /> Q7 — A job needs 20 minutes. How do you keep the broker from redelivering it while it is still running?
+- <Badge type="warning" text="Important" /> Q8 — After a deploy, some customers received the same email twice. Walk through the investigation.
+- <Badge type="info" text="Good to know" /> Q9 — When is acknowledging in batches worth it?
 
 ### Dead-Letter Queue (DLQ)
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Which failures should be retried and which should go straight to the DLQ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — What must a dead-lettered message carry, and what do you alert on? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q3 — How do you build delayed retries and a DLQ on RabbitMQ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — Kafka has no DLQ in the broker. How do you add one, and what happens to ordering? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — The bug is fixed and 4,000 rows are in `failed_jobs`. How do you replay safely? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — The payment provider is down for 10 minutes and every job lands in the DLQ. What should have happened instead? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — How do you size the number of attempts and the backoff? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q8 — What is specific to SQS dead-letter queues? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q9 — What do you do with messages that fail again on replay, and what about sensitive data in the DLQ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Which failures should be retried and which should go straight to the DLQ?
+- <Badge type="danger" text="Must-know" /> Q2 — What must a dead-lettered message carry, and what do you alert on?
+- <Badge type="warning" text="Important" /> Q3 — How do you build delayed retries and a DLQ on RabbitMQ?
+- <Badge type="warning" text="Important" /> Q4 — Kafka has no DLQ in the broker. How do you add one, and what happens to ordering?
+- <Badge type="danger" text="Must-know" /> Q5 — The bug is fixed and 4,000 rows are in `failed_jobs`. How do you replay safely?
+- <Badge type="warning" text="Important" /> Q6 — The payment provider is down for 10 minutes and every job lands in the DLQ. What should have happened instead?
+- <Badge type="warning" text="Important" /> Q7 — How do you size the number of attempts and the backoff?
+- <Badge type="info" text="Good to know" /> Q8 — What is specific to SQS dead-letter queues?
+- <Badge type="info" text="Good to know" /> Q9 — What do you do with messages that fail again on replay, and what about sensitive data in the DLQ?
 
 ### Outbox Pattern (Database as Message Broker)
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Why not simply publish right after the commit, or inside the transaction? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Is Outbox exactly-once? Where do duplicates come from and how does the consumer cope? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — Write the relay query so that several workers can run in parallel. What does it cost? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — A polling relay that remembers "last published id" sometimes skips a message. Why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — Polling relay or CDC (Debezium): compare them, including how each fails. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — What do you monitor on an outbox, and which alert matters most? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — One outbox row can never be published (payload too large, serialization bug). What happens to the rest? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q8 — The outbox table receives millions of rows per day. How do you keep polling and cleanup cheap? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — Scenario: after a deploy, outbox lag rises from 1 s to 15 minutes and keeps growing. Walk me through it. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Why not simply publish right after the commit, or inside the transaction?
+- <Badge type="danger" text="Must-know" /> Q2 — Is Outbox exactly-once? Where do duplicates come from and how does the consumer cope?
+- <Badge type="danger" text="Must-know" /> Q3 — Write the relay query so that several workers can run in parallel. What does it cost?
+- <Badge type="warning" text="Important" /> Q4 — A polling relay that remembers "last published id" sometimes skips a message. Why?
+- <Badge type="warning" text="Important" /> Q5 — Polling relay or CDC (Debezium): compare them, including how each fails.
+- <Badge type="warning" text="Important" /> Q6 — What do you monitor on an outbox, and which alert matters most?
+- <Badge type="info" text="Good to know" /> Q7 — One outbox row can never be published (payload too large, serialization bug). What happens to the rest?
+- <Badge type="info" text="Good to know" /> Q8 — The outbox table receives millions of rows per day. How do you keep polling and cleanup cheap?
+- <Badge type="warning" text="Important" /> Q9 — Scenario: after a deploy, outbox lag rises from 1 s to 15 minutes and keeps growing. Walk me through it.
 
 ### Saga Pattern
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — How is a compensation different from a rollback, and how do you order steps that cannot be compensated? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Checkout spans Inventory, Payments and Shipping. Orchestration or choreography — choose and defend it. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — The payment call times out. What does the orchestrator do next? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — Sagas have no isolation. What anomalies does that cause and what are the countermeasures? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — A compensation itself fails. How do you design for that? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — How do you detect stuck sagas in production? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — Saga, 2PC and TCC: where does Try-Confirm-Cancel sit between the other two? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q8 — When would you use a workflow engine (Temporal, Step Functions) instead of your own saga table? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — Scenario: the saga timed out waiting for the payment, compensated and released the stock. Two minutes later "payment captured" arrives. What now? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — How is a compensation different from a rollback, and how do you order steps that cannot be compensated?
+- <Badge type="danger" text="Must-know" /> Q2 — Checkout spans Inventory, Payments and Shipping. Orchestration or choreography — choose and defend it.
+- <Badge type="danger" text="Must-know" /> Q3 — The payment call times out. What does the orchestrator do next?
+- <Badge type="warning" text="Important" /> Q4 — Sagas have no isolation. What anomalies does that cause and what are the countermeasures?
+- <Badge type="warning" text="Important" /> Q5 — A compensation itself fails. How do you design for that?
+- <Badge type="warning" text="Important" /> Q6 — How do you detect stuck sagas in production?
+- <Badge type="info" text="Good to know" /> Q7 — Saga, 2PC and TCC: where does Try-Confirm-Cancel sit between the other two?
+- <Badge type="info" text="Good to know" /> Q8 — When would you use a workflow engine (Temporal, Step Functions) instead of your own saga table?
+- <Badge type="warning" text="Important" /> Q9 — Scenario: the saga timed out waiting for the payment, compensated and released the stock. Two minutes later "payment captured" arrives. What now?
 
 ### 5. REST and AMQP: requests, commands, and facts
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 8 questions
+Self-study · 8 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — HTTP `202`, a publisher confirm, a consumer ACK and the provider's "accepted": what has each one actually proved? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Two identical `POST /v1/workflows` requests with the same `Idempotency-Key` arrive 5 ms apart on different workers. What guarantees exactly one workflow? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — In the consumer, when exactly do you ACK, and what happens at each possible crash point? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — The relay calls `publish_event`. List the possible outcomes and what the relay does with the outbox row in each. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — One malformed event keeps coming back to the consumer. What is happening, and how should the failure path be built? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q6 — What does `prefetch_count=20` control, and how do you choose the number? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — The producer wants to add a field to `customer.operation_completed` and later change the meaning of an existing one. How do you roll each change out? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — RabbitMQ is unreachable for 30 minutes. Walk through what each part of the system does, what you watch, and what happens on recovery. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — HTTP `202`, a publisher confirm, a consumer ACK and the provider's "accepted": what has each one actually proved?
+- <Badge type="danger" text="Must-know" /> Q2 — Two identical `POST /v1/workflows` requests with the same `Idempotency-Key` arrive 5 ms apart on different workers. What guarantees exactly one workflow?
+- <Badge type="danger" text="Must-know" /> Q3 — In the consumer, when exactly do you ACK, and what happens at each possible crash point?
+- <Badge type="warning" text="Important" /> Q4 — The relay calls `publish_event`. List the possible outcomes and what the relay does with the outbox row in each.
+- <Badge type="warning" text="Important" /> Q5 — One malformed event keeps coming back to the consumer. What is happening, and how should the failure path be built?
+- <Badge type="info" text="Good to know" /> Q6 — What does `prefetch_count=20` control, and how do you choose the number?
+- <Badge type="info" text="Good to know" /> Q7 — The producer wants to add a field to `customer.operation_completed` and later change the meaning of an existing one. How do you roll each change out?
+- <Badge type="warning" text="Important" /> Q8 — RabbitMQ is unreachable for 30 minutes. Walk through what each part of the system does, what you watch, and what happens on recovery.
 
 ### 7. Durable workflows, RabbitMQ, and Redis jobs
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Two scheduler processes run the claim query at the same moment. Walk through what each one gets, and how you verify the scheduler is keeping up. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Why must the worker not hold the row lock while it calls the SMS provider, and what replaces the lock? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — Redis restarts and the `notifications` queue is empty. What was lost, what was not, and how do you recover without sending duplicates? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — Does `afterCommit()` on a Laravel job make the outbox relay unnecessary? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — A campaign makes 10,000 workflows due at 09:00. The scheduler runs once a minute with `LIMIT 100`. What happens, and what do you monitor? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — Why does `EvaluateNotification` carry only `workflowId`, and what goes wrong when a job carries the customer's data instead? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — The provider sends `delivered`, and three seconds later a delayed `accepted` callback for the same message arrives. How does the handler keep the state correct? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — Support reports that some customers received the same SMS twice. Walk through the investigation. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q9 — `tries = 5` with `backoff() = &#91;10, 60, 300, 900&#93;`: how long does the job keep trying, and what happens to the workflow after the last failure? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Two scheduler processes run the claim query at the same moment. Walk through what each one gets, and how you verify the scheduler is keeping up.
+- <Badge type="danger" text="Must-know" /> Q2 — Why must the worker not hold the row lock while it calls the SMS provider, and what replaces the lock?
+- <Badge type="danger" text="Must-know" /> Q3 — Redis restarts and the `notifications` queue is empty. What was lost, what was not, and how do you recover without sending duplicates?
+- <Badge type="warning" text="Important" /> Q4 — Does `afterCommit()` on a Laravel job make the outbox relay unnecessary?
+- <Badge type="warning" text="Important" /> Q5 — A campaign makes 10,000 workflows due at 09:00. The scheduler runs once a minute with `LIMIT 100`. What happens, and what do you monitor?
+- <Badge type="warning" text="Important" /> Q6 — Why does `EvaluateNotification` carry only `workflowId`, and what goes wrong when a job carries the customer's data instead?
+- <Badge type="info" text="Good to know" /> Q7 — The provider sends `delivered`, and three seconds later a delayed `accepted` callback for the same message arrives. How does the handler keep the state correct?
+- <Badge type="warning" text="Important" /> Q8 — Support reports that some customers received the same SMS twice. Walk through the investigation.
+- <Badge type="info" text="Good to know" /> Q9 — `tries = 5` with `backoff() = &#91;10, 60, 300, 900&#93;`: how long does the job keep trying, and what happens to the workflow after the last failure?
 
 ## Software Design & Patterns
 
@@ -916,577 +907,577 @@ The index below includes the full curriculum. Linked questions open free lessons
 
 ### CQRS Light
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 8 questions
+Self-study · 8 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — What exactly is split in "light" CQRS, and what stays shared? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — How does the read model stay current, and how do you choose between the options? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — With an async projection the user saves and does not see the change. What do you do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — The projection worker receives the same event twice, or out of order. How do you keep the read model correct? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — How do you rebuild or change a read model without downtime when there is no event store? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q6 — Plain view, materialized view or projection table in PostgreSQL? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — A command needs data to validate (unique email, enough stock). Which side does it read from? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — Scenario: the admin order list takes 4 s (six joins plus filters) and the same Eloquent model has started slowing down checkout. Walk me through it. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — What exactly is split in "light" CQRS, and what stays shared?
+- <Badge type="danger" text="Must-know" /> Q2 — How does the read model stay current, and how do you choose between the options?
+- <Badge type="danger" text="Must-know" /> Q3 — With an async projection the user saves and does not see the change. What do you do?
+- <Badge type="warning" text="Important" /> Q4 — The projection worker receives the same event twice, or out of order. How do you keep the read model correct?
+- <Badge type="warning" text="Important" /> Q5 — How do you rebuild or change a read model without downtime when there is no event store?
+- <Badge type="info" text="Good to know" /> Q6 — Plain view, materialized view or projection table in PostgreSQL?
+- <Badge type="info" text="Good to know" /> Q7 — A command needs data to validate (unique email, enough stock). Which side does it read from?
+- <Badge type="warning" text="Important" /> Q8 — Scenario: the admin order list takes 4 s (six joins plus filters) and the same Eloquent model has started slowing down checkout. Walk me through it.
 
 ### Directory / Query Class
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Directory, Repository or Eloquent scope: where does a read belong? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — How does a Directory prevent N+1 and over-fetching? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — The filter builder is fed from the request. What can go wrong and how do you make it safe? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — `where name like '%ali%'` is slow on 5 million users. What do you change? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — Which pagination should a Directory expose: `paginate`, `simplePaginate` or `cursorPaginate`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — How do you test a Directory? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — Should a Directory return Eloquent models, or arrays / DTOs? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q8 — How would you write a filter builder in Go without an ORM? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — Scenario: the payment flow calls `findPayableOrFail($id)` and then marks the order paid. Two callbacks for the same order arrive together. Is the Directory enough? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Directory, Repository or Eloquent scope: where does a read belong?
+- <Badge type="danger" text="Must-know" /> Q2 — How does a Directory prevent N+1 and over-fetching?
+- <Badge type="danger" text="Must-know" /> Q3 — The filter builder is fed from the request. What can go wrong and how do you make it safe?
+- <Badge type="warning" text="Important" /> Q4 — `where name like '%ali%'` is slow on 5 million users. What do you change?
+- <Badge type="warning" text="Important" /> Q5 — Which pagination should a Directory expose: `paginate`, `simplePaginate` or `cursorPaginate`?
+- <Badge type="warning" text="Important" /> Q6 — How do you test a Directory?
+- <Badge type="info" text="Good to know" /> Q7 — Should a Directory return Eloquent models, or arrays / DTOs?
+- <Badge type="info" text="Good to know" /> Q8 — How would you write a filter builder in Go without an ORM?
+- <Badge type="warning" text="Important" /> Q9 — Scenario: the payment flow calls `findPayableOrFail($id)` and then marks the order paid. Two callbacks for the same order arrive together. Is the Directory enough?
 
 ### Cache Aside, Read-Through & Write-Through
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — In Cache-Aside, why delete the key on write instead of updating it, and in which order relative to the DB write? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q2 — Even with "update DB, then delete" a stale value can end up cached. How, and how do you bound it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — What is a cache stampede and how do you stop it when the app runs on PHP-FPM? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — Requests keep asking for ids that do not exist, and each one reaches the database. What is this and how do you fix it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — Redis restarts, or thousands of keys expire in the same second. What happens and how do you prevent it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q6 — Redis is down or slow. What should a Cache-Aside read path do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — One key receives 50k reads per second, or one value is several megabytes. Why are these problems and what do you do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q8 — You add a local in-process cache in front of Redis. How do you invalidate it across instances? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — Scenario: an admin changes a product price; some users still see the old price for up to an hour. Walk me through it. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — In Cache-Aside, why delete the key on write instead of updating it, and in which order relative to the DB write?
+- <Badge type="warning" text="Important" /> Q2 — Even with "update DB, then delete" a stale value can end up cached. How, and how do you bound it?
+- <Badge type="danger" text="Must-know" /> Q3 — What is a cache stampede and how do you stop it when the app runs on PHP-FPM?
+- <Badge type="warning" text="Important" /> Q4 — Requests keep asking for ids that do not exist, and each one reaches the database. What is this and how do you fix it?
+- <Badge type="warning" text="Important" /> Q5 — Redis restarts, or thousands of keys expire in the same second. What happens and how do you prevent it?
+- <Badge type="danger" text="Must-know" /> Q6 — Redis is down or slow. What should a Cache-Aside read path do?
+- <Badge type="info" text="Good to know" /> Q7 — One key receives 50k reads per second, or one value is several megabytes. Why are these problems and what do you do?
+- <Badge type="info" text="Good to know" /> Q8 — You add a local in-process cache in front of Redis. How do you invalidate it across instances?
+- <Badge type="warning" text="Important" /> Q9 — Scenario: an admin changes a product price; some users still see the old price for up to an hour. Walk me through it.
 
 ## System Architecture
 
 ### System Design & Distributed Systems
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 18 questions
+Self-study · 18 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">11.1 — The CAP theorem and PACELC? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">11.2 — Replication models? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">11.3 — Consistency models? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">11.4 — Caching strategies and cache invalidation? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">11.5 — Rate limiting? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">11.6 — Consistent hashing? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">11.7 — Consensus, Raft and quorum? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">11.8 — Generating unique IDs? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">11.9 — Scalability and back-of-envelope estimation? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">11.10 — Time, ordering and the distributed fallacies? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">11.11 — Probabilistic data structures? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">11.12 — Read and write quorums (`R + W > N`) and tunable consistency? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">11.13 — How do you tame hot keys and the thundering herd? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">11.14 — Multi-region: active-passive or active-active? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">11.15 — What is a CRDT and why is last-write-wins dangerous? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">11.16 — How do you hunt for SPOFs? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">11.17 — How do gossip protocols and failure detection work? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">11.18 — Two Generals and FLP in one breath? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> 11.1 — The CAP theorem and PACELC?
+- <Badge type="danger" text="Must-know" /> 11.2 — Replication models?
+- <Badge type="warning" text="Important" /> 11.3 — Consistency models?
+- <Badge type="danger" text="Must-know" /> 11.4 — Caching strategies and cache invalidation?
+- <Badge type="danger" text="Must-know" /> 11.5 — Rate limiting?
+- <Badge type="warning" text="Important" /> 11.6 — Consistent hashing?
+- <Badge type="warning" text="Important" /> 11.7 — Consensus, Raft and quorum?
+- <Badge type="warning" text="Important" /> 11.8 — Generating unique IDs?
+- <Badge type="danger" text="Must-know" /> 11.9 — Scalability and back-of-envelope estimation?
+- <Badge type="warning" text="Important" /> 11.10 — Time, ordering and the distributed fallacies?
+- <Badge type="info" text="Good to know" /> 11.11 — Probabilistic data structures?
+- <Badge type="warning" text="Important" /> 11.12 — Read and write quorums (`R + W > N`) and tunable consistency?
+- <Badge type="danger" text="Must-know" /> 11.13 — How do you tame hot keys and the thundering herd?
+- <Badge type="warning" text="Important" /> 11.14 — Multi-region: active-passive or active-active?
+- <Badge type="info" text="Good to know" /> 11.15 — What is a CRDT and why is last-write-wins dangerous?
+- <Badge type="warning" text="Important" /> 11.16 — How do you hunt for SPOFs?
+- <Badge type="info" text="Good to know" /> 11.17 — How do gossip protocols and failure detection work?
+- <Badge type="info" text="Good to know" /> 11.18 — Two Generals and FLP in one breath?
 
 ### Microservices & Resilience
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 16 questions
+Self-study · 16 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">10.1 — Saga (Choreography and Orchestration)? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">10.2 — 2PC or Saga? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">10.3 — Circuit Breaker? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">10.4 — Timeout, Retry, Backoff, Bulkhead and Load Shedding? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">10.5 — API Gateway: role, contract and boundary of responsibility? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">10.6 — Service Discovery and Service Mesh? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">10.7 — Database per Service? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">10.8 — Strangler Fig and Anti-Corruption Layer? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">10.9 — API versioning and contract testing? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">10.10 — Where and how do you break up a monolith? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">10.11 — What are the symptoms of a distributed monolith? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">10.12 — What is a retry storm and how does a retry budget stop it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">10.13 — What is the difference between liveness, readiness and startup probes? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">10.14 — Graceful shutdown and connection draining? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">10.15 — How do correlation IDs and distributed tracing propagate between services? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">10.16 — What is a backward-compatible deploy order (expand/contract)? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> 10.1 — Saga (Choreography and Orchestration)?
+- <Badge type="danger" text="Must-know" /> 10.2 — 2PC or Saga?
+- <Badge type="danger" text="Must-know" /> 10.3 — Circuit Breaker?
+- <Badge type="danger" text="Must-know" /> 10.4 — Timeout, Retry, Backoff, Bulkhead and Load Shedding?
+- <Badge type="warning" text="Important" /> 10.5 — API Gateway: role, contract and boundary of responsibility?
+- <Badge type="info" text="Good to know" /> 10.6 — Service Discovery and Service Mesh?
+- <Badge type="danger" text="Must-know" /> 10.7 — Database per Service?
+- <Badge type="warning" text="Important" /> 10.8 — Strangler Fig and Anti-Corruption Layer?
+- <Badge type="warning" text="Important" /> 10.9 — API versioning and contract testing?
+- <Badge type="warning" text="Important" /> 10.10 — Where and how do you break up a monolith?
+- <Badge type="info" text="Good to know" /> 10.11 — What are the symptoms of a distributed monolith?
+- <Badge type="warning" text="Important" /> 10.12 — What is a retry storm and how does a retry budget stop it?
+- <Badge type="danger" text="Must-know" /> 10.13 — What is the difference between liveness, readiness and startup probes?
+- <Badge type="warning" text="Important" /> 10.14 — Graceful shutdown and connection draining?
+- <Badge type="info" text="Good to know" /> 10.15 — How do correlation IDs and distributed tracing propagate between services?
+- <Badge type="warning" text="Important" /> 10.16 — What is a backward-compatible deploy order (expand/contract)?
 
 ### Fallacies of Distributed Computing & PACELC
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 8 questions
+Self-study · 8 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Which three of the eight fallacies hurt a checkout flow the most, and what control answers each? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — What does PACELC add to CAP, and where do common systems land? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — A call times out. What do you actually know about what happened on the other side? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — How do you propagate a deadline across services, and what breaks without it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — Three layers each retry three times. How bad is it, and how do you cap retries? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q6 — "Clocks are in sync" is sometimes called the ninth fallacy. Where does it bite? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — What do latency and transport really cost? Give numbers you would use in a design review. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — After moving one service to another region, checkout p99 went from 180 ms to 1.4 s with no errors. Walk through it. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Which three of the eight fallacies hurt a checkout flow the most, and what control answers each?
+- <Badge type="danger" text="Must-know" /> Q2 — What does PACELC add to CAP, and where do common systems land?
+- <Badge type="danger" text="Must-know" /> Q3 — A call times out. What do you actually know about what happened on the other side?
+- <Badge type="warning" text="Important" /> Q4 — How do you propagate a deadline across services, and what breaks without it?
+- <Badge type="warning" text="Important" /> Q5 — Three layers each retry three times. How bad is it, and how do you cap retries?
+- <Badge type="info" text="Good to know" /> Q6 — "Clocks are in sync" is sometimes called the ninth fallacy. Where does it bite?
+- <Badge type="info" text="Good to know" /> Q7 — What do latency and transport really cost? Give numbers you would use in a design review.
+- <Badge type="warning" text="Important" /> Q8 — After moving one service to another region, checkout p99 went from 180 ms to 1.4 s with no errors. Walk through it.
 
 ### CAP Theorem
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — State CAP precisely. Why is "pick two out of three" misleading? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Is Postgres with one primary and asynchronous read replicas CP or AP? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q3 — How is the C in CAP different from the C in ACID, and from serializability? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — Which Kafka settings move it between consistency and availability? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — In a Dynamo-style store with N=3, what do W and R buy you, and why is `R + W > N` still not strong consistency? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q6 — How does the minority side of a consensus cluster behave during a partition, and can a stale leader still serve reads? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q7 — Design the consistency of a ticket-booking system: what is CP, what is AP, and how is each built? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — Redis with Sentinel holds stock counters. A partition isolates the master together with some application servers. What happens? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q9 — If you choose AP, how do you merge diverged data afterwards? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — State CAP precisely. Why is "pick two out of three" misleading?
+- <Badge type="danger" text="Must-know" /> Q2 — Is Postgres with one primary and asynchronous read replicas CP or AP?
+- <Badge type="warning" text="Important" /> Q3 — How is the C in CAP different from the C in ACID, and from serializability?
+- <Badge type="warning" text="Important" /> Q4 — Which Kafka settings move it between consistency and availability?
+- <Badge type="warning" text="Important" /> Q5 — In a Dynamo-style store with N=3, what do W and R buy you, and why is `R + W > N` still not strong consistency?
+- <Badge type="info" text="Good to know" /> Q6 — How does the minority side of a consensus cluster behave during a partition, and can a stale leader still serve reads?
+- <Badge type="danger" text="Must-know" /> Q7 — Design the consistency of a ticket-booking system: what is CP, what is AP, and how is each built?
+- <Badge type="warning" text="Important" /> Q8 — Redis with Sentinel holds stock counters. A partition isolates the master together with some application servers. What happens?
+- <Badge type="info" text="Good to know" /> Q9 — If you choose AP, how do you merge diverged data afterwards?
 
 ### Replication
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — With async, semi-sync and fully sync replication, what does the client's "commit OK" actually guarantee? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — How do you give a user read-your-writes when reads go to replicas? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q3 — How do you measure replication lag in Postgres, and what do you alert on? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — How does automatic failover avoid split-brain in practice (for example with Patroni)? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — Lag is normally 50 ms and sometimes jumps to minutes. What are the usual causes? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q6 — You enable one synchronous standby and it goes down. What happens to writes? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — When is multi-leader replication justified, and how do you keep conflicts manageable? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — Why is a replica not a backup? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — The primary's disk dies while the async replica is 2 s behind. Walk through the failover and the clean-up. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — With async, semi-sync and fully sync replication, what does the client's "commit OK" actually guarantee?
+- <Badge type="danger" text="Must-know" /> Q2 — How do you give a user read-your-writes when reads go to replicas?
+- <Badge type="warning" text="Important" /> Q3 — How do you measure replication lag in Postgres, and what do you alert on?
+- <Badge type="danger" text="Must-know" /> Q4 — How does automatic failover avoid split-brain in practice (for example with Patroni)?
+- <Badge type="warning" text="Important" /> Q5 — Lag is normally 50 ms and sometimes jumps to minutes. What are the usual causes?
+- <Badge type="info" text="Good to know" /> Q6 — You enable one synchronous standby and it goes down. What happens to writes?
+- <Badge type="info" text="Good to know" /> Q7 — When is multi-leader replication justified, and how do you keep conflicts manageable?
+- <Badge type="warning" text="Important" /> Q8 — Why is a replica not a backup?
+- <Badge type="warning" text="Important" /> Q9 — The primary's disk dies while the async replica is 2 s behind. Walk through the failover and the clean-up.
 
 ### Resilience Patterns
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — The client budget for checkout is 400 ms across Pricing, Inventory, Fraud and Pay. How do you assign timeouts? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — When is a retry safe, and why does backoff need jitter? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — What should trip a circuit breaker, and what goes wrong in the half-open state? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — Fail-open or fail-closed: how do you decide, with examples? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — How do you implement a bulkhead in Go and in a PHP/Laravel stack? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — Load shedding, backpressure and rate limiting: what is the difference and where does each belong? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — What is a hedged request and when is it worth it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — Inventory had a 30-second slowdown; ten minutes later it is still down although the original cause is gone. Explain and fix. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q9 — Which timeouts do you set on PostgreSQL itself, and why are client timeouts not enough? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — The client budget for checkout is 400 ms across Pricing, Inventory, Fraud and Pay. How do you assign timeouts?
+- <Badge type="danger" text="Must-know" /> Q2 — When is a retry safe, and why does backoff need jitter?
+- <Badge type="danger" text="Must-know" /> Q3 — What should trip a circuit breaker, and what goes wrong in the half-open state?
+- <Badge type="warning" text="Important" /> Q4 — Fail-open or fail-closed: how do you decide, with examples?
+- <Badge type="warning" text="Important" /> Q5 — How do you implement a bulkhead in Go and in a PHP/Laravel stack?
+- <Badge type="warning" text="Important" /> Q6 — Load shedding, backpressure and rate limiting: what is the difference and where does each belong?
+- <Badge type="info" text="Good to know" /> Q7 — What is a hedged request and when is it worth it?
+- <Badge type="warning" text="Important" /> Q8 — Inventory had a 30-second slowdown; ten minutes later it is still down although the original cause is gone. Explain and fix.
+- <Badge type="info" text="Good to know" /> Q9 — Which timeouts do you set on PostgreSQL itself, and why are client timeouts not enough?
 
 ### API Gateway
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 8 questions
+Self-study · 8 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Load balancer, reverse proxy, API gateway, service mesh: what is each one responsible for? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — The gateway validates the token. How does a backend service learn who the user is, and why is that step dangerous? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — How do you rate-limit at the gateway: what key, what algorithm, and where do the counters live? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — A client reports 502, 503 and 504 from the gateway. What does each tell you during an incident? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — The gateway is in front of everything. How do you keep it from becoming the outage? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q6 — What is safe to cache at the gateway, and how do personalized responses leak? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — What changes at the gateway for WebSocket, SSE and gRPC streaming? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — Design the edge for 12 microservices serving a web app, mobile apps and partner integrations. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Load balancer, reverse proxy, API gateway, service mesh: what is each one responsible for?
+- <Badge type="danger" text="Must-know" /> Q2 — The gateway validates the token. How does a backend service learn who the user is, and why is that step dangerous?
+- <Badge type="danger" text="Must-know" /> Q3 — How do you rate-limit at the gateway: what key, what algorithm, and where do the counters live?
+- <Badge type="warning" text="Important" /> Q4 — A client reports 502, 503 and 504 from the gateway. What does each tell you during an incident?
+- <Badge type="warning" text="Important" /> Q5 — The gateway is in front of everything. How do you keep it from becoming the outage?
+- <Badge type="info" text="Good to know" /> Q6 — What is safe to cache at the gateway, and how do personalized responses leak?
+- <Badge type="info" text="Good to know" /> Q7 — What changes at the gateway for WebSocket, SSE and gRPC streaming?
+- <Badge type="warning" text="Important" /> Q8 — Design the edge for 12 microservices serving a web app, mobile apps and partner integrations.
 
 ### 1. API gateway: contracts and coordination
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 8 questions
+Self-study · 8 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — A request reaches the notification API with a valid client certificate and a valid token. What must the service still check, and how do you prove it does? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Why does the page use a 4 s → 3 s → 2 s deadline chain, and what happens when the budgets are inverted? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — A `POST /v1/workflows` times out at the gateway. Can the gateway or the caller retry it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — The example opens an `httpx.AsyncClient` inside the handler. What does that cost under load, and how do you size the pool properly? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — You set a rate limit of 100 requests/second at the gateway and run three gateway replicas. What is the real limit, and which limits belong elsewhere? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — How do you verify that a forged `X-Forwarded-For` or identity header gives a caller nothing? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — The delivery service is down but the CRM answers. How do you return a partial summary without lying to the admin? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — After a deployment the admin dashboard returns `504` for about 5% of requests. Walk through the diagnosis. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — A request reaches the notification API with a valid client certificate and a valid token. What must the service still check, and how do you prove it does?
+- <Badge type="danger" text="Must-know" /> Q2 — Why does the page use a 4 s → 3 s → 2 s deadline chain, and what happens when the budgets are inverted?
+- <Badge type="danger" text="Must-know" /> Q3 — A `POST /v1/workflows` times out at the gateway. Can the gateway or the caller retry it?
+- <Badge type="warning" text="Important" /> Q4 — The example opens an `httpx.AsyncClient` inside the handler. What does that cost under load, and how do you size the pool properly?
+- <Badge type="warning" text="Important" /> Q5 — You set a rate limit of 100 requests/second at the gateway and run three gateway replicas. What is the real limit, and which limits belong elsewhere?
+- <Badge type="warning" text="Important" /> Q6 — How do you verify that a forged `X-Forwarded-For` or identity header gives a caller nothing?
+- <Badge type="info" text="Good to know" /> Q7 — The delivery service is down but the CRM answers. How do you return a partial summary without lying to the admin?
+- <Badge type="warning" text="Important" /> Q8 — After a deployment the admin dashboard returns `504` for about 5% of requests. Walk through the diagnosis.
 
 ## Security
 
 ### Security
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 21 questions
+Self-study · 21 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">12.1 — OWASP Top 10:2025? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">12.2 — SQL Injection? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">12.3 — XSS and CSRF? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">12.4 — Authentication, Authorization and IDOR? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">12.5 — Session or JWT? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">12.6 — JWT and JWKS: issuer, keys and rotation? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">12.7 — Site-to-site mTLS? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">12.8 — OAuth2 and OIDC? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">12.9 — Storing passwords? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">12.10 — SSRF? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">12.11 — Supply chain and secrets? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">12.12 — Applied cryptography? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">12.13 — PHP- and Go-specific points? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">12.14 — 2FA, CORS, safe logging and zero trust? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">12.15 — Defending against brute force and credential stuffing? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">12.16 — File upload security? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">12.17 — What is mass assignment and how do you prevent it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">12.18 — How do refresh-token rotation and token revocation work? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">12.19 — How do you verify a webhook signature? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">12.20 — Timing attacks and constant-time comparison? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">12.21 — Race conditions (TOCTOU) as a security bug? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> 12.1 — OWASP Top 10:2025?
+- <Badge type="danger" text="Must-know" /> 12.2 — SQL Injection?
+- <Badge type="danger" text="Must-know" /> 12.3 — XSS and CSRF?
+- <Badge type="danger" text="Must-know" /> 12.4 — Authentication, Authorization and IDOR?
+- <Badge type="danger" text="Must-know" /> 12.5 — Session or JWT?
+- <Badge type="warning" text="Important" /> 12.6 — JWT and JWKS: issuer, keys and rotation?
+- <Badge type="info" text="Good to know" /> 12.7 — Site-to-site mTLS?
+- <Badge type="warning" text="Important" /> 12.8 — OAuth2 and OIDC?
+- <Badge type="danger" text="Must-know" /> 12.9 — Storing passwords?
+- <Badge type="warning" text="Important" /> 12.10 — SSRF?
+- <Badge type="warning" text="Important" /> 12.11 — Supply chain and secrets?
+- <Badge type="warning" text="Important" /> 12.12 — Applied cryptography?
+- <Badge type="info" text="Good to know" /> 12.13 — PHP- and Go-specific points?
+- <Badge type="info" text="Good to know" /> 12.14 — 2FA, CORS, safe logging and zero trust?
+- <Badge type="warning" text="Important" /> 12.15 — Defending against brute force and credential stuffing?
+- <Badge type="warning" text="Important" /> 12.16 — File upload security?
+- <Badge type="warning" text="Important" /> 12.17 — What is mass assignment and how do you prevent it?
+- <Badge type="danger" text="Must-know" /> 12.18 — How do refresh-token rotation and token revocation work?
+- <Badge type="warning" text="Important" /> 12.19 — How do you verify a webhook signature?
+- <Badge type="info" text="Good to know" /> 12.20 — Timing attacks and constant-time comparison?
+- <Badge type="info" text="Good to know" /> 12.21 — Race conditions (TOCTOU) as a security bug?
 
 ### 4. JWT, JWKS, and authorization
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 8 questions
+Self-study · 8 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — The API answers 401, 403 or 503 for a token problem. What does each mean for the caller, and how do you verify the mapping? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Walk through a planned signing-key rotation with concrete timings. What breaks if the issuer starts signing with the new key first? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — The issuer's JWKS endpoint is unreachable for 20 minutes. What happens to API requests with the page's configuration, and what would you change? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q4 — An attacker sends thousands of tokens with random `kid` values. What happens in the example verifier, and how do you bound it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — The same issuer signs ID tokens for the admin browser login and access tokens for other APIs. Which checks stop those tokens from working on the notification API? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — Why does the verifier fix `algorithms=&#91;"RS256"&#93;` and ignore `jku`/`x5u`? Describe the attacks this prevents. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — A token must stop working before its `exp`. What are your options, separately for one stolen token and for a compromised signing key? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — After a planned rotation, about 5% of requests get `401` for a few minutes, only on some instances. Walk through the diagnosis. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — The API answers 401, 403 or 503 for a token problem. What does each mean for the caller, and how do you verify the mapping?
+- <Badge type="danger" text="Must-know" /> Q2 — Walk through a planned signing-key rotation with concrete timings. What breaks if the issuer starts signing with the new key first?
+- <Badge type="danger" text="Must-know" /> Q3 — The issuer's JWKS endpoint is unreachable for 20 minutes. What happens to API requests with the page's configuration, and what would you change?
+- <Badge type="info" text="Good to know" /> Q4 — An attacker sends thousands of tokens with random `kid` values. What happens in the example verifier, and how do you bound it?
+- <Badge type="warning" text="Important" /> Q5 — The same issuer signs ID tokens for the admin browser login and access tokens for other APIs. Which checks stop those tokens from working on the notification API?
+- <Badge type="warning" text="Important" /> Q6 — Why does the verifier fix `algorithms=&#91;"RS256"&#93;` and ignore `jku`/`x5u`? Describe the attacks this prevents.
+- <Badge type="info" text="Good to know" /> Q7 — A token must stop working before its `exp`. What are your options, separately for one stolen token and for a compromised signing key?
+- <Badge type="warning" text="Important" /> Q8 — After a planned rotation, about 5% of requests get `401` for a few minutes, only on some instances. Walk through the diagnosis.
 
 ### 3. Site-to-site mutual TLS
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 8 questions
+Self-study · 8 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — The Espo host holds `server-ca.pem`, `espo.pem` and `espo-key.pem`; Traefik holds `callers-ca.pem`. What does each file prove, and which of them is secret? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — A caller reports "SSL error" against `notify.internal.example.test`. How do you find out which side rejected which certificate? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — The callers CA must be replaced. Walk through a rotation with no downtime, and say what goes wrong if you do the steps in a different order. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — `espo-key.pem` has leaked. What do you do, and why is "we revoke the certificate" not yet an answer? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — Traefik terminates TLS. How does the application learn which certificate the caller used, and what makes that information trustworthy? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q6 — Espo's access token is stolen from a log. Can it be used from another site that also has a valid certificate? How do you close that? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — How do you make sure a certificate never expires unnoticed? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q8 — A caller gets a hostname mismatch and proposes `CURLOPT_SSL_VERIFYHOST => 0` (or `insecureSkipVerify`). Why is that wrong, and what is the real fix? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — The Espo host holds `server-ca.pem`, `espo.pem` and `espo-key.pem`; Traefik holds `callers-ca.pem`. What does each file prove, and which of them is secret?
+- <Badge type="danger" text="Must-know" /> Q2 — A caller reports "SSL error" against `notify.internal.example.test`. How do you find out which side rejected which certificate?
+- <Badge type="danger" text="Must-know" /> Q3 — The callers CA must be replaced. Walk through a rotation with no downtime, and say what goes wrong if you do the steps in a different order.
+- <Badge type="warning" text="Important" /> Q4 — `espo-key.pem` has leaked. What do you do, and why is "we revoke the certificate" not yet an answer?
+- <Badge type="warning" text="Important" /> Q5 — Traefik terminates TLS. How does the application learn which certificate the caller used, and what makes that information trustworthy?
+- <Badge type="info" text="Good to know" /> Q6 — Espo's access token is stolen from a log. Can it be used from another site that also has a valid certificate? How do you close that?
+- <Badge type="warning" text="Important" /> Q7 — How do you make sure a certificate never expires unnoticed?
+- <Badge type="info" text="Good to know" /> Q8 — A caller gets a hostname mismatch and proposes `CURLOPT_SSL_VERIFYHOST => 0` (or `insecureSkipVerify`). Why is that wrong, and what is the real fix?
 
 ## Networking
 
 ### IP, subnets, routing, NAT and DNS
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 20 questions
+Self-study · 20 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Which subnet does `10.20.37.200/20` belong to and how many hosts does it have? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — The app is up inside a container and the port is published, but it does not answer from outside. Why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q3 — What are the private ranges and why are overlapping CIDRs between VPCs a problem? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — What is NAT, and how do SNAT, DNAT and PAT differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — How do `connection refused`, `connection timed out` and `no route to host` differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — What does `docker run -p 8080:80` do under the hood, and how does a container reach the internet? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q7 — A database connection breaks with `connection reset` or a timeout after a few idle minutes. Cause and fix? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — What is SNAT port exhaustion and how do you prevent it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — How do public and private subnets differ? What do an internet gateway and a NAT gateway each do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q10 — How do a security group and a NACL differ? What does stateful mean? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q11 — How is a name resolved from start to finish? How do recursive and iterative differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q12 — I changed a DNS record but some users still reach the old server. Why, and what should I have done? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — Why can't you put a CNAME at the zone apex, and what is the workaround? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q14 — Small requests work but large responses hang from behind the VPN. What is going on? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q15 — Why does the server see the load balancer's IP instead of the user's, and how do you obtain the real IP safely? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q16 — What is `169.254.169.254` and why is it a favourite SSRF target? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q17 — What is anycast and how does it differ from GeoDNS? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q18 — How many simultaneous connections can a server hold? Where does `too many open files` come from? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q19 — What are dual stack and Happy Eyeballs, and where does IPv6 break a service? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q20 — How do two users who are both behind NAT connect directly (in a video call, say)? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Which subnet does `10.20.37.200/20` belong to and how many hosts does it have?
+- <Badge type="danger" text="Must-know" /> Q2 — The app is up inside a container and the port is published, but it does not answer from outside. Why?
+- <Badge type="warning" text="Important" /> Q3 — What are the private ranges and why are overlapping CIDRs between VPCs a problem?
+- <Badge type="danger" text="Must-know" /> Q4 — What is NAT, and how do SNAT, DNAT and PAT differ?
+- <Badge type="danger" text="Must-know" /> Q5 — How do `connection refused`, `connection timed out` and `no route to host` differ?
+- <Badge type="warning" text="Important" /> Q6 — What does `docker run -p 8080:80` do under the hood, and how does a container reach the internet?
+- <Badge type="danger" text="Must-know" /> Q7 — A database connection breaks with `connection reset` or a timeout after a few idle minutes. Cause and fix?
+- <Badge type="warning" text="Important" /> Q8 — What is SNAT port exhaustion and how do you prevent it?
+- <Badge type="warning" text="Important" /> Q9 — How do public and private subnets differ? What do an internet gateway and a NAT gateway each do?
+- <Badge type="warning" text="Important" /> Q10 — How do a security group and a NACL differ? What does stateful mean?
+- <Badge type="danger" text="Must-know" /> Q11 — How is a name resolved from start to finish? How do recursive and iterative differ?
+- <Badge type="danger" text="Must-know" /> Q12 — I changed a DNS record but some users still reach the old server. Why, and what should I have done?
+- <Badge type="warning" text="Important" /> Q13 — Why can't you put a CNAME at the zone apex, and what is the workaround?
+- <Badge type="info" text="Good to know" /> Q14 — Small requests work but large responses hang from behind the VPN. What is going on?
+- <Badge type="warning" text="Important" /> Q15 — Why does the server see the load balancer's IP instead of the user's, and how do you obtain the real IP safely?
+- <Badge type="warning" text="Important" /> Q16 — What is `169.254.169.254` and why is it a favourite SSRF target?
+- <Badge type="info" text="Good to know" /> Q17 — What is anycast and how does it differ from GeoDNS?
+- <Badge type="warning" text="Important" /> Q18 — How many simultaneous connections can a server hold? Where does `too many open files` come from?
+- <Badge type="info" text="Good to know" /> Q19 — What are dual stack and Happy Eyeballs, and where does IPv6 break a service?
+- <Badge type="info" text="Good to know" /> Q20 — How do two users who are both behind NAT connect directly (in a video call, say)?
 
 ### TCP, UDP, TLS/SSL, HTTP and HTTPS
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 24 questions
+Self-study · 24 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — How does the TCP three-way handshake work and why are two steps not enough? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — Why is "one `write` not one `read`", and what does that mean for protocol design? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q3 — What is `TIME_WAIT`, why does it exist and when does it cause trouble? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — How do `connection reset by peer`, `broken pipe` and `EOF` differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — There are hundreds of connections in `CLOSE_WAIT` on the server. What does that mean? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q6 — What is Nagle's algorithm and why does it sometimes add a 40 ms delay? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q7 — How do TCP keepalive, an application heartbeat and HTTP keep-alive differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — What is the `listen` backlog? What happens when the accept queue is full, and how is a SYN flood repelled? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — When do you prefer UDP over TCP, and why was QUIC built on UDP? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q10 — How do SSL and TLS differ and which versions are acceptable today? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q11 — How does the TLS 1.3 handshake differ from TLS 1.2, and what is forward secrecy? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q12 — How does a client validate the server's certificate? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q13 — The site opens in a browser but `curl`, Go and PHP report a certificate error. Why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q14 — Why is `InsecureSkipVerify: true` or `CURLOPT_SSL_VERIFYPEER => false` never the solution? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q15 — What is 0-RTT in TLS 1.3 and why is it dangerous? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q16 — What are SNI and ALPN and what problem does each solve? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q17 — What exactly does HTTPS hide and what does it not? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q18 — How do `301`, `302`, `303`, `307` and `308` differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q19 — How do `401` and `403` differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q20 — How do `Content-Length` and `Transfer-Encoding: chunked` differ, and what is request smuggling? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q21 — What did HTTP/2 multiplexing solve, what remained, and why does gRPC balance badly behind a layer-4 LB? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q22 — You see sporadic, rare `502`s between the LB and a service that are unrelated to load. Likely cause? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q23 — What must you always configure on a Go HTTP client, and why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q24 — What is certificate pinning and when is it worth it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — How does the TCP three-way handshake work and why are two steps not enough?
+- <Badge type="danger" text="Must-know" /> Q2 — Why is "one `write` not one `read`", and what does that mean for protocol design?
+- <Badge type="warning" text="Important" /> Q3 — What is `TIME_WAIT`, why does it exist and when does it cause trouble?
+- <Badge type="danger" text="Must-know" /> Q4 — How do `connection reset by peer`, `broken pipe` and `EOF` differ?
+- <Badge type="warning" text="Important" /> Q5 — There are hundreds of connections in `CLOSE_WAIT` on the server. What does that mean?
+- <Badge type="info" text="Good to know" /> Q6 — What is Nagle's algorithm and why does it sometimes add a 40 ms delay?
+- <Badge type="danger" text="Must-know" /> Q7 — How do TCP keepalive, an application heartbeat and HTTP keep-alive differ?
+- <Badge type="warning" text="Important" /> Q8 — What is the `listen` backlog? What happens when the accept queue is full, and how is a SYN flood repelled?
+- <Badge type="warning" text="Important" /> Q9 — When do you prefer UDP over TCP, and why was QUIC built on UDP?
+- <Badge type="danger" text="Must-know" /> Q10 — How do SSL and TLS differ and which versions are acceptable today?
+- <Badge type="warning" text="Important" /> Q11 — How does the TLS 1.3 handshake differ from TLS 1.2, and what is forward secrecy?
+- <Badge type="danger" text="Must-know" /> Q12 — How does a client validate the server's certificate?
+- <Badge type="danger" text="Must-know" /> Q13 — The site opens in a browser but `curl`, Go and PHP report a certificate error. Why?
+- <Badge type="warning" text="Important" /> Q14 — Why is `InsecureSkipVerify: true` or `CURLOPT_SSL_VERIFYPEER => false` never the solution?
+- <Badge type="info" text="Good to know" /> Q15 — What is 0-RTT in TLS 1.3 and why is it dangerous?
+- <Badge type="warning" text="Important" /> Q16 — What are SNI and ALPN and what problem does each solve?
+- <Badge type="warning" text="Important" /> Q17 — What exactly does HTTPS hide and what does it not?
+- <Badge type="warning" text="Important" /> Q18 — How do `301`, `302`, `303`, `307` and `308` differ?
+- <Badge type="danger" text="Must-know" /> Q19 — How do `401` and `403` differ?
+- <Badge type="info" text="Good to know" /> Q20 — How do `Content-Length` and `Transfer-Encoding: chunked` differ, and what is request smuggling?
+- <Badge type="warning" text="Important" /> Q21 — What did HTTP/2 multiplexing solve, what remained, and why does gRPC balance badly behind a layer-4 LB?
+- <Badge type="danger" text="Must-know" /> Q22 — You see sporadic, rare `502`s between the LB and a service that are unrelated to load. Likely cause?
+- <Badge type="warning" text="Important" /> Q23 — What must you always configure on a Go HTTP client, and why?
+- <Badge type="info" text="Good to know" /> Q24 — What is certificate pinning and when is it worth it?
 
 ### Telnet, SSH and the network debugging toolbox
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 20 questions
+Self-study · 20 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — How do Telnet and SSH differ, and why did we abandon Telnet for remote login? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — `telnet host 5432` has three possible outcomes; what does each tell you? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q3 — What are the steps of an SSH connection from `ssh host` to the prompt? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — In public-key authentication, is the private key sent to the server? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — You see `REMOTE HOST IDENTIFICATION HAS CHANGED`; what do you do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — SSH and TLS both encrypt; what is the difference? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — Which key type should I generate, and why are DSA and `ssh-rsa` gone? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — What is the risk of agent forwarding and how does `ProxyJump` solve it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q9 — What is the difference between `-L`, `-R` and `-D`? Which one reaches a private database from a laptop? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q10 — You get `Permission denied (publickey)`; what do you check, step by step? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q11 — An SSH session drops with `Broken pipe` after a few idle minutes; why, and how do you fix it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q12 — When do you use `scp`, `sftp` and `rsync`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q13 — What problem do SSH certificates solve? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q14 — How do you harden an internet-facing SSH server? Does changing the port help? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q15 — Why do we not run `sshd` in containers, and what do we have instead? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q16 — `ping` gets no reply; is the server down? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q17 — A request is slow; how do you find out where the time went? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q18 — Inside a tiny container there is no `telnet`, `nc` or `curl`; how do you test a port? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q19 — When do you reach for `tcpdump`, and what does an `RST` in a capture tell you? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q20 — Why is `curl -k` a bad habit, and how do you test a new server before switching DNS? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — How do Telnet and SSH differ, and why did we abandon Telnet for remote login?
+- <Badge type="danger" text="Must-know" /> Q2 — `telnet host 5432` has three possible outcomes; what does each tell you?
+- <Badge type="warning" text="Important" /> Q3 — What are the steps of an SSH connection from `ssh host` to the prompt?
+- <Badge type="danger" text="Must-know" /> Q4 — In public-key authentication, is the private key sent to the server?
+- <Badge type="danger" text="Must-know" /> Q5 — You see `REMOTE HOST IDENTIFICATION HAS CHANGED`; what do you do?
+- <Badge type="warning" text="Important" /> Q6 — SSH and TLS both encrypt; what is the difference?
+- <Badge type="warning" text="Important" /> Q7 — Which key type should I generate, and why are DSA and `ssh-rsa` gone?
+- <Badge type="warning" text="Important" /> Q8 — What is the risk of agent forwarding and how does `ProxyJump` solve it?
+- <Badge type="danger" text="Must-know" /> Q9 — What is the difference between `-L`, `-R` and `-D`? Which one reaches a private database from a laptop?
+- <Badge type="danger" text="Must-know" /> Q10 — You get `Permission denied (publickey)`; what do you check, step by step?
+- <Badge type="warning" text="Important" /> Q11 — An SSH session drops with `Broken pipe` after a few idle minutes; why, and how do you fix it?
+- <Badge type="info" text="Good to know" /> Q12 — When do you use `scp`, `sftp` and `rsync`?
+- <Badge type="info" text="Good to know" /> Q13 — What problem do SSH certificates solve?
+- <Badge type="warning" text="Important" /> Q14 — How do you harden an internet-facing SSH server? Does changing the port help?
+- <Badge type="warning" text="Important" /> Q15 — Why do we not run `sshd` in containers, and what do we have instead?
+- <Badge type="danger" text="Must-know" /> Q16 — `ping` gets no reply; is the server down?
+- <Badge type="danger" text="Must-know" /> Q17 — A request is slow; how do you find out where the time went?
+- <Badge type="info" text="Good to know" /> Q18 — Inside a tiny container there is no `telnet`, `nc` or `curl`; how do you test a port?
+- <Badge type="info" text="Good to know" /> Q19 — When do you reach for `tcpdump`, and what does an `RST` in a capture tell you?
+- <Badge type="warning" text="Important" /> Q20 — Why is `curl -k` a bad habit, and how do you test a new server before switching DNS?
 
 ### Container and Kubernetes networking for developers
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 24 questions
+Self-study · 24 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — An application in a container cannot reach the database on `localhost`; why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — What is the difference between binding to `0.0.0.0` and `127.0.0.1`? What does `EXPOSE` do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — What does the Kubernetes network model guarantee? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q4 — Why do we not connect to Pod IPs directly, and what does a Service give? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — Compare the Service types; when do you use each? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — What is the difference between `port`, `targetPort`, `nodePort` and `containerPort`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — How is a ClusterIP implemented and why can you not ping it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q8 — You scaled a gRPC service from one to three Pods but the load stays on one; why, and what do you do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — What is `ndots:5` and why does it slow external lookups? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q10 — Now and then a request takes exactly five seconds longer; what do you suspect? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q11 — How do NodePort, LoadBalancer and Ingress relate to each other? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q12 — What does Gateway API improve over Ingress? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q13 — The application sees a Pod or node IP instead of the user's IP; how do you get the real one? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q14 — How do readiness, liveness and startup probes differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q15 — Why do you see 502s during a rolling update and how do you eliminate them? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q16 — How does NetworkPolicy behave by default and what are the traps of default deny? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q17 — What is a CNI and how does overlay differ from native routing? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q18 — What is a headless Service and why does a StatefulSet need one? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q19 — `kubectl get endpointslices` is empty for a Service; what do you check? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q20 — It works with `kubectl port-forward` but not through the ingress; why? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q21 — When is a service mesh needed and when is it overkill? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q22 — A partner wants to allow-list your IP; which IP does the cluster's outbound traffic leave with? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q23 — What does `externalTrafficPolicy: Local` change? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q24 — Average CPU is low but p99 is high with occasional timeouts; what do CPU limits have to do with it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — An application in a container cannot reach the database on `localhost`; why?
+- <Badge type="danger" text="Must-know" /> Q2 — What is the difference between binding to `0.0.0.0` and `127.0.0.1`? What does `EXPOSE` do?
+- <Badge type="danger" text="Must-know" /> Q3 — What does the Kubernetes network model guarantee?
+- <Badge type="danger" text="Must-know" /> Q4 — Why do we not connect to Pod IPs directly, and what does a Service give?
+- <Badge type="danger" text="Must-know" /> Q5 — Compare the Service types; when do you use each?
+- <Badge type="warning" text="Important" /> Q6 — What is the difference between `port`, `targetPort`, `nodePort` and `containerPort`?
+- <Badge type="warning" text="Important" /> Q7 — How is a ClusterIP implemented and why can you not ping it?
+- <Badge type="danger" text="Must-know" /> Q8 — You scaled a gRPC service from one to three Pods but the load stays on one; why, and what do you do?
+- <Badge type="warning" text="Important" /> Q9 — What is `ndots:5` and why does it slow external lookups?
+- <Badge type="info" text="Good to know" /> Q10 — Now and then a request takes exactly five seconds longer; what do you suspect?
+- <Badge type="danger" text="Must-know" /> Q11 — How do NodePort, LoadBalancer and Ingress relate to each other?
+- <Badge type="info" text="Good to know" /> Q12 — What does Gateway API improve over Ingress?
+- <Badge type="warning" text="Important" /> Q13 — The application sees a Pod or node IP instead of the user's IP; how do you get the real one?
+- <Badge type="danger" text="Must-know" /> Q14 — How do readiness, liveness and startup probes differ?
+- <Badge type="danger" text="Must-know" /> Q15 — Why do you see 502s during a rolling update and how do you eliminate them?
+- <Badge type="warning" text="Important" /> Q16 — How does NetworkPolicy behave by default and what are the traps of default deny?
+- <Badge type="info" text="Good to know" /> Q17 — What is a CNI and how does overlay differ from native routing?
+- <Badge type="warning" text="Important" /> Q18 — What is a headless Service and why does a StatefulSet need one?
+- <Badge type="warning" text="Important" /> Q19 — `kubectl get endpointslices` is empty for a Service; what do you check?
+- <Badge type="warning" text="Important" /> Q20 — It works with `kubectl port-forward` but not through the ingress; why?
+- <Badge type="info" text="Good to know" /> Q21 — When is a service mesh needed and when is it overkill?
+- <Badge type="warning" text="Important" /> Q22 — A partner wants to allow-list your IP; which IP does the cluster's outbound traffic leave with?
+- <Badge type="info" text="Good to know" /> Q23 — What does `externalTrafficPolicy: Local` change?
+- <Badge type="info" text="Good to know" /> Q24 — Average CPU is low but p99 is high with occasional timeouts; what do CPU limits have to do with it?
 
 ### Networking
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 18 questions
+Self-study · 18 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">13.1 — What happens when you type a site's address? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">13.2 — TCP or UDP? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">13.3 — HTTP/1.1, HTTP/2 and HTTP/3? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">13.4 — The TLS 1.3 handshake? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">13.5 — DNS? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">13.6 — Layer 4 vs layer 7 load balancing? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">13.7 — REST, gRPC or GraphQL? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">13.8 — WebSocket, SSE or long polling? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">13.9 — CDN and reverse proxy? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">13.10 — C10k and I/O models? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">13.11 — Timeouts and connection reuse? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">13.12 — Which HTTP methods are idempotent, and how do you build a safe retry? How do PUT, PATCH and POST differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">13.13 — How does HTTP caching work end to end? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">13.14 — How exactly do CORS and the preflight work? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">13.15 — How do 502, 503 and 504 differ, and how do you debug each? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">13.16 — How do you arrange timeouts at each hop, and what role do health checks and connection draining play? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">13.17 — What are ephemeral port exhaustion and `TIME_WAIT`, and how do you prevent them? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">13.18 — How far can you trust `X-Forwarded-For`, and how do you get the real client IP? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> 13.1 — What happens when you type a site's address?
+- <Badge type="danger" text="Must-know" /> 13.2 — TCP or UDP?
+- <Badge type="danger" text="Must-know" /> 13.3 — HTTP/1.1, HTTP/2 and HTTP/3?
+- <Badge type="warning" text="Important" /> 13.4 — The TLS 1.3 handshake?
+- <Badge type="warning" text="Important" /> 13.5 — DNS?
+- <Badge type="danger" text="Must-know" /> 13.6 — Layer 4 vs layer 7 load balancing?
+- <Badge type="warning" text="Important" /> 13.7 — REST, gRPC or GraphQL?
+- <Badge type="warning" text="Important" /> 13.8 — WebSocket, SSE or long polling?
+- <Badge type="warning" text="Important" /> 13.9 — CDN and reverse proxy?
+- <Badge type="info" text="Good to know" /> 13.10 — C10k and I/O models?
+- <Badge type="danger" text="Must-know" /> 13.11 — Timeouts and connection reuse?
+- <Badge type="danger" text="Must-know" /> 13.12 — Which HTTP methods are idempotent, and how do you build a safe retry? How do PUT, PATCH and POST differ?
+- <Badge type="warning" text="Important" /> 13.13 — How does HTTP caching work end to end?
+- <Badge type="warning" text="Important" /> 13.14 — How exactly do CORS and the preflight work?
+- <Badge type="danger" text="Must-know" /> 13.15 — How do 502, 503 and 504 differ, and how do you debug each?
+- <Badge type="warning" text="Important" /> 13.16 — How do you arrange timeouts at each hop, and what role do health checks and connection draining play?
+- <Badge type="info" text="Good to know" /> 13.17 — What are ephemeral port exhaustion and `TIME_WAIT`, and how do you prevent them?
+- <Badge type="info" text="Good to know" /> 13.18 — How far can you trust `X-Forwarded-For`, and how do you get the real client IP?
 
 ## Languages
 
 ### The Go Language
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 21 questions
+Self-study · 21 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">14.1 — Goroutines and the scheduler? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">14.2 — Channel behaviour? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">14.3 — Mutex or channel? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">14.4 — Data race? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">14.5 — context? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">14.6 — Goroutine leaks? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">14.7 — The garbage collector? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">14.8 — Escape analysis? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">14.9 — Slice, map and string? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">14.10 — Interfaces and the nil trap? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">14.11 — Errors, defer, panic? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">14.12 — Generics and changes across versions? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">14.13 — Profiling? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">14.14 — A production-ready HTTP server? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">14.15 — Value or pointer receiver? What do method sets have to do with satisfying an interface? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">14.16 — How does struct embedding differ from inheritance? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">14.17 — `sync.WaitGroup` or `errgroup`? When do you use `sync.Once`, `sync.Pool` and `sync.Map`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">14.18 — How does `select` with a timeout and `default` work, and what are its traps? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">14.19 — When is `defer` evaluated, when does it run, and what does it cost? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">14.20 — What are the connection pool pitfalls in `database/sql`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">14.21 — What are the costs and traps of converting between `string`, `&#91;&#93;byte` and `rune`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> 14.1 — Goroutines and the scheduler?
+- <Badge type="danger" text="Must-know" /> 14.2 — Channel behaviour?
+- <Badge type="danger" text="Must-know" /> 14.3 — Mutex or channel?
+- <Badge type="danger" text="Must-know" /> 14.4 — Data race?
+- <Badge type="danger" text="Must-know" /> 14.5 — context?
+- <Badge type="warning" text="Important" /> 14.6 — Goroutine leaks?
+- <Badge type="warning" text="Important" /> 14.7 — The garbage collector?
+- <Badge type="info" text="Good to know" /> 14.8 — Escape analysis?
+- <Badge type="danger" text="Must-know" /> 14.9 — Slice, map and string?
+- <Badge type="danger" text="Must-know" /> 14.10 — Interfaces and the nil trap?
+- <Badge type="warning" text="Important" /> 14.11 — Errors, defer, panic?
+- <Badge type="info" text="Good to know" /> 14.12 — Generics and changes across versions?
+- <Badge type="warning" text="Important" /> 14.13 — Profiling?
+- <Badge type="warning" text="Important" /> 14.14 — A production-ready HTTP server?
+- <Badge type="danger" text="Must-know" /> 14.15 — Value or pointer receiver? What do method sets have to do with satisfying an interface?
+- <Badge type="info" text="Good to know" /> 14.16 — How does struct embedding differ from inheritance?
+- <Badge type="warning" text="Important" /> 14.17 — `sync.WaitGroup` or `errgroup`? When do you use `sync.Once`, `sync.Pool` and `sync.Map`?
+- <Badge type="warning" text="Important" /> 14.18 — How does `select` with a timeout and `default` work, and what are its traps?
+- <Badge type="warning" text="Important" /> 14.19 — When is `defer` evaluated, when does it run, and what does it cost?
+- <Badge type="warning" text="Important" /> 14.20 — What are the connection pool pitfalls in `database/sql`?
+- <Badge type="info" text="Good to know" /> 14.21 — What are the costs and traps of converting between `string`, `&#91;&#93;byte` and `rune`?
 
 ### The PHP Language
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 17 questions
+Self-study · 17 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">15.1 — The request lifecycle and PHP-FPM? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">15.2 — OPcache, preload and JIT? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">15.3 — Memory management? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">15.4 — The type system and 8.x features? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">15.5 — Long-running runtimes (Octane, FrankenPHP, RoadRunner, Swoole)? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">15.6 — Generators and Fibers? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">15.7 — Composer and the PSRs? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">15.8 — Inside Laravel and Symfony? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">15.9 — OOP, sessions and errors? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">15.10 — PHP or Go? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">15.11 — How do `==` and `===` differ, and where does type juggling become dangerous? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">15.12 — How do you size `pm.max_children`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">15.13 — What is the N+1 problem in Eloquent, and how does eager loading solve it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">15.14 — Why do queue workers leak memory, and what do `--max-jobs` and similar options do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">15.15 — How does a reference (`&`) differ from an object handle? Is "objects are passed by reference" correct? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">15.16 — How do a closure with `use` and an arrow function differ, and what happens to `$this`? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">15.17 — How do `isset`, `empty` and `is_null` differ? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> 15.1 — The request lifecycle and PHP-FPM?
+- <Badge type="danger" text="Must-know" /> 15.2 — OPcache, preload and JIT?
+- <Badge type="warning" text="Important" /> 15.3 — Memory management?
+- <Badge type="warning" text="Important" /> 15.4 — The type system and 8.x features?
+- <Badge type="danger" text="Must-know" /> 15.5 — Long-running runtimes (Octane, FrankenPHP, RoadRunner, Swoole)?
+- <Badge type="info" text="Good to know" /> 15.6 — Generators and Fibers?
+- <Badge type="warning" text="Important" /> 15.7 — Composer and the PSRs?
+- <Badge type="danger" text="Must-know" /> 15.8 — Inside Laravel and Symfony?
+- <Badge type="warning" text="Important" /> 15.9 — OOP, sessions and errors?
+- <Badge type="info" text="Good to know" /> 15.10 — PHP or Go?
+- <Badge type="danger" text="Must-know" /> 15.11 — How do `==` and `===` differ, and where does type juggling become dangerous?
+- <Badge type="warning" text="Important" /> 15.12 — How do you size `pm.max_children`?
+- <Badge type="danger" text="Must-know" /> 15.13 — What is the N+1 problem in Eloquent, and how does eager loading solve it?
+- <Badge type="warning" text="Important" /> 15.14 — Why do queue workers leak memory, and what do `--max-jobs` and similar options do?
+- <Badge type="warning" text="Important" /> 15.15 — How does a reference (`&`) differ from an object handle? Is "objects are passed by reference" correct?
+- <Badge type="info" text="Good to know" /> 15.16 — How do a closure with `use` and an arrow function differ, and what happens to `$this`?
+- <Badge type="info" text="Good to know" /> 15.17 — How do `isset`, `empty` and `is_null` differ?
 
 ## AI & LLMs
 
 ### AI & LLMs
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 19 questions
+Self-study · 19 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">16.1 — LLM fundamentals? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">16.2 — RAG? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">16.3 — Vector databases and ANN? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">16.4 — Prompt, RAG or fine-tuning? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">16.5 — Reducing hallucination, and evaluation? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">16.6 — Agents, tool calling and MCP? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">16.7 — LLM security? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">16.8 — Production operations and designing a serving system? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">16.9 — Integrating into a backend? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">16.10 — How do you choose the chunk size, and what is the trade-off? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">16.11 — Why does pure vector search fail, and how do hybrid search and reranking help? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">16.12 — A long conversation overflows the context window; what do you do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">16.13 — How do you make LLM output reliable enough for code to consume? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">16.14 — What are the levers for controlling LLM cost? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">16.15 — How do you evaluate a RAG system? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">16.16 — When should you NOT use an LLM? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">16.17 — With non-deterministic output, how do you write tests? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">16.18 — How do you guarantee access control in multi-tenant RAG? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">16.19 — Design a queue-based pipeline for LLM jobs. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> 16.1 — LLM fundamentals?
+- <Badge type="danger" text="Must-know" /> 16.2 — RAG?
+- <Badge type="info" text="Good to know" /> 16.3 — Vector databases and ANN?
+- <Badge type="danger" text="Must-know" /> 16.4 — Prompt, RAG or fine-tuning?
+- <Badge type="warning" text="Important" /> 16.5 — Reducing hallucination, and evaluation?
+- <Badge type="warning" text="Important" /> 16.6 — Agents, tool calling and MCP?
+- <Badge type="danger" text="Must-know" /> 16.7 — LLM security?
+- <Badge type="warning" text="Important" /> 16.8 — Production operations and designing a serving system?
+- <Badge type="warning" text="Important" /> 16.9 — Integrating into a backend?
+- <Badge type="warning" text="Important" /> 16.10 — How do you choose the chunk size, and what is the trade-off?
+- <Badge type="warning" text="Important" /> 16.11 — Why does pure vector search fail, and how do hybrid search and reranking help?
+- <Badge type="warning" text="Important" /> 16.12 — A long conversation overflows the context window; what do you do?
+- <Badge type="danger" text="Must-know" /> 16.13 — How do you make LLM output reliable enough for code to consume?
+- <Badge type="warning" text="Important" /> 16.14 — What are the levers for controlling LLM cost?
+- <Badge type="info" text="Good to know" /> 16.15 — How do you evaluate a RAG system?
+- <Badge type="danger" text="Must-know" /> 16.16 — When should you NOT use an LLM?
+- <Badge type="info" text="Good to know" /> 16.17 — With non-deterministic output, how do you write tests?
+- <Badge type="warning" text="Important" /> 16.18 — How do you guarantee access control in multi-tenant RAG?
+- <Badge type="info" text="Good to know" /> 16.19 — Design a queue-based pipeline for LLM jobs.
 
 ## DevOps & Observability
 
 ### Observability, Delivery & Testing
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 18 questions
+Self-study · 18 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">17.1 — The three pillars of observability? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">17.2 — JSON logs, Sentry and ClickStack? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">17.3 — SLI, SLO, SLA and error budget? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">17.4 — Deployment strategies? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">17.5 — Docker, process roles and Kubernetes? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">17.6 — Traefik on Docker? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">17.7 — Compose profiles and profiling? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">17.8 — Testing strategy and incident management? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">17.9 — Liveness vs readiness vs startup probes? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">17.10 — What is the difference between requests and limits? Where do OOMKilled and CPU throttling come from? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">17.11 — Zero-downtime deploys when the database schema changes (expand/contract)? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">17.12 — What should we alert on, and what not? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">17.13 — What is the high-cardinality problem in metrics? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">17.14 — Trace sampling: head-based or tail-based? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">17.15 — An API's p99 suddenly went up; how do you find the root cause step by step? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">17.16 — Integration tests with real dependencies, contract tests and flaky tests? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">17.17 — How do you design a load test? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">17.18 — Rollback or roll-forward? And the DORA metrics? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> 17.1 — The three pillars of observability?
+- <Badge type="warning" text="Important" /> 17.2 — JSON logs, Sentry and ClickStack?
+- <Badge type="danger" text="Must-know" /> 17.3 — SLI, SLO, SLA and error budget?
+- <Badge type="danger" text="Must-know" /> 17.4 — Deployment strategies?
+- <Badge type="warning" text="Important" /> 17.5 — Docker, process roles and Kubernetes?
+- <Badge type="info" text="Good to know" /> 17.6 — Traefik on Docker?
+- <Badge type="info" text="Good to know" /> 17.7 — Compose profiles and profiling?
+- <Badge type="warning" text="Important" /> 17.8 — Testing strategy and incident management?
+- <Badge type="danger" text="Must-know" /> 17.9 — Liveness vs readiness vs startup probes?
+- <Badge type="danger" text="Must-know" /> 17.10 — What is the difference between requests and limits? Where do OOMKilled and CPU throttling come from?
+- <Badge type="danger" text="Must-know" /> 17.11 — Zero-downtime deploys when the database schema changes (expand/contract)?
+- <Badge type="warning" text="Important" /> 17.12 — What should we alert on, and what not?
+- <Badge type="warning" text="Important" /> 17.13 — What is the high-cardinality problem in metrics?
+- <Badge type="info" text="Good to know" /> 17.14 — Trace sampling: head-based or tail-based?
+- <Badge type="danger" text="Must-know" /> 17.15 — An API's p99 suddenly went up; how do you find the root cause step by step?
+- <Badge type="warning" text="Important" /> 17.16 — Integration tests with real dependencies, contract tests and flaky tests?
+- <Badge type="warning" text="Important" /> 17.17 — How do you design a load test?
+- <Badge type="info" text="Good to know" /> 17.18 — Rollback or roll-forward? And the DORA metrics?
 
 ### Health checks: types and scenarios
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 21 questions
+Self-study · 21 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Why must a liveness probe not check the database? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — What should readiness check, and what happens if every pod becomes not-ready at once? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q3 — How do shallow and deep checks differ and where does each belong? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — With `periodSeconds=10`, `timeoutSeconds=2`, `failureThreshold=3`, how long until a hung pod is restarted? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — Every deploy gives us a few seconds of `502` errors. Why, and how do you fix it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q6 — An app takes 90 seconds to start. `initialDelaySeconds` or a startup probe? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — How do you measure the health of a queue worker that has no HTTP? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — How do you find out that last night's cron job never ran at all? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q9 — How do active health checks and passive ones (outlier detection) differ, and why do you need both? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q10 — The cache Redis is down. What should `/readyz` return? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q11 — `/healthz` always returns 200 but users get errors. What can cause that? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q12 — What is flapping and how do you prevent it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q13 — TCP, HTTP, gRPC and exec probes: when do you use each? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q14 — A database replica is up but 5 minutes behind. Is it healthy? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q15 — What are the limits of multi-region failover with DNS health checks? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q16 — A service has a memory leak. Should we put liveness on memory usage? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q17 — What does a service mesh change about health checks? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q18 — What security risks does a health endpoint carry? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q19 — In Compose, is `depends_on` with `service_healthy` enough for the app to connect to the DB? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q20 — How do health checks, monitoring and SLOs relate? Do you alert on a failed probe? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q21 — Scenario: after a 20-second DB blip, every pod is stuck in CrashLoopBackOff and the DB is healthy. What happened and what do you do? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Why must a liveness probe not check the database?
+- <Badge type="danger" text="Must-know" /> Q2 — What should readiness check, and what happens if every pod becomes not-ready at once?
+- <Badge type="warning" text="Important" /> Q3 — How do shallow and deep checks differ and where does each belong?
+- <Badge type="warning" text="Important" /> Q4 — With `periodSeconds=10`, `timeoutSeconds=2`, `failureThreshold=3`, how long until a hung pod is restarted?
+- <Badge type="danger" text="Must-know" /> Q5 — Every deploy gives us a few seconds of `502` errors. Why, and how do you fix it?
+- <Badge type="danger" text="Must-know" /> Q6 — An app takes 90 seconds to start. `initialDelaySeconds` or a startup probe?
+- <Badge type="warning" text="Important" /> Q7 — How do you measure the health of a queue worker that has no HTTP?
+- <Badge type="warning" text="Important" /> Q8 — How do you find out that last night's cron job never ran at all?
+- <Badge type="warning" text="Important" /> Q9 — How do active health checks and passive ones (outlier detection) differ, and why do you need both?
+- <Badge type="danger" text="Must-know" /> Q10 — The cache Redis is down. What should `/readyz` return?
+- <Badge type="danger" text="Must-know" /> Q11 — `/healthz` always returns 200 but users get errors. What can cause that?
+- <Badge type="info" text="Good to know" /> Q12 — What is flapping and how do you prevent it?
+- <Badge type="info" text="Good to know" /> Q13 — TCP, HTTP, gRPC and exec probes: when do you use each?
+- <Badge type="warning" text="Important" /> Q14 — A database replica is up but 5 minutes behind. Is it healthy?
+- <Badge type="info" text="Good to know" /> Q15 — What are the limits of multi-region failover with DNS health checks?
+- <Badge type="warning" text="Important" /> Q16 — A service has a memory leak. Should we put liveness on memory usage?
+- <Badge type="info" text="Good to know" /> Q17 — What does a service mesh change about health checks?
+- <Badge type="info" text="Good to know" /> Q18 — What security risks does a health endpoint carry?
+- <Badge type="warning" text="Important" /> Q19 — In Compose, is `depends_on` with `service_healthy` enough for the app to connect to the DB?
+- <Badge type="warning" text="Important" /> Q20 — How do health checks, monitoring and SLOs relate? Do you alert on a failed probe?
+- <Badge type="danger" text="Must-know" /> Q21 — Scenario: after a 20-second DB blip, every pod is stuck in CrashLoopBackOff and the DB is healthy. What happened and what do you do?
 
 ### 8. JSON logs, Sentry, and ClickStack
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 8 questions
+Self-study · 8 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — A tenant reports: "customer-42 never received the campaign SMS." In what order do you investigate, and which source do you trust at each step? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — How do you verify that the log contract holds: one JSON object per line, and no token, phone number or message text ever written? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — A colleague adds `workflow_id` as a label on the `sms_attempts_total` metric "to make debugging easier". What happens, and where does that identifier belong? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — The Collector or the telemetry backend is down for an hour. What must happen to business requests, and how do you test it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — RabbitMQ has been down for 20 minutes and no alert fired, because the HTTP error rate is normal. Which alerts should exist, and what are they based on? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — How do you keep a request, the event it produced and the SMS attempt two days later correlated in traces? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — Sentry and ClickStack can both capture errors and traces. How do you divide the work, and which Sentry settings do you fix before production? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q8 — The Python worker and the Laravel API both "log JSON", yet a search for `event = provider.request_timed_out` finds only the Python lines. Why, and where do you fix it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — A tenant reports: "customer-42 never received the campaign SMS." In what order do you investigate, and which source do you trust at each step?
+- <Badge type="danger" text="Must-know" /> Q2 — How do you verify that the log contract holds: one JSON object per line, and no token, phone number or message text ever written?
+- <Badge type="danger" text="Must-know" /> Q3 — A colleague adds `workflow_id` as a label on the `sms_attempts_total` metric "to make debugging easier". What happens, and where does that identifier belong?
+- <Badge type="warning" text="Important" /> Q4 — The Collector or the telemetry backend is down for an hour. What must happen to business requests, and how do you test it?
+- <Badge type="warning" text="Important" /> Q5 — RabbitMQ has been down for 20 minutes and no alert fired, because the HTTP error rate is normal. Which alerts should exist, and what are they based on?
+- <Badge type="warning" text="Important" /> Q6 — How do you keep a request, the event it produced and the SMS attempt two days later correlated in traces?
+- <Badge type="info" text="Good to know" /> Q7 — Sentry and ClickStack can both capture errors and traces. How do you divide the work, and which Sentry settings do you fix before production?
+- <Badge type="info" text="Good to know" /> Q8 — The Python worker and the Laravel API both "log JSON", yet a search for `event = provider.request_timed_out` finds only the Python lines. Why, and where do you fix it?
 
 ### 6. Docker and long-lived application workers
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 8 questions
+Self-study · 8 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — Why run HTTP, consumer, scheduler, relay and job worker as separate containers from one image instead of one container with a start script? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q2 — How do you prove that a Laravel Octane worker does not leak one tenant's state into the next request? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — Three replicas, two workers each, pool size 10, and PostgreSQL allows 100 connections. Is that safe? Do the calculation for a rollout. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — For the Redis job worker, which three time limits must be ordered, and what happens when the order is wrong? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q5 — `docker stop` on the worker container always takes exactly 10 seconds and jobs get cut off. What is wrong? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — The new release renames a column. How do you deploy it so that old and new code run side by side, and what does "roll back" mean afterwards? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — What do `--max-requests=500` and `--max-time=3600` actually fix, and how do you find the problem they hide? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — Job queue age is rising and the team proposes doubling the job workers. What do you check before agreeing? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — Why run HTTP, consumer, scheduler, relay and job worker as separate containers from one image instead of one container with a start script?
+- <Badge type="danger" text="Must-know" /> Q2 — How do you prove that a Laravel Octane worker does not leak one tenant's state into the next request?
+- <Badge type="danger" text="Must-know" /> Q3 — Three replicas, two workers each, pool size 10, and PostgreSQL allows 100 connections. Is that safe? Do the calculation for a rollout.
+- <Badge type="warning" text="Important" /> Q4 — For the Redis job worker, which three time limits must be ordered, and what happens when the order is wrong?
+- <Badge type="info" text="Good to know" /> Q5 — `docker stop` on the worker container always takes exactly 10 seconds and jobs get cut off. What is wrong?
+- <Badge type="warning" text="Important" /> Q6 — The new release renames a column. How do you deploy it so that old and new code run side by side, and what does "roll back" mean afterwards?
+- <Badge type="info" text="Good to know" /> Q7 — What do `--max-requests=500` and `--max-time=3600` actually fix, and how do you find the problem they hide?
+- <Badge type="warning" text="Important" /> Q8 — Job queue age is rising and the team proposes doubling the job workers. What do you check before agreeing?
 
 ### 2. Traefik on Docker
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 9 questions
+Self-study · 9 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — The gateway returns 404, 502 or 503 for the notification route. What does each one tell you, and where do you look first? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q2 — `notification-api` is attached to both `edge` and `data`. What does `traefik.docker.network` fix, and how does the failure look without it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — Why does the example avoid mounting `/var/run/docker.sock`, even read-only? What do you use instead? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — Why can `/internal` and `/callbacks` on one hostname not have different client-certificate requirements? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q5 — Which probes do you run after `docker compose up -d`, and why is a clean `docker compose config` not evidence? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q6 — All instances start failing `/ready` because the database has a 20-second blip. What does the caller see, and how should readiness be designed? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q7 — What do `readTimeout: 15s`, `writeTimeout: 30s` and `idleTimeout: 60s` on the entry point bound, and what do they break? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q8 — A new container is healthy, but its route returns 404 at the gateway. Walk through the diagnosis. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q9 — Why does the procedure pin images by digest, and what exactly do you restore on rollback? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — The gateway returns 404, 502 or 503 for the notification route. What does each one tell you, and where do you look first?
+- <Badge type="warning" text="Important" /> Q2 — `notification-api` is attached to both `edge` and `data`. What does `traefik.docker.network` fix, and how does the failure look without it?
+- <Badge type="danger" text="Must-know" /> Q3 — Why does the example avoid mounting `/var/run/docker.sock`, even read-only? What do you use instead?
+- <Badge type="warning" text="Important" /> Q4 — Why can `/internal` and `/callbacks` on one hostname not have different client-certificate requirements?
+- <Badge type="danger" text="Must-know" /> Q5 — Which probes do you run after `docker compose up -d`, and why is a clean `docker compose config` not evidence?
+- <Badge type="warning" text="Important" /> Q6 — All instances start failing `/ready` because the database has a 20-second blip. What does the caller see, and how should readiness be designed?
+- <Badge type="info" text="Good to know" /> Q7 — What do `readTimeout: 15s`, `writeTimeout: 30s` and `idleTimeout: 60s` on the entry point bound, and what do they break?
+- <Badge type="warning" text="Important" /> Q8 — A new container is healthy, but its route returns 404 at the gateway. Walk through the diagnosis.
+- <Badge type="info" text="Good to know" /> Q9 — Why does the procedure pin images by digest, and what exactly do you restore on rollback?
 
 ### Docker Compose Profiles & Profiling
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 8 questions
+Self-study · 8 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q1 — With the sample file above, what does a plain `docker compose up` start, and in which ways can a profile be activated? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q2 — How do `depends_on` and profiles interact? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">Q3 — Profiles, override files, or environment files: which tool for which difference? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q4 — How do you use the `test` profile in CI so that tests do not start before MySQL is ready? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q5 — Xdebug is installed in the dev image. How do you keep it from slowing every request? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q6 — How do you profile in production without hurting it or exposing it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">Q7 — Developers complain that the local stack needs 9 GB of RAM and file changes take seconds to appear. How do you restructure it? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">Q8 — What do Compose profiles not protect you from? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> Q1 — With the sample file above, what does a plain `docker compose up` start, and in which ways can a profile be activated?
+- <Badge type="warning" text="Important" /> Q2 — How do `depends_on` and profiles interact?
+- <Badge type="danger" text="Must-know" /> Q3 — Profiles, override files, or environment files: which tool for which difference?
+- <Badge type="warning" text="Important" /> Q4 — How do you use the `test` profile in CI so that tests do not start before MySQL is ready?
+- <Badge type="warning" text="Important" /> Q5 — Xdebug is installed in the dev image. How do you keep it from slowing every request?
+- <Badge type="info" text="Good to know" /> Q6 — How do you profile in production without hurting it or exposing it?
+- <Badge type="warning" text="Important" /> Q7 — Developers complain that the local stack needs 9 GB of RAM and file changes take seconds to appear. How do you restructure it?
+- <Badge type="info" text="Good to know" /> Q8 — What do Compose profiles not protect you from?
 
 ## Case Studies & Scenarios
 
 ### System Design Scenarios
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 15 questions
+Self-study · 15 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">19.1 — Design a URL shortener. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">19.2 — Design a distributed rate limiter. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">19.3 — Design a news feed. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">19.4 — Design a chat system. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">19.5 — Design a notification system. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">19.6 — Design a payment and wallet system. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">19.7 — Design a ticket booking system. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">19.8 — Design a ride-hailing system. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">19.9 — Design a file storage and sync service. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">19.10 — Design an LLM serving platform. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">19.11 — Design a web crawler. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">19.12 — Design search autocomplete (typeahead). <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">19.13 — Design a distributed job scheduler (cron as a service). <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">19.14 — Design a flash sale (limited inventory, huge spike). <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">19.15 — Design a log and metrics pipeline. <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> 19.1 — Design a URL shortener.
+- <Badge type="danger" text="Must-know" /> 19.2 — Design a distributed rate limiter.
+- <Badge type="danger" text="Must-know" /> 19.3 — Design a news feed.
+- <Badge type="danger" text="Must-know" /> 19.4 — Design a chat system.
+- <Badge type="warning" text="Important" /> 19.5 — Design a notification system.
+- <Badge type="danger" text="Must-know" /> 19.6 — Design a payment and wallet system.
+- <Badge type="danger" text="Must-know" /> 19.7 — Design a ticket booking system.
+- <Badge type="warning" text="Important" /> 19.8 — Design a ride-hailing system.
+- <Badge type="warning" text="Important" /> 19.9 — Design a file storage and sync service.
+- <Badge type="warning" text="Important" /> 19.10 — Design an LLM serving platform.
+- <Badge type="info" text="Good to know" /> 19.11 — Design a web crawler.
+- <Badge type="info" text="Good to know" /> 19.12 — Design search autocomplete (typeahead).
+- <Badge type="warning" text="Important" /> 19.13 — Design a distributed job scheduler (cron as a service).
+- <Badge type="warning" text="Important" /> 19.14 — Design a flash sale (limited inventory, huge spike).
+- <Badge type="info" text="Good to know" /> 19.15 — Design a log and metrics pipeline.
 
 ### Case Study: Notification Service (Durable Workflow)
 
-<span class="vip-locked" title="VIP members only">Open the page <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> · 15 questions
+Self-study · 15 questions
 
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">18.1 — How do you implement "two days later"? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">18.2 — The external side-effect gap: the provider's response was lost. Was the SMS sent or not? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">18.3 — Pause, cancellation and stale events? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">18.4 — An idempotency key for an HTTP command? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">18.5 — Are RabbitMQ and Redis both needed? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">18.6 — The incident runbook? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">18.7 — Recording knowledge (ADRs and runbooks) and acceptance tests? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">18.8 — Per-tenant quotas and fairness: how do you stop one big tenant from starving the rest? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">18.9 — Failover between several SMS providers? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">18.10 — User preferences, quiet hours and time zones? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">18.11 — How do you scale the scheduler? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="danger" text="Must-know" /> <span class="vip-locked" title="VIP members only">18.12 — How do you safely process delivery receipts and webhooks from the provider? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">18.13 — Bulk campaigns and transactional messages: separate priority lanes? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="info" text="Good to know" /> <span class="vip-locked" title="VIP members only">18.14 — How do you test a time-dependent workflow? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <Badge type="warning" text="Important" /> <span class="vip-locked" title="VIP members only">18.15 — After an outage of several hours, how do you drain the backlog safely? <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- <Badge type="danger" text="Must-know" /> 18.1 — How do you implement "two days later"?
+- <Badge type="danger" text="Must-know" /> 18.2 — The external side-effect gap: the provider's response was lost. Was the SMS sent or not?
+- <Badge type="warning" text="Important" /> 18.3 — Pause, cancellation and stale events?
+- <Badge type="danger" text="Must-know" /> 18.4 — An idempotency key for an HTTP command?
+- <Badge type="warning" text="Important" /> 18.5 — Are RabbitMQ and Redis both needed?
+- <Badge type="warning" text="Important" /> 18.6 — The incident runbook?
+- <Badge type="info" text="Good to know" /> 18.7 — Recording knowledge (ADRs and runbooks) and acceptance tests?
+- <Badge type="warning" text="Important" /> 18.8 — Per-tenant quotas and fairness: how do you stop one big tenant from starving the rest?
+- <Badge type="warning" text="Important" /> 18.9 — Failover between several SMS providers?
+- <Badge type="warning" text="Important" /> 18.10 — User preferences, quiet hours and time zones?
+- <Badge type="danger" text="Must-know" /> 18.11 — How do you scale the scheduler?
+- <Badge type="danger" text="Must-know" /> 18.12 — How do you safely process delivery receipts and webhooks from the provider?
+- <Badge type="info" text="Good to know" /> 18.13 — Bulk campaigns and transactional messages: separate priority lanes?
+- <Badge type="info" text="Good to know" /> 18.14 — How do you test a time-dependent workflow?
+- <Badge type="warning" text="Important" /> 18.15 — After an outage of several hours, how do you drain the backlog safely?

@@ -30,18 +30,18 @@ HTTP می‌تواند با پاسخ `202` کار Async را بپذیرد و AMQ
 
 ## فصل‌ها و نمونه‌ها
 
-راهنماها در منوی کناری بر اساس موضوع دسته‌بندی شده‌اند: API Gateway در **System Architecture**؛ JWT/JWKS و mTLS در **Software Design و Patternها، بخش Authentication**؛ REST/AMQP و کارهای Durable در **Messaging**؛ و Traefik، Docker/Octane و Observability در **DevOps**. این صفحه، مسیر مطالعهٔ پیوسته را حفظ می‌کند.
+از موضوع‌های زیر برای مرور طراحی سرویس با تیم خود استفاده کنید.
 
 | فصل | دانش و روش اجرا | نمونهٔ اصلی |
 | --- | --- | --- |
-| <span class="vip-locked" title="VIP members only">۱. API Gateway <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | قرارداد مسیر، بودجهٔ زمان و ترکیب پاسخ‌ها | Python و HTTPX |
-| <span class="vip-locked" title="VIP members only">۲. Traefik روی Docker <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | Service Discovery، router، middleware و Release تغییر | Compose و YAML |
-| <span class="vip-locked" title="VIP members only">۳. mTLS بین سایت‌ها <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | اعتماد، نگاشت هویت، تمدید و عیب‌یابی | OpenSSL، Python و PHP |
-| <span class="vip-locked" title="VIP members only">۴. JWT و JWKS <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | Issuer، اعتبارسنجی و Authorization منابع | FastAPI، PyJWT و Laravel |
-| <span class="vip-locked" title="VIP members only">۵. REST و AMQP <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | Command تکرارپذیر، Event و Transaction | HTTP، JSON و Pika |
-| <span class="vip-locked" title="VIP members only">۶. Docker و Processهای برنامه <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | Image، نقش Process و وضعیت مشترک | FastAPI و Octane |
-| <span class="vip-locked" title="VIP members only">۷. Durable Workflow و Work Queue <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | Scheduling، توقف، Redis و Reconciliation وضعیت | SQL و آزمایش اجرایی Python |
-| <span class="vip-locked" title="VIP members only">۸. Observability <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> | Log JSON، Sentry، ClickStack و Incident عملیاتی | Python، Monolog و OpenTelemetry |
+| ۱. API Gateway | قرارداد مسیر، بودجهٔ زمان و ترکیب پاسخ‌ها | Python و HTTPX |
+| ۲. Traefik روی Docker | Service Discovery، router، middleware و Release تغییر | Compose و YAML |
+| ۳. mTLS بین سایت‌ها | اعتماد، نگاشت هویت، تمدید و عیب‌یابی | OpenSSL، Python و PHP |
+| ۴. JWT و JWKS | Issuer، اعتبارسنجی و Authorization منابع | FastAPI، PyJWT و Laravel |
+| ۵. REST و AMQP | Command تکرارپذیر، Event و Transaction | HTTP، JSON و Pika |
+| ۶. Docker و Processهای برنامه | Image، نقش Process و وضعیت مشترک | FastAPI و Octane |
+| ۷. Durable Workflow و Work Queue | Scheduling، توقف، Redis و Reconciliation وضعیت | SQL و آزمایش اجرایی Python |
+| ۸. Observability | Log JSON، Sentry، ClickStack و Incident عملیاتی | Python، Monolog و OpenTelemetry |
 
 نمونه‌های «طرح اتصال» به آداپتورهای اختصاصی برنامه نیاز دارند. آزمایش Transaction Python بدون بستهٔ جانبی اجرا می‌شود؛ فایل‌های پیکربندی، یک سامانهٔ آمادهٔ تولید نیستند. نمونه‌های وابسته به نسخه برای Traefik v3، Laravel 13، Python 3.10 به بالا، PyJWT 2 و AMQP 0-9-1 نوشته شده‌اند. پیش از Deployment، نسخهٔ اصلاحی پشتیبانی‌شده را انتخاب و قفل کنید.
 
@@ -99,4 +99,4 @@ npm run build
 
 آزمایش‌ها، درخواست تکراری، تعارض payload، Isolation tenant، rollback، لغو، مرز زمانی، راه‌اندازی مجدد، رقابت هم‌زمان، قطعی broker و خرابی پس از انتشار را پوشش می‌دهند. build مستندات جای آزمایش واقعی TLS، هویت، Queue و ارائه‌دهندهٔ پیامک را نمی‌گیرد.
 
-دانش مرتبط: <span class="vip-locked" title="VIP members only">API Gateway <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>، <span class="vip-locked" title="VIP members only">Outbox <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>، <span class="vip-locked" title="VIP members only">Message Acknowledgment <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>، <span class="vip-locked" title="VIP members only">DLQ <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>، <span class="vip-locked" title="VIP members only">Saga <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> و <span class="vip-locked" title="VIP members only">Profile Compose <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>.
+دانش مرتبط: API Gateway، Outbox، Message Acknowledgment، DLQ، Saga و Profile Compose.

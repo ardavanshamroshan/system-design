@@ -109,11 +109,11 @@ These are not GoF (most come from Fowler's PoEAA) but backend interviews ask abo
 | Pattern | One-liner | Read more |
 | --- | --- | --- |
 | Repository | an in-memory-like collection per aggregate | question 8.4 |
-| Query Object / Directory | named, side-effect-free reads | <span class="vip-locked" title="VIP members only">Directory / Query class <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> |
-| CQRS light | a rich write path, a flat read path | <span class="vip-locked" title="VIP members only">CQRS Light <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> |
+| Query Object / Directory | named, side-effect-free reads | Directory / Query class |
+| CQRS light | a rich write path, a flat read path | CQRS Light |
 | Unit of Work | tracking changes and one commit | question 8.6 |
 | Active Record / Data Mapper | the object saves itself vs a separate mapper | question 8.12 |
-| Cache-Aside, Read/Write-Through | where the cache sits relative to the source of truth | <span class="vip-locked" title="VIP members only">Cache patterns <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> |
+| Cache-Aside, Read/Write-Through | where the cache sits relative to the source of truth | Cache patterns |
 | DTO / Value Object / Entity | data carrier, identity-less value, object with identity | question 8.13 |
 
 ### Concurrency patterns in Go
@@ -341,7 +341,7 @@ type Middleware func(http.Handler) http.Handler
 
 func Chain(h http.Handler, mws ...Middleware) http.Handler {
 	for i := len(mws) - 1; i >= 0; i-- {
-		h = mws<span class="vip-locked" title="VIP members only">i <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span> // wrap from the inside out so mws[0] runs first
+		h = mwsi // wrap from the inside out so mws[0] runs first
 	}
 	return h
 }
@@ -533,6 +533,6 @@ func NewNotifier(kind string, cfg Config) (Notifier, error) {
 
 ## Related {#related}
 
-- <span class="vip-locked" title="VIP members only">Directory / Query class <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
-- <span class="vip-locked" title="VIP members only">CQRS Light <span class="vip-badge" title="VIP members only" aria-label="VIP"><span class="vip-star" aria-hidden="true">★</span></span></span>
+- Directory / Query class
+- CQRS Light
 - [Design Principles](/design/principles)
