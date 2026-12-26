@@ -4,9 +4,11 @@
 
 # System Design
 
-Learn software architecture through worked examples in English and Persian. Start with a small piece of code, predict what changes as it grows, then follow a design decision into a real application.
+I use small experiments to connect architecture decisions to the behavior users see. In the notification lab, the order of two operations determines whether a retry can deliver a message twice. The course also covers service boundaries, data consistency, algorithms and patterns.
 
-[Browse the site](https://ardavanshamroshan.github.io/system-design/) · [فارسی](docs/fa/index.md)
+My thanks to <bdi dir="rtl" lang="fa">مرتضی نگهی</bdi> for preparing a large part of the System Design material.
+
+[Browse the site](https://ardavanshamroshan.github.io/system-design/) · [فارسی](https://ardavanshamroshan.github.io/system-design/fa/) · [معرفی فارسی](README.fa.md)
 
 ## What happens after a worker crashes?
 

@@ -9,7 +9,7 @@
 3. [Notation family](#notation-family-o-θ-ω)  
 4. [Common orders](#common-orders)  
 5. [Reading complexity from code](#reading-complexity-from-code)  
-6. [PHP / Python examples](#php--python-examples)  
+6. [PHP / Python examples](#php-python-examples)  
 7. [Notes and antipatterns](#notes-and-antipatterns)  
 8. [Decision rule](#decision-rule)
 

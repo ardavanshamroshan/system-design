@@ -221,7 +221,7 @@ def issue_invoice(
 
 - Route or job should depend on an interface, not a concrete SDK client.
 - Put wiring in `AppServiceProvider` (composition root); keep domain classes framework-agnostic.
-- Prefer feature tests that hit HTTP and assert JSON shape from [Sample response](#sample-response--output).
+- Prefer feature tests that hit HTTP and assert JSON shape from [Sample response](#sample-response).
 
 **FastAPI review notes (Factory Method)**
 

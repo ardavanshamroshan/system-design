@@ -4,7 +4,7 @@ markdownStyles: false
 intro:
   name: System Design
   text: One reminder, two deliveries
-  tagline: Reproduce a duplicate delivery with Python and SQLite. Then explore the design decisions behind the result.
+  tagline: Explore architecture and service boundaries through experiments. In my Python and SQLite lab, one reminder can arrive twice.
   actions:
     - theme: brand
       text: Run the free lab
@@ -42,7 +42,7 @@ shortcuts:
 
 lessons:
   - title: Notification lab
-    details: Run nine tests for retries, cancellation and recovery after a crash.
+    details: Run nine tests. Stop the worker after it sends a reminder, retry the job and compare the two event IDs.
     link: /labs/notification
   - title: Transactions
     details: Decide which writes must commit together.
